@@ -1,0 +1,33 @@
+EQ File Manager – Freeware License
+Copyright (c) 2026 boreckye. All rights reserved.
+
+1. Private use. You may download, install and use EQ File Manager ("the Software") free of charge for
+   private, non-commercial purposes, on any number of computers.
+
+2. Commercial use. Use by companies, organizations, public institutions and self-employed persons, and any
+   other use for commercial purposes, requires prior permission of the author. Ask for it through
+   https://github.com/boreckye/eqfm/issues. The permission may be given free of charge or for a fee and may
+   set its own conditions.
+
+3. Distribution. You may pass on the Software only as the unmodified release package downloaded from
+   https://github.com/boreckye/eqfm/releases, free of charge. Selling the Software or bundling it with
+   other products requires prior written permission.
+
+4. Restrictions. You may not modify, decompile, disassemble or reverse engineer the Software, except where
+   the applicable law expressly allows it despite this restriction.
+
+5. Third-party components. The Software contains open-source libraries under their own licenses (MIT,
+   Apache-2.0, Zlib, BSD and others). Their licenses are in the "licenses" folder and in the
+   "Plugins\<name>\LICENSES.txt" files of the release package; they apply to those components and are not
+   limited by this license. Plugins of other authors that you add are governed by their own licenses.
+
+6. No warranty. THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED,
+   INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND
+   NON-INFRINGEMENT. The Software works with your files; keep backups of important data.
+
+7. Limitation of liability. TO THE EXTENT PERMITTED BY LAW, IN NO EVENT SHALL THE AUTHOR BE LIABLE FOR ANY
+   CLAIM, DAMAGES (INCLUDING LOSS OF DATA) OR OTHER LIABILITY ARISING FROM THE USE OF OR INABILITY TO USE
+   THE SOFTWARE.
+
+8. The author may change these terms for future versions; a version you have already downloaded stays
+   under the terms it came with.
