@@ -2,6 +2,10 @@
 
 Newest version first. Download: [Releases](https://github.com/boreckye/eqfm-lite/releases).
 
+## 1.5.1 – 2026-12-13
+
+- **Fix**: the help window (F1) was shifted to the left and its left part could not be seen. Long descriptions of the keyboard shortcuts now wrap.
+
 ## 1.5.0 – 2026-12-13
 
 - **Favourite places**: the ★ button before the left panel's drives (or Ctrl+H) opens a menu of Windows' folders – Documents, Downloads, Pictures, Music, Videos – with their usual icons; the folder opens in the active panel. With **Save both panels…** you can save the folders of both panels under your own name; choosing it takes both panels back to them.
