@@ -24,7 +24,7 @@ A two-panel file manager for Windows – fast, portable, no installation.
 2. Extract the **whole folder** and run `EQFileManager.exe`. No installation and no administrator rights are
    needed.
 
-Requirements: Windows 10 / 11 (64-bit) and graphics with OpenGL 2.0. More in the [manual](docs/manual.md).
+Requirements: Windows 10 (version 1607 or later) or Windows 11, 64-bit, and graphics with OpenGL 2.0. More in the [manual](docs/manual.md).
 
 ## LITE and PRO
 

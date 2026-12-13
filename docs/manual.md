@@ -37,7 +37,8 @@ The program is not digitally signed yet, so Windows may show "Windows protected 
 **Run anyway** in the warning. Each release lists the SHA-256 checksum of its zip; you can check your download
 with `Get-FileHash .\EQFileManager-<version>.zip -Algorithm SHA256` in PowerShell.
 
-Requirements: Windows 10 or 11 (64-bit) and graphics with OpenGL 2.0 (common graphics drivers have it; it may be
+Requirements: Windows 10 (version 1607 or later) or Windows 11, 64-bit (on Windows 11 on ARM it runs through the x64
+emulation; Windows 7 and 8.1 are not supported) and graphics with OpenGL 2.0 (common graphics drivers have it; it may be
 missing over Remote Desktop or in a virtual machine).
 
 At start the program shows its splash screen with the edition and the version. **Enter** or **OK** goes on.
@@ -74,6 +75,7 @@ size. Most commands work on the marked items, or on the item under the cursor wh
 | Ctrl+C / Ctrl+X / Ctrl+V | copy / cut / paste files through the clipboard (works with Explorer too, also out of an opened ZIP) |
 | Ctrl+F / Alt+F7 | search / search definition |
 | Ctrl+M | multi-rename |
+| Ctrl+H | favourite places |
 | Ctrl+F3 / F4 / F5 / F6 | sort by name / extension / date / size (again = reverse) |
 | Ctrl+R | refresh the panels |
 | Ctrl+, | settings |
@@ -83,6 +85,10 @@ size. Most commands work on the marked items, or on the item under the cursor wh
   Esc = back). Ctrl+V with the mouse over the address goes to a path from the clipboard; a path to a file opens
   its folder with the cursor on the file.
 - **Drive buttons** above the address switch the panel to another drive.
+- **Favourite places** (the button ★ before the left panel's drives, or **Ctrl+H**): Documents, Downloads,
+  Pictures, Music and Videos open the folder in the active panel. **Save both panels…** saves the folders of both panels under a
+  name; choosing it takes the left and the right panel back to the saved folders. Saved places can be removed
+  again (Remove ▸).
 - **Columns**: click a column header to sort, drag its edge to change the width.
 - **The bar between the panels**: drag it to change the widths of the panels (double-click = half and half).
   Its icons from the top: the other panel to the same folder, compare files, copy (F5), move (F6), pack (Alt+F5),

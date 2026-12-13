@@ -37,7 +37,8 @@ rozbalením otevřete **Vlastnosti** staženého zipu a zaškrtněte **Odblokova
 **Další informace** → **Přesto spustit**. Každé vydání uvádí kontrolní součet SHA-256 svého zipu; stažený
 soubor ověříte v PowerShellu příkazem `Get-FileHash .\EQFileManager-<verze>.zip -Algorithm SHA256`.
 
-Požadavky: Windows 10 nebo 11 (64bitové) a grafika s OpenGL 2.0 (běžné ovladače grafiky ho mají; může chybět
+Požadavky: Windows 10 (verze 1607 a novější) nebo Windows 11, 64bitové (na Windows 11 pro ARM běží přes emulaci x64;
+Windows 7 a 8.1 nejsou podporované) a grafika s OpenGL 2.0 (běžné ovladače grafiky ho mají; může chybět
 přes Vzdálenou plochu nebo ve virtuálním počítači).
 
 Při spuštění program ukáže úvodní obrazovku s edicí a verzí. **Enter** nebo **OK** pokračuje.
@@ -74,6 +75,7 @@ položkami, a když není nic označené, s položkou pod kurzorem.
 | Ctrl+C / Ctrl+X / Ctrl+V | kopírovat / vyjmout / vložit soubory přes schránku (funguje i s Průzkumníkem, i z otevřeného ZIP) |
 | Ctrl+F / Alt+F7 | hledat / definice hledání |
 | Ctrl+M | hromadné přejmenování |
+| Ctrl+H | oblíbená místa |
 | Ctrl+F3 / F4 / F5 / F6 | řadit podle názvu / přípony / data / velikosti (znovu = obráceně) |
 | Ctrl+R | obnovit panely |
 | Ctrl+, | nastavení |
@@ -83,6 +85,9 @@ položkami, a když není nic označené, s položkou pod kurzorem.
   Esc = zpět). Ctrl+V s myší nad adresou přejde na cestu ze schránky; cesta k souboru otevře jeho složku
   s kurzorem na souboru.
 - **Tlačítka disků** nad adresou přepnou panel na jiný disk.
+- **Oblíbená místa** (tlačítko ★ před disky levého panelu, nebo **Ctrl+H**): Dokumenty, Stažené soubory, Obrázky,
+  Hudba a Videa otevřou složku v aktivním panelu. **Uložit oba panely…** uloží složky obou panelů pod názvem; jeho výběrem se
+  levý i pravý panel vrátí do uložených složek. Uložená místa jde zase odebrat (Odebrat ▸).
 - **Sloupce**: klik na záhlaví sloupce řadí, tažením okraje se mění šířka.
 - **Lišta mezi panely**: tažením se mění šířka panelů (dvojklik = půl na půl). Její ikony shora: druhý panel do
   stejné složky, porovnat soubory, kopírovat (F5), přesunout (F6), zabalit (Alt+F5), nová složka (F7),
