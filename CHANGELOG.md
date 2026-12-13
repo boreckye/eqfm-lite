@@ -2,6 +2,10 @@
 
 Newest version first. Download: [Releases](https://github.com/boreckye/eqfm-lite/releases).
 
+## 1.1.0 – 2026-12-13
+
+- The settings file (eqfm.ini) has a new section `[aktualizace]` for the automatic updates of the PRO edition; LITE doesn't use it.
+
 ## 1.0.1 – 2026-12-13
 
 - Moving the settings (Settings → Settings file) also takes the files that belong to the settings to the new folder.
