@@ -2,6 +2,12 @@
 
 Newest version first. Download: [Releases](https://github.com/boreckye/eqfm-lite/releases).
 
+## 1.2.0 – 2026-12-13
+
+- **Plugins separately**: the program's package has only the basic plugins EQ Archiv, EQ Docx and EQ Markdown. The others (EQ Atributy, ScanToFolder, EQ Záchranný disk) and new versions of all plugins are downloaded as zips from https://github.com/boreckye/eqfm-lite/releases/tag/plugins.
+- **A new plugin version from a zip**: Settings → Plugins → Install plugin… with the downloaded zip of a plugin that is installed already updates it (before, it said the plugin was installed). Files of the plugin that the new version doesn't have (e.g. its settings) stay.
+- **Plugin versions**: Settings → Plugins shows each plugin's version. A plugin for a newer major version of the program (e.g. for 2.x) is neither loaded nor installed by an older program (1.x), which says why; a plugin for 1.x runs in 2.x too.
+
 ## 1.1.0 – 2026-12-13
 
 - The settings file (eqfm.ini) has a new section `[aktualizace]` for the automatic updates of the PRO edition; LITE doesn't use it.
