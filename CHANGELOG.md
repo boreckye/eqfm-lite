@@ -2,6 +2,10 @@
 
 Newest version first. Download: [Releases](https://github.com/boreckye/eqfm-lite/releases).
 
+## 1.3.0 – 2026-12-13
+
+- **Files from an archive opened in Explorer**: the content of a ZIP opened in Explorer (and e.g. Outlook attachments) can be dragged onto a panel or copied with Ctrl+C and pasted with Ctrl+V, like normal files. They are copied as a job with progress; files that are in the target already are asked about like when copying.
+
 ## 1.2.0 – 2026-12-13
 
 - **Plugins separately**: the program's package has only the basic plugins EQ Archiv, EQ Docx and EQ Markdown. The others (EQ Atributy, ScanToFolder, EQ Záchranný disk) and new versions of all plugins are downloaded as zips from https://github.com/boreckye/eqfm-lite/releases/tag/plugins.
