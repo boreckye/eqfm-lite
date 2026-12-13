@@ -86,11 +86,12 @@ položkami, a když není nic označené, s položkou pod kurzorem.
   s kurzorem na souboru.
 - **Tlačítka disků** nad adresou přepnou panel na jiný disk.
 - **Oblíbená místa** (tlačítko ★ před disky levého panelu, nebo **Ctrl+H**): Dokumenty, Stažené soubory, Obrázky,
-  Hudba a Videa otevřou složku v aktivním panelu. **Uložit oba panely…** uloží složky obou panelů pod názvem; jeho výběrem se
-  levý i pravý panel vrátí do uložených složek. Uložená místa jde zase odebrat (Odebrat ▸).
+  Hudba a Videa otevřou složku v aktivním panelu. **Vložit vlastní…** přidá místo: název a složku levého
+  a pravého panelu (předvyplněné těmi, které jsou otevřené, jde je přepsat). Jeho výběrem se levý i pravý panel
+  přepnou do jeho složek. Uložená místa jde zase odebrat (Odebrat ▸).
 - **Sloupce**: klik na záhlaví sloupce řadí, tažením okraje se mění šířka.
-- **Lišta mezi panely**: tažením se mění šířka panelů (dvojklik = půl na půl). Její ikony shora: druhý panel do
-  stejné složky, porovnat soubory, kopírovat (F5), přesunout (F6), zabalit (Alt+F5), nová složka (F7),
+- **Lišta mezi panely**: tažením se mění šířka panelů (dvojklik = půl na půl). Její ikony shora: obrátit výběr
+  v aktivním panelu (označené se odznačí, ostatní označí), druhý panel do stejné složky, porovnat soubory, kopírovat (F5), přesunout (F6), zabalit (Alt+F5), nová složka (F7),
   smazat (F8).
 - **Pravé tlačítko myši** otevře kontextové menu Windows (Otevřít v programu, Odeslat, Vlastnosti, příkazy jiných
   programů) a nahoře vlastní příkazy EQ File Manageru. Shift + pravé tlačítko ukáže rozšířené příkazy Windows.

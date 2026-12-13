@@ -86,12 +86,13 @@ size. Most commands work on the marked items, or on the item under the cursor wh
   its folder with the cursor on the file.
 - **Drive buttons** above the address switch the panel to another drive.
 - **Favourite places** (the button ★ before the left panel's drives, or **Ctrl+H**): Documents, Downloads,
-  Pictures, Music and Videos open the folder in the active panel. **Save both panels…** saves the folders of both panels under a
-  name; choosing it takes the left and the right panel back to the saved folders. Saved places can be removed
-  again (Remove ▸).
+  Pictures, Music and Videos open the folder in the active panel. **Add your own…** adds a place: a name and the
+  folders of the left and the right panel (filled in with the open ones, they can be changed). Choosing it
+  switches the left and the right panel to its folders. Saved places can be removed again (Remove ▸).
 - **Columns**: click a column header to sort, drag its edge to change the width.
 - **The bar between the panels**: drag it to change the widths of the panels (double-click = half and half).
-  Its icons from the top: the other panel to the same folder, compare files, copy (F5), move (F6), pack (Alt+F5),
+  Its icons from the top: invert the selection in the active panel (marked items are unmarked, the others
+  marked), the other panel to the same folder, compare files, copy (F5), move (F6), pack (Alt+F5),
   new folder (F7), delete (F8).
 - **Right mouse button** opens the Windows context menu (Open with, Send to, Properties, commands of other
   programs) with EQ File Manager's own commands at the top. Shift + right button shows the extended Windows
