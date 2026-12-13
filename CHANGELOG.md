@@ -10,7 +10,7 @@ Newest version first. Download: [Releases](https://github.com/boreckye/eqfm-lite
 
 ## 1.1.0 – 2026-12-13
 
-- The settings file (eqfm.ini) has a new section `[aktualizace]` for the automatic updates of the PRO edition; LITE doesn't use it.
+- No changes in the LITE edition.
 
 ## 1.0.1 – 2026-12-13
 
@@ -18,15 +18,4 @@ Newest version first. Download: [Releases](https://github.com/boreckye/eqfm-lite
 
 ## 1.0.0 – 2026-12-13
 
-- **Version numbers**: from 1.0.0 on, a release raises the middle number (1.0.0 → 1.1.0), small fixes the last one (1.1.0 → 1.1.1).
-- **Plugins for the PRO edition**: a plugin marked with `edition=pro` in its pluginst.inf is neither loaded nor installed by the LITE edition; in Settings → Plugins it is labelled "EQ File Manager PRO only" and takes none of the 3 places.
-
-## 0.0.46 – 2026-12-12
-
-- **Splash screen**: a sharp rectangle with a thin border – no shadow band around it and no rounded corners.
-- The splash screen shows the terms of use: free for personal, non-commercial use.
-- The window title shows the program's version too (e.g. "EQ File Manager LITE 0.0.46").
-
-## 0.0.45 – 2026-12-12
-
-- **LITE edition**: the program is now called EQ File Manager LITE (window title, About, splash screen). Up to 3 plugins can be enabled at a time – bundled ones as well as third-party plugins; choose which in Settings → Plugins (it shows how many are enabled). If there are more, the most useful ones stay enabled (archives, Markdown, Word) and the others are disabled with the label "off – over the LITE edition limit"; to enable another one, disable one of the enabled plugins first.
+- **Plugins for the PRO edition**: a plugin made only for EQ File Manager PRO is neither loaded nor installed by the LITE edition; in Settings → Plugins it is labelled "EQ File Manager PRO only" and takes none of the 3 places.
