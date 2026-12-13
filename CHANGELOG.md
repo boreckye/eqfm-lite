@@ -2,6 +2,13 @@
 
 Newest version first. Download: [Releases](https://github.com/boreckye/eqfm-lite/releases).
 
+## 1.6.0 – 2026-12-14
+
+- **Program icon**: EQFileManager.exe has its own icon – in Explorer, in the Start menu, on a pinned taskbar button and in Task Manager (before, only on the open window). The file's properties show the program's name and version.
+- **Invert selection**: a new icon on the bar between the panels – in the active panel, marked items are unmarked and the others marked.
+- **Favourite places**: **Save both panels…** is now **Add your own…** – you can enter the name and the folders of the left and the right panel (filled in with the open ones).
+- **Fix**: pasting or dropping files from a ZIP opened in Explorer occasionally made the program crash.
+
 ## 1.5.1 – 2026-12-13
 
 - **Fix**: the help window (F1) was shifted to the left and its left part could not be seen. Long descriptions of the keyboard shortcuts now wrap.
