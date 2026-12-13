@@ -2,6 +2,10 @@
 
 Newest version first. Download: [Releases](https://github.com/boreckye/eqfm-lite/releases).
 
+## 1.5.0 – 2026-12-13
+
+- **Favourite places**: the ★ button before the left panel's drives (or Ctrl+H) opens a menu of Windows' folders – Documents, Downloads, Pictures, Music, Videos – with their usual icons; the folder opens in the active panel. With **Save both panels…** you can save the folders of both panels under your own name; choosing it takes both panels back to them.
+
 ## 1.4.0 – 2026-12-13
 
 - **Dragging out of the window**: files and folders from a panel can be dragged out of the window – into Explorer, onto the desktop, into an Outlook mail (as an attachment) and into other programs. They are copied; with Shift the other program moves them.
