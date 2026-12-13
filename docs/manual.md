@@ -1,0 +1,328 @@
+# EQ File Manager LITE – Manual
+
+[Čeština](manual.cs.md)
+
+EQ File Manager is a two-panel file manager for Windows: two folders side by side, everything at hand from the
+keyboard, copying in the background, archives, file viewer, comparison, search and multi-rename.
+
+This manual is for **EQ File Manager LITE**, the free edition. What the PRO edition adds is in
+[EQ File Manager PRO](#eq-file-manager-pro) at the end.
+
+- [Installation and the first start](#installation-and-the-first-start)
+- [The window and the panels](#the-window-and-the-panels)
+- [Copying, moving and deleting](#copying-moving-and-deleting)
+- [Viewer (F3)](#viewer-f3)
+- [Markdown and Word documents](#markdown-and-word-documents)
+- [Comparing files](#comparing-files)
+- [Search](#search)
+- [Archives](#archives)
+- [Multi-rename](#multi-rename)
+- [More commands](#more-commands)
+- [Settings](#settings)
+- [Plugins](#plugins)
+- [Help and About](#help-and-about)
+- [EQ File Manager PRO](#eq-file-manager-pro)
+- [Problems and bug reports](#problems-and-bug-reports)
+
+---
+
+## Installation and the first start
+
+1. Download `EQFileManager-<version>.zip` from [Releases](https://github.com/boreckye/eqfm-lite/releases/latest).
+2. Extract the **whole folder** anywhere (e.g. to `C:\Tools`) and run `EQFileManager.exe`. No installation and no
+   administrator rights are needed.
+
+The program is not digitally signed yet, so Windows may show "Windows protected your PC". Open the
+**Properties** of the downloaded zip and tick **Unblock** before extracting, or click **More info** →
+**Run anyway** in the warning. Each release lists the SHA-256 checksum of its zip; you can check your download
+with `Get-FileHash .\EQFileManager-<version>.zip -Algorithm SHA256` in PowerShell.
+
+Requirements: Windows 10 or 11 (64-bit) and graphics with OpenGL 2.0 (common graphics drivers have it; it may be
+missing over Remote Desktop or in a virtual machine).
+
+At start the program shows its splash screen with the edition and the version. **Enter** or **OK** goes on.
+
+![The splash screen of EQ File Manager LITE](screenshots/en/splash.png)
+
+In LITE the splash screen comes at every start.
+
+## The window and the panels
+
+![EQ File Manager – the website project on the left with two marked files, documents on the right](screenshots/en/main.png)
+
+The window has two panels with a toolbar between them. The **active panel** has a highlighted address bar
+(the left one in the picture); **Tab** switches to the other one. The highlighted row is the **cursor**. Items
+in red are **marked** (here `index.html` and `README.md`) – the status bar at the bottom counts them and their
+size. Most commands work on the marked items, or on the item under the cursor when nothing is marked.
+
+| Key | Action |
+|-----|--------|
+| ↑ ↓ PgUp PgDn Home End | move the cursor |
+| Enter / double-click | open a folder or an archive; a file opens in its Windows program |
+| Backspace | one level up |
+| Tab | switch panels |
+| Insert, Space | mark / unmark the item and move down |
+| Ctrl+click, Shift+click | mark with the mouse; Shift = everything from the cursor to the item |
+| Ctrl+A | mark all |
+| F2 | rename |
+| F3 | view the file |
+| F4 / Shift+F4 | edit the file / create a new file |
+| F5 / F6 | copy / move to the other panel |
+| Alt+F5 | pack into an archive |
+| F7 | new folder |
+| F8, Delete | delete to the Recycle Bin (Shift+F8, Shift+Delete = permanently) |
+| Ctrl+C / Ctrl+X / Ctrl+V | copy / cut / paste files through the clipboard (works with Explorer too) |
+| Ctrl+F / Alt+F7 | search / search definition |
+| Ctrl+M | multi-rename |
+| Ctrl+F3 / F4 / F5 / F6 | sort by name / extension / date / size (again = reverse) |
+| Ctrl+R | refresh the panels |
+| Ctrl+, | settings |
+| F1 | help and About |
+
+- **Address bar**: each part of the path is a link. Click into its empty part to type a path (Enter = go,
+  Esc = back). Ctrl+V with the mouse over the address goes to a path from the clipboard; a path to a file opens
+  its folder with the cursor on the file.
+- **Drive buttons** above the address switch the panel to another drive.
+- **Columns**: click a column header to sort, drag its edge to change the width.
+- **The bar between the panels**: drag it to change the widths of the panels (double-click = half and half).
+  Its icons from the top: the other panel to the same folder, compare files, copy (F5), move (F6), pack (Alt+F5),
+  new folder (F7), delete (F8).
+- **Right mouse button** opens the Windows context menu (Open with, Send to, Properties, commands of other
+  programs) with EQ File Manager's own commands at the top. Shift + right button shows the extended Windows
+  commands.
+- **Drag and drop**: drag items to the other panel or onto a folder – without a key they are copied, with Shift
+  moved. Files from Explorer and other programs can be dropped onto a panel too. You always confirm first.
+- **Cloud files** (OneDrive and other clouds through Windows): a blue cloud at the end of the name = online only,
+  a green check mark = downloaded, a solid green circle = always kept on this device.
+- **Automatic refresh**: a panel refreshes itself when files in its folder change, keeping the cursor and the
+  marks.
+
+The program can also look light: Settings → Appearance → Light (or Like Windows).
+
+![The same window in the light colour mode](screenshots/en/main-light.png)
+
+## Copying, moving and deleting
+
+**F5** copies and **F6** moves the marked items (or the one under the cursor) to the folder of the other panel.
+The program first asks where to – the other panel's folder is filled in and can be changed:
+
+![F5 with two marked files: the question where to copy them](screenshots/en/copy.png)
+
+- Copying, moving and deleting run **in the background**: you can keep working and start more operations. The
+  list of running operations is above the status bar; Settings → Background operations sets how many run at
+  once (the others wait in a queue).
+- When a file of the same name already exists, the program asks: overwrite, skip, or save under another name.
+  It never overwrites without asking.
+- **F8** (or Delete) moves the items to the Recycle Bin, **Shift+F8** (Shift+Delete) deletes them permanently –
+  always after a question.
+- **F7** creates a folder, **Shift+F4** a new file, **F2** renames the item under the cursor.
+
+## Viewer (F3)
+
+F3 shows the file under the cursor in a window of its own: text with syntax highlighting (HTML, JSON, XML, INI,
+logs, Markdown, common programming languages) or hex for binary files. The file is read only where you look, so
+even files of several GB open at once.
+
+![The viewer with index.html: line numbers and syntax highlighting](screenshots/en/viewer.png)
+
+The toolbar switches **Text** / **Hex**, **Wrap** and the encoding (Automatic by default). Keys: **1** text, **3** hex, **W** wrap lines, **Ctrl+F** / **F3** search, **Ctrl+C** copy
+the selected text, **F5** reload, **Esc** close. The status bar shows the encoding, line endings, number of lines
+and size.
+
+## Markdown and Word documents
+
+With the plugins **EQ Markdown** and **EQ Docx** (both come with the program) F3 shows documents formatted.
+
+**Markdown** (`.md`): headings, lists, tables, links, code and **Mermaid diagrams** (flowchart, sequence, class,
+state, pie, gantt…), drawn without a web browser. A link to another `.md` file opens in the same window
+(Backspace = back).
+
+![Markdown preview of README.md with a Mermaid diagram and a table](screenshots/en/markdown.png)
+
+Keys: **1** preview, **2** source, **F5** reload, **Backspace** back, **Esc** close.
+
+**Word** (`.docx`): headings, paragraphs, bold and italic text, lists, tables, links, pictures, text boxes and
+footnotes – without Microsoft Office. The exact page layout (columns, headers and footers, text flowing around
+pictures) is not kept. The older `.doc` format (Word 97–2003) is not supported.
+
+![A Word document: headings, a bulleted list, a table and italic text](screenshots/en/docx.png)
+
+Keys: **F5** reload, **Esc** close.
+
+## Comparing files
+
+Put the cursor on a file in each panel (or mark two files in one panel) and click the **scales** icon in the bar
+between the panels (or Commands → Compare files). The files are shown side by side: changed lines are
+highlighted, and so are the changed characters inside them.
+
+![Comparison of site.json with its older copy: two changes, the changed characters highlighted](screenshots/en/compare.png)
+
+- **Previous** / **Next** (F7 / F8) jump between the changes; the status bar shows which one you are on.
+- The map on the right shows all changes – click it to go there.
+- Whitespace, letter case and line endings can be ignored (the boxes at the top). **F5** reloads, **Esc** closes.
+- An external comparison program (e.g. WinMerge) can be set in Settings → Comparison.
+
+## Search
+
+Type into the search field in the top bar (**Ctrl+F**): part of a name (`invoice`) or masks (`*.txt;*.md`) and
+press Enter. The search runs in the active panel's folder including subfolders; the results appear right in the
+panel with their relative path, and the line above them says what was found and how many folders were searched.
+
+![Search for "invoice" in Documents: a folder and twelve files in the panel](screenshots/en/search.png)
+
+- Enter on a result goes to its folder with the cursor on the file.
+- The results work like files in a folder: F3, F5, F6, F8, the context menu…
+- Esc stops the search; another Esc (or Backspace, or the × on the right) returns to the folder.
+
+**Alt+F7** (or the button at the right end of the search field) opens the **search definition**:
+
+![The search definition: location, file contents, size, date modified, type and attributes](screenshots/en/search-definition.png)
+
+- **Location**: subfolders too, how deep, masks to leave out (e.g. `*.tmp;~*`).
+- **File contents**: text inside the files (UTF-8, Unicode and ANSI), match case, or files *not* containing it.
+- **Size**: from – to, or a quick choice (< 100 kB, > 1 MB, > 100 MB, > 1 GB).
+- **Date modified**: any time, recently (last days, week, month, year), or from – to.
+- **Type and attributes**: files and folders, files only or folders only; hidden and system items; read-only
+  only.
+- **Defaults** clears all refinements; the line at the bottom shows how many are set.
+
+## Archives
+
+ZIP and 7z archives open like folders (**Enter**) – the archive becomes a part of the path in the address bar.
+Inside you can view files (F3), extract them to the other panel (F5), add files (F5 / F6 into the open archive)
+and delete them (F8).
+
+![Inside the archive Reports-2026.zip](screenshots/en/archive.png)
+
+**Alt+F5** packs the marked items into a new archive in the other panel: choose ZIP or 7z, whether to keep the
+folders (paths), and whether to move the files into the archive (the originals then go to the Recycle Bin). If
+the archive exists, the program offers to add to it.
+
+Before an archive is changed, the program makes a backup copy next to it and removes it after success; if the
+change fails, the archive is restored (Settings → Plugins → Back up an archive before changing it).
+
+## Multi-rename
+
+Mark the files and press **Ctrl+M** (or Files → Multi-rename…). The new name is made from a **mask**; the
+preview at the bottom shows the current and the new name of every item.
+
+![Multi-rename of nine photos with the mask Holiday-[C]: Holiday-1.jpg, Holiday-2.jpg…](screenshots/en/rename.png)
+
+- **Name mask**: `[N]` the name without extension, `[E]` the extension, `[C]` a counter, `[P]` the folder the item
+  is in, `[Y] [M] [D]` the date modified, `[h] [m] [s]` the time modified, `[N3]` the 3rd character, `[N2-5]`
+  characters 2 to 5, `[N4-]` from the 4th on. The buttons under the mask insert them.
+- **Find and replace** in the names (optionally matching case).
+- **Letter case**: keep, lower, UPPER, First capital, Each Word.
+- **Counter [C]**: start, step and number of digits (e.g. 3 digits = 001, 002…).
+
+Renaming is possible only when there is no conflict (an invalid name, two items with the same name, a name that
+already exists) – conflicts are shown in red. Nothing is ever overwritten, and **Files → Undo multi-rename**
+reverts the last batch.
+
+## More commands
+
+- **Files → Change attributes…**: Read-only, Hidden, System, Ready for archiving, and the date and time modified
+  of the marked items, optionally including the content of folders.
+- **Commands → Command prompt / Windows Terminal**: a console in the active panel's folder, also as
+  administrator.
+- **Commands** also holds search, compare files, pack, new folder, refresh panels, settings – and the commands of
+  plugins.
+- **Same folder in the other panel**: the icon with two folders at the top of the bar between the panels.
+- **F4** opens the file in an editor – Notepad, or your own program set in Settings → Editor.
+- Starting `EQFileManager.exe A B` opens folder A in the left panel and B in the right one.
+
+## Settings
+
+The gear icon at the bottom right (or **Ctrl+,**) opens Settings:
+
+- **Panel display**: remember the panels' folders, show hidden and system files, the extension in its own
+  column, the attribute column.
+- **Appearance**: dark, light, or like Windows.
+- **Background operations**: how many run at once, keep finished ones in the list.
+- **Language**: English, Czech, Slovak, German – or your own translation (a file in the Languages folder).
+- **Plugins**: see [Plugins](#plugins).
+- **Comparison**: the built-in comparison or an external program.
+- **Editor**: the program for F4.
+- **Settings file**: where the settings are kept.
+
+The settings are saved in `eqfm.ini` next to `EQFileManager.exe`, so the program is portable (e.g. on a USB
+drive). If that folder is not writable (for example in Program Files), they go to `%AppData%\EQFileManager`.
+Settings → Settings file moves them to your AppData or to a folder of your choice.
+
+## Plugins
+
+Plugins add features: opening archives, showing documents, extra commands. Every plugin runs in a process of its
+own, so an error in a plugin does not bring the file manager down.
+
+![Settings → Plugins in LITE: at most 3 plugins can be on; EQ Archive and EQ Docx with their version](screenshots/en/settings-plugins.png)
+
+**Settings → Plugins** lists every plugin with what it does, its version and its file. A plugin can be switched
+**off** (it stays installed but is not used – takes effect with OK or Apply) or **uninstalled** (its files go to
+the Recycle Bin). **Install plugin…** takes a plugin package (`.zip`) or a plugin file (`.wcx64`, `.wcx`, `.dll`,
+`pluginst.inf`) – it works at once. Installing the zip of a plugin that is installed already **updates** it.
+64-bit archive plugins for Total Commander (`.wcx64`) work too.
+
+The program comes with three plugins:
+
+| Plugin | What it does |
+|--------|--------------|
+| **EQ Archive** | ZIP and 7z: open, extract, pack, add, delete. |
+| **EQ Markdown** | Preview of `.md` files including Mermaid diagrams. |
+| **EQ Docx** | Preview of Word documents (`.docx`) without Microsoft Office. |
+
+More plugins are downloaded separately:
+
+| Plugin | What it does |
+|--------|--------------|
+| **File attributes** | Changes the attributes of the marked files and folders in a window of its own. |
+| **Scan to folder** | Scans a document with a scanner connected to Windows and saves it as a PDF into the panel's folder (the scanner button at the right end of the bar above each panel). |
+| **Rescue drive** | Creates a rescue USB drive of this computer with the Windows Recovery Environment – Startup Repair, System Restore or the command prompt start from it even when Windows won't. |
+
+Download them from the release [**plugins**](https://github.com/boreckye/eqfm-lite/releases/tag/plugins) and
+install the zip with **Install plugin…**. A newer version of a plugin installs the same way and replaces the old
+one.
+
+**The LITE edition** has at most **3 plugins on** at once (the line above the list says how many are on). To
+switch another one on, switch one off first. Plugins made only for the PRO edition are listed, but LITE neither
+loads nor installs them.
+
+Every plugin says for which version of the program it is made: a plugin for 1.x runs in EQ File Manager 1.x and
+newer; a plugin for a newer major version (e.g. 2.x) is neither loaded nor installed by an older program.
+
+## Help and About
+
+**F1** opens the help with all keyboard shortcuts:
+
+![F1: the keyboard shortcuts](screenshots/en/help.png)
+
+The **About** page shows the version, **What's new** (the version history), the **Licenses** of the libraries
+used, and information about the system – **Copy information** puts it on the clipboard for a bug report.
+
+![About: the version, what's new, licenses and information about the system](screenshots/en/about.png)
+
+## EQ File Manager PRO
+
+EQ File Manager PRO is the same program without the limits of LITE, for business and commercial use:
+
+| | LITE | PRO |
+|---|---|---|
+| Use | free for personal, non-commercial use | full version for business and commercial use |
+| Plugins on at once | at most 3 | any number |
+| Plugins only for PRO | no | yes |
+| Plugins to download | by hand from the release *plugins* | right in the program (Settings → Plugins), checked by signature |
+| New versions | download by hand | automatic updates, checked by signature |
+| Splash screen | at every start | can be turned off |
+
+Everything else – the panels, copying, viewer, archives, comparison, search, multi-rename, settings – is the
+same in both editions. PRO needs a license for one major version (e.g. 1.x); without it, it runs with the limits
+of LITE. For PRO, or for permission to use LITE in a company, contact the author through
+[Issues](https://github.com/boreckye/eqfm-lite/issues).
+
+## Problems and bug reports
+
+Report bugs and ideas in [Issues](https://github.com/boreckye/eqfm-lite/issues); security issues **not**
+publicly – see [SECURITY.md](../SECURITY.md).
+
+When the program runs into an error, it saves a crash record in `%LocalAppData%\EQFileManager\crashes`. Nothing
+is sent anywhere.
+The LITE edition does not connect to the network at all.
