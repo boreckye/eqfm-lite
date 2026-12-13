@@ -71,7 +71,7 @@ size. Most commands work on the marked items, or on the item under the cursor wh
 | Alt+F5 | pack into an archive |
 | F7 | new folder |
 | F8, Delete | delete to the Recycle Bin (Shift+F8, Shift+Delete = permanently) |
-| Ctrl+C / Ctrl+X / Ctrl+V | copy / cut / paste files through the clipboard (works with Explorer too) |
+| Ctrl+C / Ctrl+X / Ctrl+V | copy / cut / paste files through the clipboard (works with Explorer too, also out of an opened ZIP) |
 | Ctrl+F / Alt+F7 | search / search definition |
 | Ctrl+M | multi-rename |
 | Ctrl+F3 / F4 / F5 / F6 | sort by name / extension / date / size (again = reverse) |
@@ -91,7 +91,7 @@ size. Most commands work on the marked items, or on the item under the cursor wh
   programs) with EQ File Manager's own commands at the top. Shift + right button shows the extended Windows
   commands.
 - **Drag and drop**: drag items to the other panel or onto a folder – without a key they are copied, with Shift
-  moved. Files from Explorer and other programs can be dropped onto a panel too. You always confirm first.
+  moved. Files from Explorer and other programs can be dropped onto a panel too – also straight out of a ZIP opened in Explorer. You always confirm first.
 - **Cloud files** (OneDrive and other clouds through Windows): a blue cloud at the end of the name = online only,
   a green check mark = downloaded, a solid green circle = always kept on this device.
 - **Automatic refresh**: a panel refreshes itself when files in its folder change, keeping the cursor and the
