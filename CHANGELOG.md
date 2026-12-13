@@ -2,6 +2,10 @@
 
 Newest version first. Download: [Releases](https://github.com/boreckye/eqfm-lite/releases).
 
+## 1.4.0 – 2026-12-13
+
+- **Dragging out of the window**: files and folders from a panel can be dragged out of the window – into Explorer, onto the desktop, into an Outlook mail (as an attachment) and into other programs. They are copied; with Shift the other program moves them.
+
 ## 1.3.0 – 2026-12-13
 
 - **Files from an archive opened in Explorer**: the content of a ZIP opened in Explorer (and e.g. Outlook attachments) can be dragged onto a panel or copied with Ctrl+C and pasted with Ctrl+V, like normal files. They are copied as a job with progress; files that are in the target already are asked about like when copying.
