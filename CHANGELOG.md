@@ -2,6 +2,11 @@
 
 Newest version first. Download: [Releases](https://github.com/boreckye/eqfm-lite/releases).
 
+## 1.0.0 – 2026-12-13
+
+- **Version numbers**: from 1.0.0 on, a release raises the middle number (1.0.0 → 1.1.0), small fixes the last one (1.1.0 → 1.1.1).
+- **Plugins for the PRO edition**: a plugin marked with `edition=pro` in its pluginst.inf is neither loaded nor installed by the LITE edition; in Settings → Plugins it is labelled "EQ File Manager PRO only" and takes none of the 3 places.
+
 ## 0.0.46 – 2026-12-12
 
 - **Splash screen**: a sharp rectangle with a thin border – no shadow band around it and no rounded corners.
