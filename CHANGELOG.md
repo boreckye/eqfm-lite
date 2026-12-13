@@ -2,6 +2,10 @@
 
 Newest version first. Download: [Releases](https://github.com/boreckye/eqfm-lite/releases).
 
+## 1.0.1 – 2026-12-13
+
+- Moving the settings (Settings → Settings file) also takes the files that belong to the settings to the new folder.
+
 ## 1.0.0 – 2026-12-13
 
 - **Version numbers**: from 1.0.0 on, a release raises the middle number (1.0.0 → 1.1.0), small fixes the last one (1.1.0 → 1.1.1).
