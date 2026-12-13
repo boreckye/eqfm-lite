@@ -91,7 +91,7 @@ size. Most commands work on the marked items, or on the item under the cursor wh
   programs) with EQ File Manager's own commands at the top. Shift + right button shows the extended Windows
   commands.
 - **Drag and drop**: drag items to the other panel or onto a folder – without a key they are copied, with Shift
-  moved. Files from Explorer and other programs can be dropped onto a panel too – also straight out of a ZIP opened in Explorer. You always confirm first.
+  moved. Files from Explorer and other programs can be dropped onto a panel too – also straight out of a ZIP opened in Explorer. You always confirm first. And the other way: files dragged from a panel out of the window can be dropped into Explorer, onto the desktop or into an Outlook mail (as an attachment); with Shift the other program moves them.
 - **Cloud files** (OneDrive and other clouds through Windows): a blue cloud at the end of the name = online only,
   a green check mark = downloaded, a solid green circle = always kept on this device.
 - **Automatic refresh**: a panel refreshes itself when files in its folder change, keeping the cursor and the

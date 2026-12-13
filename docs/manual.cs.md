@@ -90,7 +90,7 @@ položkami, a když není nic označené, s položkou pod kurzorem.
 - **Pravé tlačítko myši** otevře kontextové menu Windows (Otevřít v programu, Odeslat, Vlastnosti, příkazy jiných
   programů) a nahoře vlastní příkazy EQ File Manageru. Shift + pravé tlačítko ukáže rozšířené příkazy Windows.
 - **Táhni a pusť**: přetáhněte položky do druhého panelu nebo na složku – bez klávesy se kopírují, se Shift
-  přesouvají. Na panel jde pustit i soubory z Průzkumníka a jiných programů – také přímo z archivu ZIP otevřeného v Průzkumníku. Vždy nejdřív potvrzujete.
+  přesouvají. Na panel jde pustit i soubory z Průzkumníka a jiných programů – také přímo z archivu ZIP otevřeného v Průzkumníku. Vždy nejdřív potvrzujete. A naopak: soubory táhnuté z panelu ven z okna jde pustit do Průzkumníka, na plochu nebo do e-mailu v Outlooku (jako přílohu); se Shiftem je cílový program přesune.
 - **Soubory v cloudu** (OneDrive a další cloudy přes Windows): modrý mráček na konci názvu = jen v cloudu, zelená
   fajfka = stažený, plné zelené kolečko = vždy ponechat na tomto zařízení.
 - **Automatické obnovení**: panel se obnoví sám, když se soubory v jeho složce změní, a zachová kurzor
