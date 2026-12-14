@@ -2,6 +2,13 @@
 
 Newest version first. Download: [Releases](https://github.com/boreckye/eqfm-lite/releases).
 
+## 1.6.1 – 2026-12-14
+
+- **Archives in the panels**: archives (ZIP, 7z, RAR and others that an installed plugin can open) have their own colour in the panels. In Settings → Appearance → **Archives in the panels** you can turn the highlighting off and choose another colour and font (normal, bold, italic).
+- **OneDrive and other cloud folders**: files already downloaded to the computer have a green tick as in Explorer (before, a cloud on all of them). Folders show a cloud or a green tick by their state, as Explorer does.
+- **Fix**: search and size calculation now go into OneDrive folders too (before, they skipped them).
+- **Fix**: on a program error the window could freeze instead of showing the crash report.
+
 ## 1.6.0 – 2026-12-14
 
 - **Program icon**: EQFileManager.exe has its own icon – in Explorer, in the Start menu, on a pinned taskbar button and in Task Manager (before, only on the open window). The file's properties show the program's name and version.
