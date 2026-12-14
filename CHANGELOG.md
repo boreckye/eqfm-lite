@@ -2,6 +2,15 @@
 
 Newest version first. Download: [Releases](https://github.com/boreckye/eqfm-lite/releases).
 
+## 1.9.0 – 2026-12-14
+
+- **Select menu** (between Files and Commands): **Clear selection**, **Invert selection**, **Select all with the same extension** (by the marked files, or the file under the cursor), **Compare files** and the new **Compare folders**. Invert selection and comparing files moved here from the bar between the panels.
+- **Compare folders** (Shift+F2, as in Total Commander): in both panels it marks what the other panel lacks and files newer than the file of the same name in the other panel; files with the same date but a different size are marked in both. Subfolders are not compared. A summary is in the status line. Renaming stays on F2 and Shift+F6.
+- **New keys**: Num * inverts the selection, Num − clears it.
+- **A key held down** runs its command only once (e.g. F8 no longer opens the question again and again).
+- **Dialog windows** have square corners like the start-up screen.
+- **Fix**: in short windows (e.g. “You have the latest version”) the blue title bar reached past the window's edge.
+
 ## 1.8.0 – 2026-12-14
 
 - **Right-click menu**: the commands of EQ File Manager have a title “EQ File Manager” at the top, the program's icon at each of them and a thick line under them – told apart from Windows' commands at a glance.
