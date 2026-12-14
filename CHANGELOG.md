@@ -2,6 +2,12 @@
 
 Newest version first. Download: [Releases](https://github.com/boreckye/eqfm-lite/releases).
 
+## 1.7.0 – 2026-12-14
+
+- **Renaming right in the panel**: F2, Shift+F6 or another click on the name of the item that already has the cursor lets you edit the name right in the panel (as in Total Commander). Enter or a click elsewhere saves it, Esc leaves it. The window for renaming one item is gone.
+- **Favourite places – one folder**: in **Add your own…** you can choose **One folder** (opens in the active panel) or **Both panels** (both switch, as before).
+- **Favourite places – Recycle Bin**: the Recycle Bin is at the end of the menu; it opens in Explorer, where you can restore or empty it.
+
 ## 1.6.1 – 2026-12-14
 
 - **Archives in the panels**: archives (ZIP, 7z, RAR and others that an installed plugin can open) have their own colour in the panels. In Settings → Appearance → **Archives in the panels** you can turn the highlighting off and choose another colour and font (normal, bold, italic).
