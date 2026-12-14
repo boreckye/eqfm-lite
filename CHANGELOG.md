@@ -2,6 +2,11 @@
 
 Newest version first. Download: [Releases](https://github.com/boreckye/eqfm-lite/releases).
 
+## 1.8.0 – 2026-12-14
+
+- **Right-click menu**: the commands of EQ File Manager have a title “EQ File Manager” at the top, the program's icon at each of them and a thick line under them – told apart from Windows' commands at a glance.
+- **New plugin EQ 1Cloud** (to download): for folders that Windows synchronises (OneDrive, Dropbox, iCloud…). The commands **Always keep on this device**, **Free up space**, **Download** and **Cloud state…** (how many files are only in the cloud and how many on the computer) – in the Commands menu and, in a cloud folder, in the right-click menu too. The button with a cloud in the drive bar opens the OneDrive folder in the panel.
+
 ## 1.7.0 – 2026-12-14
 
 - **Renaming right in the panel**: F2, Shift+F6 or another click on the name of the item that already has the cursor lets you edit the name right in the panel (as in Total Commander). Enter or a click elsewhere saves it, Esc leaves it. The window for renaming one item is gone.
