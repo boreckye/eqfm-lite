@@ -65,7 +65,7 @@ size. Most commands work on the marked items, or on the item under the cursor wh
 | Insert, Space | mark / unmark the item and move down |
 | Ctrl+click, Shift+click | mark with the mouse; Shift = everything from the cursor to the item |
 | Ctrl+A | mark all |
-| F2 | rename |
+| F2, Shift+F6 | rename right in the panel (Enter saves, Esc cancels) |
 | F3 | view the file |
 | F4 / Shift+F4 | edit the file / create a new file |
 | F5 / F6 | copy / move to the other panel |
@@ -86,9 +86,14 @@ size. Most commands work on the marked items, or on the item under the cursor wh
   its folder with the cursor on the file.
 - **Drive buttons** above the address switch the panel to another drive.
 - **Favourite places** (the button ★ before the left panel's drives, or **Ctrl+H**): Documents, Downloads,
-  Pictures, Music and Videos open the folder in the active panel. **Add your own…** adds a place: a name and the
-  folders of the left and the right panel (filled in with the open ones, they can be changed). Choosing it
-  switches the left and the right panel to its folders. Saved places can be removed again (Remove ▸).
+  Pictures, Music and Videos open the folder in the active panel; the **Recycle Bin** opens in Explorer (restore
+  or empty it there). **Add your own…** adds a place: **One folder** (opens in the active panel) or **Both
+  panels** (a name and the folders of the left and the right panel; choosing it switches both). The folders are
+  filled in with the open ones and can be changed. Saved places can be removed again (Remove ▸).
+
+  ![Favourite places: Windows' folders and the Recycle Bin](screenshots/en/places.png)
+
+  ![Add your own…: one folder, or both panels](screenshots/en/place-add.png)
 - **Columns**: click a column header to sort, drag its edge to change the width.
 - **The bar between the panels**: drag it to change the widths of the panels (double-click = half and half).
   Its icons from the top: invert the selection in the active panel (marked items are unmarked, the others
@@ -100,7 +105,11 @@ size. Most commands work on the marked items, or on the item under the cursor wh
 - **Drag and drop**: drag items to the other panel or onto a folder – without a key they are copied, with Shift
   moved. Files from Explorer and other programs can be dropped onto a panel too – also straight out of a ZIP opened in Explorer. You always confirm first. And the other way: files dragged from a panel out of the window can be dropped into Explorer, onto the desktop or into an Outlook mail (as an attachment); with Shift the other program moves them.
 - **Cloud files** (OneDrive and other clouds through Windows): a blue cloud at the end of the name = online only,
-  a green check mark = downloaded, a solid green circle = always kept on this device.
+  a green check mark = downloaded, a solid green circle = always kept on this device. Folders show their
+  state as in Explorer.
+- **Archives** (ZIP, 7z and others that an installed plugin can open) have their own colour in the panels (in the
+  picture `Reports-2026.zip`); the colour and the font can be changed in Settings → Appearance → Archives in the
+  panels.
 - **Automatic refresh**: a panel refreshes itself when files in its folder change, keeping the cursor and the
   marks.
 
@@ -122,7 +131,10 @@ The program first asks where to – the other panel's folder is filled in and ca
   It never overwrites without asking.
 - **F8** (or Delete) moves the items to the Recycle Bin, **Shift+F8** (Shift+Delete) deletes them permanently –
   always after a question.
-- **F7** creates a folder, **Shift+F4** a new file, **F2** renames the item under the cursor.
+- **F7** creates a folder, **Shift+F4** a new file.
+- **F2** (or Shift+F6, or another click on the name of the item that already has the cursor) renames the item right
+  in the panel: the name without its extension is selected, **Enter** or a click elsewhere saves the new name,
+  **Esc** leaves it.
 
 ## Viewer (F3)
 
@@ -244,7 +256,8 @@ The gear icon at the bottom right (or **Ctrl+,**) opens Settings:
 
 - **Panel display**: remember the panels' folders, show hidden and system files, the extension in its own
   column, the attribute column.
-- **Appearance**: dark, light, or like Windows.
+- **Appearance**: dark, light, or like Windows; the colour and the font of archives in the panels (normal, bold,
+  italic), or no highlighting of archives.
 - **Background operations**: how many run at once, keep finished ones in the list.
 - **Language**: English, Czech, Slovak, German – or your own translation (a file in the Languages folder).
 - **Plugins**: see [Plugins](#plugins).

@@ -65,7 +65,7 @@ položkami, a když není nic označené, s položkou pod kurzorem.
 | Insert, mezerník | označit / odznačit položku a posunout se dolů |
 | Ctrl+klik, Shift+klik | označit myší; Shift = vše od kurzoru po položku |
 | Ctrl+A | označit vše |
-| F2 | přejmenovat |
+| F2, Shift+F6 | přejmenovat přímo v panelu (Enter uloží, Esc zruší) |
 | F3 | zobrazit soubor |
 | F4 / Shift+F4 | upravit soubor / vytvořit nový soubor |
 | F5 / F6 | kopírovat / přesunout do druhého panelu |
@@ -86,9 +86,14 @@ položkami, a když není nic označené, s položkou pod kurzorem.
   s kurzorem na souboru.
 - **Tlačítka disků** nad adresou přepnou panel na jiný disk.
 - **Oblíbená místa** (tlačítko ★ před disky levého panelu, nebo **Ctrl+H**): Dokumenty, Stažené soubory, Obrázky,
-  Hudba a Videa otevřou složku v aktivním panelu. **Vložit vlastní…** přidá místo: název a složku levého
-  a pravého panelu (předvyplněné těmi, které jsou otevřené, jde je přepsat). Jeho výběrem se levý i pravý panel
-  přepnou do jeho složek. Uložená místa jde zase odebrat (Odebrat ▸).
+  Hudba a Videa otevřou složku v aktivním panelu; **Koš** se otevře v Průzkumníku (tam jde obnovit nebo vysypat).
+  **Vložit vlastní…** přidá místo: **Jedna složka** (otevře se v aktivním panelu) nebo **Oba panely** (název
+  a složky levého a pravého panelu; jeho výběrem se přepnou oba). Složky jsou předvyplněné těmi, které jsou
+  otevřené, a jde je přepsat. Uložená místa jde zase odebrat (Odebrat ▸).
+
+  ![Oblíbená místa: složky Windows a Koš](screenshots/cs/places.png)
+
+  ![Vložit vlastní…: jedna složka, nebo oba panely](screenshots/cs/place-add.png)
 - **Sloupce**: klik na záhlaví sloupce řadí, tažením okraje se mění šířka.
 - **Lišta mezi panely**: tažením se mění šířka panelů (dvojklik = půl na půl). Její ikony shora: obrátit výběr
   v aktivním panelu (označené se odznačí, ostatní označí), druhý panel do stejné složky, porovnat soubory, kopírovat (F5), přesunout (F6), zabalit (Alt+F5), nová složka (F7),
@@ -98,7 +103,10 @@ položkami, a když není nic označené, s položkou pod kurzorem.
 - **Táhni a pusť**: přetáhněte položky do druhého panelu nebo na složku – bez klávesy se kopírují, se Shift
   přesouvají. Na panel jde pustit i soubory z Průzkumníka a jiných programů – také přímo z archivu ZIP otevřeného v Průzkumníku. Vždy nejdřív potvrzujete. A naopak: soubory táhnuté z panelu ven z okna jde pustit do Průzkumníka, na plochu nebo do e-mailu v Outlooku (jako přílohu); se Shiftem je cílový program přesune.
 - **Soubory v cloudu** (OneDrive a další cloudy přes Windows): modrý mráček na konci názvu = jen v cloudu, zelená
-  fajfka = stažený, plné zelené kolečko = vždy ponechat na tomto zařízení.
+  fajfka = stažený, plné zelené kolečko = vždy ponechat na tomto zařízení. Složky ukazují svůj stav stejně jako
+  v Průzkumníku.
+- **Archivy** (ZIP, 7z a další, které umí otevřít nainstalovaný plugin) mají v panelech vlastní barvu (na obrázku
+  `Zprávy-2026.zip`); barvu a písmo jde změnit v Nastavení → Vzhled → Archivy v panelech.
 - **Automatické obnovení**: panel se obnoví sám, když se soubory v jeho složce změní, a zachová kurzor
   i označení.
 
@@ -119,7 +127,9 @@ nejdřív zeptá kam – složka druhého panelu je předvyplněná a jde ji zm�
 - Když soubor stejného jména už existuje, program se zeptá: přepsat, přeskočit, nebo uložit pod jiným názvem.
   Nikdy nepřepisuje bez zeptání.
 - **F8** (nebo Delete) přesune položky do koše, **Shift+F8** (Shift+Delete) je smaže trvale – vždy po otázce.
-- **F7** vytvoří složku, **Shift+F4** nový soubor, **F2** přejmenuje položku pod kurzorem.
+- **F7** vytvoří složku, **Shift+F4** nový soubor.
+- **F2** (nebo Shift+F6, nebo další kliknutí na jméno položky, na které už je kurzor) přejmenuje položku přímo
+  v panelu: označené je jméno bez přípony, **Enter** nebo kliknutí jinam nové jméno uloží, **Esc** ho nechá.
 
 ## Prohlížeč (F3)
 
@@ -240,7 +250,8 @@ Ozubené kolečko vpravo dole (nebo **Ctrl+,**) otevře Nastavení:
 
 - **Zobrazení panelů**: pamatovat si složky panelů, zobrazit skryté a systémové soubory, přípona ve vlastním
   sloupci, sloupec s atributy.
-- **Vzhled**: tmavý, světlý, nebo podle Windows.
+- **Vzhled**: tmavý, světlý, nebo podle Windows; barva a písmo archivů v panelech (normální, tučné, kurzíva),
+  nebo zvýraznění archivů vypnout.
 - **Operace na pozadí**: kolik jich běží současně, ponechat dokončené v seznamu.
 - **Jazyk**: čeština, angličtina, slovenština, němčina – nebo vlastní překlad (soubor ve složce Languages).
 - **Pluginy**: viz [Pluginy](#pluginy).
