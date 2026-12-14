@@ -2,6 +2,10 @@
 
 Newest version first. Download: [Releases](https://github.com/boreckye/eqfm-lite/releases).
 
+## 1.10.0 – 2026-12-14
+
+- No changes in the LITE edition.
+
 ## 1.9.0 – 2026-12-14
 
 - **Select menu** (between Files and Commands): **Clear selection**, **Invert selection**, **Select all with the same extension** (by the marked files, or the file under the cursor), **Compare files** and the new **Compare folders**. Invert selection and comparing files moved here from the bar between the panels.
