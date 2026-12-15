@@ -246,7 +246,8 @@ poslední dávku.
 
 ## Nastavení
 
-Ozubené kolečko vpravo dole (nebo **Ctrl+,**) otevře Nastavení:
+Ozubené kolečko vpravo dole (nebo **Ctrl+,**) otevře Nastavení. Stránky jsou vlevo; okno jde zvětšit a zmenšit
+tažením za pravý dolní roh.
 
 - **Zobrazení panelů**: pamatovat si složky panelů, zobrazit skryté a systémové soubory, přípona ve vlastním
   sloupci, sloupec s atributy.
@@ -290,6 +291,7 @@ Další pluginy se stahují zvlášť:
 |--------|---------|
 | **Atributy souborů** | Mění atributy označených souborů a složek ve vlastním okně. |
 | **Skenování do složky** | Naskenuje dokument skenerem připojeným k Windows a uloží ho jako PDF do složky panelu (tlačítko skeneru na pravém konci lišty nad každým panelem). |
+| **EQ 1Cloud** | Cloudové složky, které Windows synchronizují (OneDrive, Dropbox, iCloud…): vždy ponechat v zařízení, uvolnit místo, stáhnout – pro označené soubory a složky. |
 | **Záchranný disk** | Vytvoří záchranný USB disk tohoto počítače s prostředím pro obnovení Windows – spustí se z něj Oprava při spuštění, Obnovení systému nebo příkazový řádek, i když Windows nenastartují. |
 
 Stáhnete je z vydání [**plugins**](https://github.com/boreckye/eqfm-lite/releases/tag/plugins) a zip nainstalujete

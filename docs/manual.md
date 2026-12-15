@@ -252,7 +252,8 @@ reverts the last batch.
 
 ## Settings
 
-The gear icon at the bottom right (or **Ctrl+,**) opens Settings:
+The gear icon at the bottom right (or **Ctrl+,**) opens Settings. Its pages are listed on the left; the window
+gets bigger or smaller by dragging its bottom right corner.
 
 - **Panel display**: remember the panels' folders, show hidden and system files, the extension in its own
   column, the attribute column.
@@ -296,6 +297,7 @@ More plugins are downloaded separately:
 |--------|--------------|
 | **File attributes** | Changes the attributes of the marked files and folders in a window of its own. |
 | **Scan to folder** | Scans a document with a scanner connected to Windows and saves it as a PDF into the panel's folder (the scanner button at the right end of the bar above each panel). |
+| **EQ 1Cloud** | Cloud folders that Windows synchronises (OneDrive, Dropbox, iCloud…): keep on this device, free up space, download – for the marked files and folders. |
 | **Rescue drive** | Creates a rescue USB drive of this computer with the Windows Recovery Environment – Startup Repair, System Restore or the command prompt start from it even when Windows won't. |
 
 Download them from the release [**plugins**](https://github.com/boreckye/eqfm-lite/releases/tag/plugins) and
