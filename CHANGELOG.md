@@ -2,6 +2,10 @@
 
 Newest version first. Download: [Releases](https://github.com/boreckye/eqfm-lite/releases).
 
+## 1.13.0 – 2026-12-15
+
+- No changes in the LITE edition.
+
 ## 1.12.0 – 2026-12-15
 
 - **A new look for the EQ Rescue USB plugin's window** – like the Settings window: the name with a description at the top, clear cards, buttons of the same size.
