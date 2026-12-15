@@ -2,6 +2,11 @@
 
 Newest version first. Download: [Releases](https://github.com/boreckye/eqfm-lite/releases).
 
+## 1.11.0 – 2026-12-15
+
+- **A new look for the Settings window**: the pages in a side bar with icons, each page with a title and a short description, the options neatly in boxes, the OK / Cancel / Apply buttons the same size.
+- **The Settings window can be resized** by dragging its bottom-right corner; in a smaller window the list of pages and the page scroll.
+
 ## 1.10.2 – 2026-12-15
 
 - No changes in the LITE edition.
