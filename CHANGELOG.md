@@ -2,6 +2,12 @@
 
 Newest version first. Download: [Releases](https://github.com/boreckye/eqfm-lite/releases).
 
+## 1.16.0 – 2026-12-16
+
+- The file panel no longer jumps when an arrow key is held down, and no empty space appears below the last file – the list scrolls smoothly row by row.
+- The rows in the panels are more compact (no gaps between rows) – more files fit on the screen.
+- PgUp / PgDn move the cursor by a whole page of the panel (before: always 20 rows).
+
 ## 1.15.0 – 2026-12-15
 
 - No changes in the LITE edition.
