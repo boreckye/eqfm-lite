@@ -78,6 +78,7 @@ size. Most commands work on the marked items, or on the item under the cursor wh
 | Ctrl+H | favourite places |
 | Ctrl+F3 / F4 / F5 / F6 | sort by name / extension / date / size (again = reverse) |
 | Ctrl+R | refresh the panels |
+| Ctrl+F2 / Ctrl+Shift+F1 | show the panel as a list / thumbnails |
 | Ctrl+, | settings |
 | F1 | help and About |
 
@@ -112,6 +113,19 @@ size. Most commands work on the marked items, or on the item under the cursor wh
   panels.
 - **Automatic refresh**: a panel refreshes itself when files in its folder change, keeping the cursor and the
   marks.
+
+### Panel view (menu View)
+
+Each panel can show its contents in its own way and remembers it for the next start:
+
+- **List** (Ctrl+F2) – rows with the columns Name, Size, Modified and Attributes.
+- **Thumbnails** (Ctrl+Shift+F1) – a grid with previews of pictures, videos and documents as Windows shows them;
+  other files and folders have an icon. The arrows move around the grid; marking, renaming (F2) and drag and drop
+  work as in the list.
+
+  ![The right panel with the Photos folder in the Thumbnails view](screenshots/en/thumbs.png)
+- **Preview in the other panel** (Ctrl+Q) – the contents of the file under the cursor right in the other panel – is
+  only in the PRO edition.
 
 The program can also look light: Settings → Appearance → Light (or Like Windows).
 
@@ -334,6 +348,7 @@ EQ File Manager PRO is the same program without the limits of LITE, for business
 | Plugins to download | by hand from the release *plugins* | right in the program (Settings → Plugins), checked by signature |
 | New versions | download by hand | automatic updates, checked by signature |
 | Splash screen | at every start | can be turned off |
+| Preview in the other panel (Ctrl+Q) | no | yes |
 
 Everything else – the panels, copying, viewer, archives, comparison, search, multi-rename, settings – is the
 same in both editions. PRO needs a license for one major version (e.g. 1.x); without it, it runs with the limits

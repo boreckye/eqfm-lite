@@ -78,6 +78,7 @@ položkami, a když není nic označené, s položkou pod kurzorem.
 | Ctrl+H | oblíbená místa |
 | Ctrl+F3 / F4 / F5 / F6 | řadit podle názvu / přípony / data / velikosti (znovu = obráceně) |
 | Ctrl+R | obnovit panely |
+| Ctrl+F2 / Ctrl+Shift+F1 | zobrazit panel jako seznam / miniatury |
 | Ctrl+, | nastavení |
 | F1 | nápověda a O programu |
 
@@ -109,6 +110,18 @@ položkami, a když není nic označené, s položkou pod kurzorem.
   `Zprávy-2026.zip`); barvu a písmo jde změnit v Nastavení → Vzhled → Archivy v panelech.
 - **Automatické obnovení**: panel se obnoví sám, když se soubory v jeho složce změní, a zachová kurzor
   i označení.
+
+### Zobrazení panelu (menu Zobrazit)
+
+Každý panel může ukazovat obsah jinak a pamatuje si to i po dalším spuštění:
+
+- **Seznam** (Ctrl+F2) – řádky se sloupci Název, Velikost, Změněno a Atributy.
+- **Miniatury** (Ctrl+Shift+F1) – mřížka s náhledy obrázků, videí a dokumentů tak, jak je ukazují Windows;
+  ostatní soubory a složky mají ikonu. Šipky se pohybují po mřížce, označování, přejmenování (F2) i táhni a pusť
+  fungují jako v seznamu.
+
+  ![Pravý panel se složkou Fotky v zobrazení Miniatury](screenshots/cs/thumbs.png)
+- **Náhled v druhém panelu** (Ctrl+Q) – obsah souboru pod kurzorem přímo v druhém panelu – je jen v edici PRO.
 
 Program může být i světlý: Nastavení → Vzhled → Světlý (nebo Podle Windows).
 
@@ -327,6 +340,7 @@ EQ File Manager PRO je stejný program bez omezení LITE, pro firemní i komerč
 | Pluginy ke stažení | ručně z vydání *plugins* | přímo v programu (Nastavení → Pluginy), kontrolované podpisem |
 | Nové verze | stáhnout ručně | automatické aktualizace, kontrolované podpisem |
 | Úvodní obrazovka | při každém spuštění | jde vypnout |
+| Náhled v druhém panelu (Ctrl+Q) | ne | ano |
 
 Všechno ostatní – panely, kopírování, prohlížeč, archivy, porovnání, hledání, hromadné přejmenování, nastavení – je
 v obou edicích stejné. PRO potřebuje licenci pro jednu hlavní verzi (např. 1.x); bez ní běží s omezeními LITE.

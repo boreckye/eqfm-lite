@@ -11,6 +11,7 @@ A two-panel file manager for Windows – fast, portable, no installation.
 ## Features
 
 - two panels, keyboard driven: F3 view, F4 edit, F5 copy, F6 move, F7 new folder, F8 delete
+- each panel as a list or as thumbnails of pictures, videos and documents (menu View)
 - copying and moving in the background; asks on conflicts, never overwrites or deletes without confirmation
 - drag and drop between the panels and from Explorer; cloud file status (OneDrive) like in Explorer
 - ZIP and 7z archives, file viewer, Markdown preview with Mermaid diagrams, Word document (.docx) preview, file
