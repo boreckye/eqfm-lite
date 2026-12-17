@@ -2,6 +2,11 @@
 
 Newest version first. Download: [Releases](https://github.com/boreckye/eqfm-lite/releases).
 
+## 1.17.0 – 2026-12-17
+
+- New **View** menu: a panel can show **thumbnails** (Ctrl+Shift+F1) – photos, videos, PDFs and other files as previews from Windows, the same as in Explorer – and back the **list** (Ctrl+F2). Each panel remembers its view; arrows, marking, the mouse and F2 work in thumbnails too.
+- F5 in an open archive with the cursor on ".." (right after opening the archive) no longer does nothing – the program tells you to select what to extract.
+
 ## 1.16.0 – 2026-12-16
 
 - The file panel no longer jumps when an arrow key is held down, and no empty space appears below the last file – the list scrolls smoothly row by row.
