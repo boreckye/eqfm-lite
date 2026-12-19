@@ -214,6 +214,11 @@ program meanwhile.
 - **Compare contents** reads the files instead of trusting date and size; files with the same contents then count as
   identical.
 - **Leave out** skips files and folders by masks separated with a semicolon, for example `*.tmp;node_modules`.
+- **Profiles** save the whole setup under a name: both folders, the mode, the contents comparison and the masks
+  (Profiles → Save as profile…). Choose a profile from the Profiles menu and the window switches to it and compares;
+  handy for folders you synchronize again and again (a backup, a website), without opening the folders in the panels
+  first. The bin button next to a profile deletes it. When a folder of the profile is gone, the window says so and
+  switches nothing.
 - Double-click a row with two files (or right-click → Compare files) to open their comparison. **F5** compares the
   folders again, **Esc** closes the window.
 - **Synchronize** runs the proposed steps as an ordinary background operation. Files that already exist on the other side are overwritten. Whatever is deleted goes **only to the

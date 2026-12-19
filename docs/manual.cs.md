@@ -205,12 +205,16 @@ a pomůže srovnat jejich obsah. Okno je samostatné a program mezitím jde dál
   (co je navíc vpravo, půjde do koše) a *Zrcadlit ←* naopak.
 - **Porovnat obsah** čte soubory a nespoléhá na datum a velikost; soubory se stejným obsahem pak počítají jako shodné.
 - **Vynechat** přeskočí soubory a složky podle masek oddělených středníkem, třeba `*.tmp;node_modules`.
+- **Profily** uloží celé nastavení pod názvem: obě složky, režim, porovnání obsahu a masky (Profily → Uložit jako profil…).
+  Z nabídky Profily se pak profil vybere a okno se přepne a porovná; hodí se pro složky, které synchronizujete
+  opakovaně (záloha, web), a nemusíte kvůli tomu otevírat složky v panelech. Koš u profilu ho smaže. Když složka
+  profilu už není, okno to napíše a nic nepřepne.
 - Dvojklik na řádek se dvěma soubory (nebo pravé tlačítko → Porovnat soubory) otevře jejich porovnání. **F5** složky
   porovná znovu, **Esc** okno zavře.
 - Tlačítko **Synchronizovat** provede navržené kroky jako běžnou operaci na pozadí. Soubory, které už na druhé straně jsou, se přepíšou. Co se maže, jde **jen do koše** a vždy po potvrzení
   s počtem položek. Odkazy (junctiony, symlinky) se nesledují. Po skončení se složky porovnají znovu.
 
-Okno pamatuje režim, volbu porovnání obsahu a masky pro příště. Složky v archivu, ve výsledcích hledání ani složky
+Okno si pamatuje režim, volbu porovnání obsahu a masky i pro příště. Složky v archivu, ve výsledcích hledání ani složky
 uvnitř sebe navzájem synchronizovat nejdou.
 
 ## Hledání
