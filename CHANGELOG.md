@@ -2,6 +2,10 @@
 
 Newest version first. Download: [Releases](https://github.com/boreckye/eqfm-lite/releases).
 
+## 1.20.1 – 2026-12-19
+
+- No changes in the LITE edition.
+
 ## 1.20.0 – 2026-12-19
 
 - New command **Test archive** (Commands menu, Alt+Shift+F9): goes through all items of an archive and shows that it is fine, or lists the damaged ones. It works in an open archive and on the archive under the cursor; Esc cancels the test. It needs an archive plugin that can test.
