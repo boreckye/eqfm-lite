@@ -2,6 +2,11 @@
 
 Newest version first. Download: [Releases](https://github.com/boreckye/eqfm-lite/releases).
 
+## 1.19.0 – 2026-12-19
+
+- In the **Synchronize folders** window the settings can be saved as a **profile** (button Profiles → Save as profile…): both folders, the mode, the contents comparison and the masks. A profile is then chosen from the menu and the window switches to it and compares at once, so it is not limited to the folders of the panels. A profile is deleted with the bin button in the menu.
+- When the program or a plugin crashes, a record is left for finding the cause (also after a crash that the program used to end silently). The message about a crashed plugin now says where the record is; the folder of records keeps only the last 20.
+
 ## 1.18.0 – 2026-12-19
 
 - New **Folder synchronization** (Select → Synchronize folders…, Ctrl+Shift+F2): a window with a tree of both folders and their subfolders shows what is only on one side, what is newer and what differs, and suggests a copy direction for each row that you can change with one click. You can turn on comparing the file contents (not just date and size), skip files and folders by masks (for example `*.tmp;node_modules`) and choose mirroring, where the other side becomes exactly like the first. Deleting goes only to the Recycle Bin and always after a confirmation with the number of items. The synchronization runs in the background among the other operations.
