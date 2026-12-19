@@ -2,6 +2,12 @@
 
 Newest version first. Download: [Releases](https://github.com/boreckye/eqfm-lite/releases).
 
+## 1.21.0 – 2026-12-19
+
+- **Encrypted archives** (EQ Archiv 1.2): when packing into ZIP or 7z you can tick **Encrypt (AES-256)** and enter a password (twice); 7z also encrypts the file names (can be turned off in Settings → Plugins). An encrypted archive opens, extracts and tests after the password is entered. The program keeps the password in memory only until it exits and never saves it. Adding a file to an encrypted archive keeps it encrypted.
+- An archive plugin can have its own options, shown in the program's look: in **Settings → Plugins** (defaults) and in the **Pack** dialog (for one archive). EQ Archiv 1.2 offers for 7z the method (LZMA2, PPMd, BZip2, Deflate), level, solid archive, number of threads and a filter for programs (.exe, .dll); for ZIP the method (Store, Deflate, BZip2) and level. The chosen compression is also used when adding to an archive and deleting from it.
+- New commands **Extract…** (Alt+F9) and **Extract to subfolder** (Commands menu and the archive's context menu): extracts the whole archive under the cursor into the other panel's folder, or into a subfolder named after the archive. The target can be changed in the dialog; several marked archives are extracted as separate background jobs.
+
 ## 1.20.1 – 2026-12-19
 
 - No changes in the LITE edition.
