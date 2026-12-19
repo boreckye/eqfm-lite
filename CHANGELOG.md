@@ -2,6 +2,17 @@
 
 Newest version first. Download: [Releases](https://github.com/boreckye/eqfm-lite/releases).
 
+## 1.20.0 – 2026-12-19
+
+- New command **Test archive** (Commands menu, Alt+Shift+F9): goes through all items of an archive and shows that it is fine, or lists the damaged ones. It works in an open archive and on the archive under the cursor; Esc cancels the test. It needs an archive plugin that can test.
+- New command **Open as archive (by content)** (Commands menu, Ctrl+PageDown): a file with an unknown extension (a renamed archive, a self-extracting .exe) is offered to the archive plugins that can recognise an archive by its content; the first one that does opens it.
+- Enter or a double-click on a file inside an archive extracts it to a temporary folder and opens it with its associated program. The temporary files are deleted at the next start of the program after one day.
+- Files extracted from an archive get the date of the archive entry, even when the plugin does not set it itself.
+- Archive plugins that have their own settings have a gear button in Settings → Plugins and a **Compression settings…** button in the Pack dialog (Alt+F5); plugins that can encrypt add the **Encrypt** option (the password is entered in the plugin's own window).
+- Closing the password window of an archive plugin ends the extraction without an error.
+- Windows of archive plugins (for example the password prompt) come to the front, and the program does not take it for frozen while they are open.
+- EQ Archiv from plugin version 1.1 is the file eqarc.eqpa (the program's own plugin extension). The plugin package also contains eqarc.wcx64 for older programs; **from program version 1.50 only eqarc.eqpa** – programs older than 1.20 will then not use a newer EQ Archiv.
+
 ## 1.19.3 – 2026-12-19
 
 - No changes in the LITE edition.
@@ -70,7 +81,7 @@ Newest version first. Download: [Releases](https://github.com/boreckye/eqfm-lite
 ## 1.9.0 – 2026-12-14
 
 - **Select menu** (between Files and Commands): **Clear selection**, **Invert selection**, **Select all with the same extension** (by the marked files, or the file under the cursor), **Compare files** and the new **Compare folders**. Invert selection and comparing files moved here from the bar between the panels.
-- **Compare folders** (Shift+F2, as in Total Commander): in both panels it marks what the other panel lacks and files newer than the file of the same name in the other panel; files with the same date but a different size are marked in both. Subfolders are not compared. A summary is in the status line. Renaming stays on F2 and Shift+F6.
+- **Compare folders** (Shift+F2): in both panels it marks what the other panel lacks and files newer than the file of the same name in the other panel; files with the same date but a different size are marked in both. Subfolders are not compared. A summary is in the status line. Renaming stays on F2 and Shift+F6.
 - **New keys**: Num * inverts the selection, Num − clears it.
 - **A key held down** runs its command only once (e.g. F8 no longer opens the question again and again).
 - **Dialog windows** have square corners like the start-up screen.
@@ -83,7 +94,7 @@ Newest version first. Download: [Releases](https://github.com/boreckye/eqfm-lite
 
 ## 1.7.0 – 2026-12-14
 
-- **Renaming right in the panel**: F2, Shift+F6 or another click on the name of the item that already has the cursor lets you edit the name right in the panel (as in Total Commander). Enter or a click elsewhere saves it, Esc leaves it. The window for renaming one item is gone.
+- **Renaming right in the panel**: F2, Shift+F6 or another click on the name of the item that already has the cursor lets you edit the name right in the panel. Enter or a click elsewhere saves it, Esc leaves it. The window for renaming one item is gone.
 - **Favourite places – one folder**: in **Add your own…** you can choose **One folder** (opens in the active panel) or **Both panels** (both switch, as before).
 - **Favourite places – Recycle Bin**: the Recycle Bin is at the end of the menu; it opens in Explorer, where you can restore or empty it.
 
