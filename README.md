@@ -15,7 +15,7 @@ A two-panel file manager for Windows – fast, portable, no installation.
 - copying and moving in the background; asks on conflicts, never overwrites or deletes without confirmation
 - drag and drop between the panels and from Explorer; cloud file status (OneDrive) like in Explorer
 - ZIP and 7z archives, file viewer, Markdown preview with Mermaid diagrams, Word document (.docx) preview, file
-  comparison, search with a search definition, multi-rename with a preview
+  comparison, folder synchronization, search with a search definition, multi-rename with a preview
 - plugins with a plugin manager: install, update, uninstall, switch on and off; each runs in a separate process
 - dark and light theme; English, Czech, Slovak and German
 

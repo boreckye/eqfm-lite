@@ -14,6 +14,7 @@ This manual is for **EQ File Manager LITE**, the free edition. What the PRO edit
 - [Viewer (F3)](#viewer-f3)
 - [Markdown and Word documents](#markdown-and-word-documents)
 - [Comparing files](#comparing-files)
+- [Synchronizing folders](#synchronizing-folders)
 - [Search](#search)
 - [Archives](#archives)
 - [Multi-rename](#multi-rename)
@@ -194,6 +195,33 @@ highlighted, and so are the changed characters inside them.
 - The map on the right shows all changes – click it to go there.
 - Whitespace, letter case and line endings can be ignored (the boxes at the top). **F5** reloads, **Esc** closes.
 - An external comparison program (e.g. WinMerge) can be set in Settings → Comparison.
+
+## Synchronizing folders
+
+**Select → Synchronize folders…** (**Ctrl+Shift+F2**) compares the folder of the left panel with the folder of the right
+panel, subfolders included, and helps you make their contents the same. The window is separate and you can keep using the
+program meanwhile.
+
+![Synchronizing the folders website and website-backup: seven files will be copied to the right](screenshots/en/sync.png)
+
+- Each row shows the file or folder on both sides and an **arrow** with the direction of copying. The program proposes
+  it itself (the newer file replaces the older one, what is missing is added); **click the arrow** to change it
+  (right, left, nothing).
+- The buttons above the list (**Only left**, **Only right**, **Left newer**, **Right newer**, **Differ**, **Same**)
+  with the row counts hide and show the groups. Identical files are hidden.
+- **Mode** decides what is proposed: *By date* deletes nothing, *Mirror →* makes the right folder an exact copy of
+  the left one (what is extra on the right goes to the Recycle Bin) and *Mirror ←* the other way round.
+- **Compare contents** reads the files instead of trusting date and size; files with the same contents then count as
+  identical.
+- **Leave out** skips files and folders by masks separated with a semicolon, for example `*.tmp;node_modules`.
+- Double-click a row with two files (or right-click → Compare files) to open their comparison. **F5** compares the
+  folders again, **Esc** closes the window.
+- **Synchronize** runs the proposed steps as an ordinary background operation. Files that already exist on the other side are overwritten. Whatever is deleted goes **only to the
+  Recycle Bin** and always after a confirmation with the number of items. Links (junctions, symlinks) are not
+  followed. When it is done, the folders are compared again.
+
+The window remembers the mode, the contents option and the masks for next time. Folders inside an archive, in
+search results, or one inside the other cannot be synchronized.
 
 ## Search
 

@@ -14,6 +14,7 @@ v části [EQ File Manager PRO](#eq-file-manager-pro).
 - [Prohlížeč (F3)](#prohlížeč-f3)
 - [Markdown a dokumenty Word](#markdown-a-dokumenty-word)
 - [Porovnání souborů](#porovnání-souborů)
+- [Synchronizace složek](#synchronizace-složek)
 - [Hledání](#hledání)
 - [Archivy](#archivy)
 - [Hromadné přejmenování](#hromadné-přejmenování)
@@ -188,6 +189,29 @@ zvýrazněné, a v nich i změněné znaky.
 - Mapa vpravo ukazuje všechny změny – kliknutím na ni tam přejdete.
 - Mezery, velikost písmen a konce řádků jde ignorovat (volby nahoře). **F5** načte znovu, **Esc** zavře.
 - Externí program pro porovnání (např. WinMerge) jde nastavit v Nastavení → Porovnání.
+
+## Synchronizace složek
+
+Příkaz **Vybrat → Synchronizovat složky…** (**Ctrl+Shift+F2**) porovná složku levého a pravého panelu včetně podsložek
+a pomůže srovnat jejich obsah. Okno je samostatné a program mezitím jde dál používat.
+
+![Synchronizace složek web a web-zaloha: sedm souborů se zkopíruje doprava](screenshots/cs/sync.png)
+
+- Každý řádek ukazuje soubor nebo složku na obou stranách a **šipku** se směrem kopírování. Program ji navrhne sám
+  (novější přepíše starší, co chybí, se doplní); **kliknutím na šipku** ji změníte (doprava, doleva, nic).
+- Tlačítka nad seznamem (**Jen vlevo**, **Jen vpravo**, **Vlevo novější**, **Vpravo novější**, **Liší se**, **Shodné**)
+  s počty řádků skryjí a ukážou jednotlivé skupiny. Shodné soubory jsou skryté.
+- **Režim** určuje, co se navrhne: *Podle data* nic nemaže, *Zrcadlit →* udělá z pravé složky přesnou kopii levé
+  (co je navíc vpravo, půjde do koše) a *Zrcadlit ←* naopak.
+- **Porovnat obsah** čte soubory a nespoléhá na datum a velikost; soubory se stejným obsahem pak počítají jako shodné.
+- **Vynechat** přeskočí soubory a složky podle masek oddělených středníkem, třeba `*.tmp;node_modules`.
+- Dvojklik na řádek se dvěma soubory (nebo pravé tlačítko → Porovnat soubory) otevře jejich porovnání. **F5** složky
+  porovná znovu, **Esc** okno zavře.
+- Tlačítko **Synchronizovat** provede navržené kroky jako běžnou operaci na pozadí. Soubory, které už na druhé straně jsou, se přepíšou. Co se maže, jde **jen do koše** a vždy po potvrzení
+  s počtem položek. Odkazy (junctiony, symlinky) se nesledují. Po skončení se složky porovnají znovu.
+
+Okno pamatuje režim, volbu porovnání obsahu a masky pro příště. Složky v archivu, ve výsledcích hledání ani složky
+uvnitř sebe navzájem synchronizovat nejdou.
 
 ## Hledání
 
