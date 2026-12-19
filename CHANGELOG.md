@@ -2,6 +2,10 @@
 
 Newest version first. Download: [Releases](https://github.com/boreckye/eqfm-lite/releases).
 
+## 1.18.0 – 2026-12-19
+
+- New **Folder synchronization** (Select → Synchronize folders…, Ctrl+Shift+F2): a window with a tree of both folders and their subfolders shows what is only on one side, what is newer and what differs, and suggests a copy direction for each row that you can change with one click. You can turn on comparing the file contents (not just date and size), skip files and folders by masks (for example `*.tmp;node_modules`) and choose mirroring, where the other side becomes exactly like the first. Deleting goes only to the Recycle Bin and always after a confirmation with the number of items. The synchronization runs in the background among the other operations.
+
 ## 1.17.0 – 2026-12-17
 
 - New **View** menu: a panel can show **thumbnails** (Ctrl+Shift+F1) – photos, videos, PDFs and other files as previews from Windows, the same as in Explorer – and back the **list** (Ctrl+F2). Each panel remembers its view; arrows, marking, the mouse and F2 work in thumbnails too.
