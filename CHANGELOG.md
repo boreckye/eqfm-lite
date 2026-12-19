@@ -2,6 +2,10 @@
 
 Newest version first. Download: [Releases](https://github.com/boreckye/eqfm-lite/releases).
 
+## 1.19.1 – 2026-12-19
+
+- No changes in the LITE edition.
+
 ## 1.19.0 – 2026-12-19
 
 - In the **Synchronize folders** window the settings can be saved as a **profile** (button Profiles → Save as profile…): both folders, the mode, the contents comparison and the masks. A profile is then chosen from the menu and the window switches to it and compares at once, so it is not limited to the folders of the panels. A profile is deleted with the bin button in the menu.
