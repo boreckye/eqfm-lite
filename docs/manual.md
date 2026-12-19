@@ -264,6 +264,22 @@ and delete them (F8).
 folders (paths), and whether to move the files into the archive (the originals then go to the Recycle Bin). If
 the archive exists, the program offers to add to it.
 
+![The Pack dialog: compression options and encryption](screenshots/en/pack.png)
+
+The Pack dialog also offers the **compression options** of the chosen format (for 7z the method, level, solid
+archive, threads and a filter for programs; for ZIP the method and level) – they apply to this archive only. The
+defaults are set in **Settings → Plugins → Options…** (under EQ Archive).
+
+![Settings → Plugins → Options: the default compression of ZIP and 7z](screenshots/en/settings-plugin-options.png)
+
+**Encryption:** tick **Encrypt (AES-256)** and enter the password twice; 7z also encrypts the file names (can be
+turned off in Settings → Plugins → Options). An encrypted archive asks for the password on **Enter**; then it can be
+opened, extracted and tested. The program keeps the password in memory until it exits and never saves it – without
+it the archive cannot be recovered. Adding a file to an encrypted archive keeps it encrypted.
+
+**Alt+F9** (Commands → Extract…) extracts the whole archive under the cursor into the other panel, **Extract to
+subfolder** into a folder named after the archive. **Alt+Shift+F9** tests the archive and shows damaged items.
+
 Before an archive is changed, the program makes a backup copy next to it and removes it after success; if the
 change fails, the archive is restored (Settings → Plugins → Back up an archive before changing it).
 
@@ -328,13 +344,16 @@ own, so an error in a plugin does not bring the file manager down.
 **off** (it stays installed but is not used – takes effect with OK or Apply) or **uninstalled** (its files go to
 the Recycle Bin). **Install plugin…** takes a plugin package (`.zip`) or a plugin file (`.wcx64`, `.wcx`, `.dll`,
 `pluginst.inf`) – it works at once. Installing the zip of a plugin that is installed already **updates** it.
-64-bit archive plugins for Total Commander (`.wcx64`) work too.
+64-bit archive plugins for Total Commander (`.wcx64`) work too. The program's own plugins have the extension `.eqpa`
+(archives); EQ Archive has it from plugin version 1.1, and its package also holds a `.wcx64` file for older programs –
+**from program version 1.50 on, only the `.eqpa`** (programs older than 1.20 will not be able to use newer versions of
+EQ Archive then).
 
 The program comes with three plugins:
 
 | Plugin | What it does |
 |--------|--------------|
-| **EQ Archive** | ZIP and 7z: open, extract, pack, add, delete. |
+| **EQ Archive** | ZIP and 7z: open, extract, pack (compression options, AES-256 encryption), add, delete, test. |
 | **EQ Markdown** | Preview of `.md` files including Mermaid diagrams. |
 | **EQ Docx** | Preview of Word documents (`.docx`) without Microsoft Office. |
 

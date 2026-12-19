@@ -253,6 +253,22 @@ soubory prohlížet (F3), rozbalit do druhého panelu (F5), přidávat (F5 / F6 
 složky (cesty) a jestli soubory do archivu přesunout (originály pak jdou do koše). Když archiv už existuje,
 program nabídne do něj přidat.
 
+![Okno Zabalit: volby komprese a šifrování](screenshots/cs/pack.png)
+
+Okno Zabalit nabízí i **volby komprese** zvoleného formátu (u 7z metoda, úroveň, solid archiv, vlákna, filtr pro
+programy; u ZIP metoda a úroveň) – platí jen pro tento archiv. Výchozí hodnoty se nastavují v **Nastavení → Pluginy →
+Volby…** (u EQ Archivu).
+
+![Nastavení → Pluginy → Volby: výchozí komprese ZIP a 7z](screenshots/cs/settings-plugin-options.png)
+
+**Šifrování:** zaškrtněte **Zašifrovat (AES-256)** a zadejte heslo dvakrát; u 7z se šifrují i názvy souborů (jde vypnout
+v Nastavení → Pluginy → Volby). Šifrovaný archiv se po **Enter** zeptá na heslo, pak jde otevřít, rozbalit i otestovat.
+Heslo si program pamatuje jen v paměti do konce běhu, nikam ho neukládá – bez něj se archiv obnovit nedá.
+Přidání souboru do šifrovaného archivu šifrování zachová.
+
+**Alt+F9** (Příkazy → Rozbalit…) rozbalí celý archiv pod kurzorem do druhého panelu, **Rozbalit do podsložky**
+do složky pojmenované podle archivu. **Alt+Shift+F9** archiv otestuje a ukáže případné vadné položky.
+
 Před úpravou archivu program vedle něj vytvoří zálohu a po úspěchu ji smaže; když se úprava nepovede, archiv se
 obnoví (Nastavení → Pluginy → Před úpravou archivu vytvořit zálohu).
 
@@ -316,13 +332,15 @@ vlastním procesu, takže chyba v pluginu správce souborů neshodí.
 nainstalovaný, ale nepoužívá se – platí po OK nebo Použít) nebo **odinstalovat** (jeho soubory jdou do koše).
 **Instalovat plugin…** vezme balíček pluginu (`.zip`) nebo soubor pluginu (`.wcx64`, `.wcx`, `.dll`,
 `pluginst.inf`) – funguje hned. Instalace zipu pluginu, který už je nainstalovaný, ho **aktualizuje**. Fungují
-i 64bitové pluginy archivů pro Total Commander (`.wcx64`).
+i 64bitové pluginy archivů pro Total Commander (`.wcx64`). Vlastní pluginy programu mají příponu `.eqpa` (archivy);
+EQ Archiv ji má od verze pluginu 1.1 a jeho balíček obsahuje pro starší programy i soubor `.wcx64` – **od verze
+programu 1.50 už jen `.eqpa`** (programy starší než 1.20 pak novější EQ Archiv nepoužijí).
 
 Součástí programu jsou tři pluginy:
 
 | Plugin | Co dělá |
 |--------|---------|
-| **EQ Archiv** | ZIP a 7z: otevřít, rozbalit, zabalit, přidat, smazat. |
+| **EQ Archiv** | ZIP a 7z: otevřít, rozbalit, zabalit (volby komprese, šifrování AES-256), přidat, smazat, otestovat. |
 | **EQ Markdown** | Náhled souborů `.md` včetně diagramů Mermaid. |
 | **EQ Docx** | Náhled dokumentů Word (`.docx`) bez Microsoft Office. |
 
