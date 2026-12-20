@@ -2,6 +2,12 @@
 
 Newest version first. Download: [Releases](https://github.com/boreckye/eqfm-lite/releases).
 
+## 1.25.0 – 2026-12-20
+
+- EQ QuickScan: new choice **Save under another name…** in the question after a page (a small window to name the set; it offers the name mask you typed last time). The question after each page can be turned off in the scan settings (the scan is then saved right away); holding Shift when the scan starts shows it anyway.
+- EQ QuickScan: the name of the scanned file can be set in the scan settings (placeholders {date} and {time}), e.g. MY_PREFIX_EQSCAN_{date}_{time}.
+- The scanner button above the panel has a new icon (a scanner with its lid and a sheet).
+
 ## 1.24.0 – 2026-12-20
 
 - EQ QuickScan: the scan settings are kept next to the file manager's settings (eqfm.ini) and move with them; the settings window can also pick a folder of your own.
