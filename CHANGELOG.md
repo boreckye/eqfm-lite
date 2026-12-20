@@ -2,6 +2,10 @@
 
 Newest version first. Download: [Releases](https://github.com/boreckye/eqfm-lite/releases).
 
+## 1.26.0 – 2026-12-20
+
+- The program now starts also on a computer without OpenGL (Remote Desktop, a virtual machine, an old driver): when the window can't be opened, the program restarts itself with software rendering. It can also be forced by hand with the `--software` switch (e.g. in a shortcut).
+
 ## 1.25.0 – 2026-12-20
 
 - EQ QuickScan: new choice **Save under another name…** in the question after a page (a small window to name the set; it offers the name mask you typed last time). The question after each page can be turned off in the scan settings (the scan is then saved right away); holding Shift when the scan starts shows it anyway.
