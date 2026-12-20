@@ -2,6 +2,11 @@
 
 Newest version first. Download: [Releases](https://github.com/boreckye/eqfm-lite/releases).
 
+## 1.23.0 – 2026-12-20
+
+- EQ QuickScan (scanning): has its own settings instead of the Windows scan window – new command **Scan settings…** (resolution, colour, paper size, glass / document feeder); the scan then runs straight away. The Windows window can be turned on in the settings. A document feeder scans all its sheets at once.
+- The plugins have new names: **EQ Rescue Disk** (was Rescue drive / EQ Záchranný disk) and **EQ QuickScan** (was Scan to folder / ScanToFolder) – in the Commands menu, in the plugin list and in their windows.
+
 ## 1.22.0 – 2026-12-20
 
 - The **EQ Attr** plugin was removed (it is no longer offered for download). Changing file attributes stays in the program: Commands → Change attributes.
