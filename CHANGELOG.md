@@ -2,6 +2,10 @@
 
 Newest version first. Download: [Releases](https://github.com/boreckye/eqfm-lite/releases).
 
+## 1.24.0 – 2026-12-20
+
+- EQ QuickScan: the scan settings are kept next to the file manager's settings (eqfm.ini) and move with them; the settings window can also pick a folder of your own.
+
 ## 1.23.0 – 2026-12-20
 
 - EQ QuickScan (scanning): has its own settings instead of the Windows scan window – new command **Scan settings…** (resolution, colour, paper size, glass / document feeder); the scan then runs straight away. The Windows window can be turned on in the settings. A document feeder scans all its sheets at once.
