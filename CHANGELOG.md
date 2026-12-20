@@ -2,6 +2,10 @@
 
 Newest version first. Download: [Releases](https://github.com/boreckye/eqfm-lite/releases).
 
+## 1.22.0 – 2026-12-20
+
+- The **EQ Attr** plugin was removed (it is no longer offered for download). Changing file attributes stays in the program: Commands → Change attributes.
+
 ## 1.21.0 – 2026-12-19
 
 - **Encrypted archives** (EQ Archiv 1.2): when packing into ZIP or 7z you can tick **Encrypt (AES-256)** and enter a password (twice); 7z also encrypts the file names (can be turned off in Settings → Plugins). An encrypted archive opens, extracts and tests after the password is entered. The program keeps the password in memory only until it exits and never saves it. Adding a file to an encrypted archive keeps it encrypted.
