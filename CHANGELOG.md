@@ -2,6 +2,10 @@
 
 Newest version first. Download: [Releases](https://github.com/boreckye/eqfm-lite/releases).
 
+## 1.26.2 – 2026-12-25
+
+- Minor fixes and performance tuning.
+
 ## 1.26.1 – 2026-12-24
 
 - Minor fixes and performance tuning.
