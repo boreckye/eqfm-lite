@@ -2,6 +2,15 @@
 
 Newest version first. Download: [Releases](https://github.com/boreckye/eqfm-lite/releases).
 
+## 1.27.0 – 2026-12-27
+
+- New (Settings → Look, Windows only): minimize to the system tray instead of closing. Turned on – the × button
+  and Alt+F4 only hide the window as an icon next to the clock; only Files → Quit really closes the program.
+  The window comes back with a click on the icon, or a chosen key sequence (works even without the window's
+  focus), Ctrl, Ctrl, E, Q by default. Off by default.
+- The "1" key in the viewer (F3) and the Markdown preview did not work on a Czech or Slovak keyboard (it
+  switched to text / preview only elsewhere on the keyboard, where "1" is a "+" sign).
+
 ## 1.26.2 – 2026-12-25
 
 - Minor fixes and performance tuning.
