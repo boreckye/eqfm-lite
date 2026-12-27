@@ -309,13 +309,20 @@ tažením za pravý dolní roh.
 - **Zobrazení panelů**: pamatovat si složky panelů, zobrazit skryté a systémové soubory, přípona ve vlastním
   sloupci, sloupec s atributy.
 - **Vzhled**: tmavý, světlý, nebo podle Windows; barva a písmo archivů v panelech (normální, tučné, kurzíva),
-  nebo zvýraznění archivů vypnout.
+  nebo zvýraznění archivů vypnout. **Schovat do ikony u hodin** (viz níže).
 - **Operace na pozadí**: kolik jich běží současně, ponechat dokončené v seznamu.
 - **Jazyk**: čeština, angličtina, slovenština, němčina – nebo vlastní překlad (soubor ve složce Languages).
 - **Pluginy**: viz [Pluginy](#pluginy).
 - **Porovnání**: vestavěné porovnání nebo externí program.
 - **Editor**: program pro F4.
 - **Soubor nastavení**: kde se nastavení ukládá.
+
+![Nastavení → Vzhled: schování do ikony u hodin, tmavý režim](screenshots/cs/settings-look.png)
+
+**Schovat do ikony u hodin** (jen Windows, na začátku vypnuté): křížek, Alt+F4 i minimalizace okno jen schovají a
+program zůstane jako ikona vedle hodin. Kopírování a další operace běží dál. Okno vrátí klik na ikonu, nebo
+posloupnost kláves (na začátku Ctrl, Ctrl, E, Q), která funguje i z jiných programů; jde ji tu změnit. Program
+doopravdy ukončí Soubory → Ukončit, nebo „Ukončit“ po kliknutí na ikonu pravým tlačítkem.
 
 Nastavení se ukládá do `eqfm.ini` vedle `EQFileManager.exe`, takže program je přenosný (třeba na USB disku).
 Když do té složky nejde zapisovat (například v Program Files), uloží se do `%AppData%\EQFileManager`.

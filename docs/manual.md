@@ -321,13 +321,20 @@ gets bigger or smaller by dragging its bottom right corner.
 - **Panel display**: remember the panels' folders, show hidden and system files, the extension in its own
   column, the attribute column.
 - **Appearance**: dark, light, or like Windows; the colour and the font of archives in the panels (normal, bold,
-  italic), or no highlighting of archives.
+  italic), or no highlighting of archives. **Minimize to the tray** (see below).
 - **Background operations**: how many run at once, keep finished ones in the list.
 - **Language**: English, Czech, Slovak, German – or your own translation (a file in the Languages folder).
 - **Plugins**: see [Plugins](#plugins).
 - **Comparison**: the built-in comparison or an external program.
 - **Editor**: the program for F4.
 - **Settings file**: where the settings are kept.
+
+![Settings → Appearance: minimizing to the tray, the dark colour mode](screenshots/en/settings-look.png)
+
+**Minimize to the tray** (Windows only, off at first): the × button, Alt+F4 and minimizing only hide the window, and
+the program stays as an icon next to the clock. Copying and other operations go on. The window comes back with a
+click on the icon or with a key sequence (Ctrl, Ctrl, E, Q at first) that works from other programs too; you can
+change it here. Files → Quit really closes the program, and so does "Quit" after a right click on the icon.
 
 The settings are saved in `eqfm.ini` next to `EQFileManager.exe`, so the program is portable (e.g. on a USB
 drive). If that folder is not writable (for example in Program Files), they go to `%AppData%\EQFileManager`.
