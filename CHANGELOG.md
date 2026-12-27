@@ -2,6 +2,12 @@
 
 Newest version first. Download: [Releases](https://github.com/boreckye/eqfm-lite/releases).
 
+## 1.28.1 – 2026-12-27
+
+- Fixed: a drive disconnected while the program runs (an image file, a USB drive) disappears from the drive bar, and a
+  panel that was on it goes to drive C: instead of showing an error. A newly connected drive appears in the drive bar by
+  itself, without restarting the program. The same goes for media put into or taken out of drives and card readers.
+
 ## 1.28.0 – 2026-12-27
 
 - Hiding as an icon next to the clock (Settings → Look, Windows only): when it is on, minimizing the window hides it
