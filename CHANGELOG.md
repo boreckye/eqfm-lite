@@ -2,6 +2,13 @@
 
 Newest version first. Download: [Releases](https://github.com/boreckye/eqfm-lite/releases).
 
+## 1.28.0 – 2026-12-27
+
+- Hiding as an icon next to the clock (Settings → Look, Windows only): when it is on, minimizing the window hides it
+  too, just like the × button and Alt+F4.
+- Fixed: when you chose Files → Quit while an operation was running and then cancelled the question, the next click on ×
+  closed the program instead of hiding it.
+
 ## 1.27.0 – 2026-12-27
 
 - New (Settings → Look, Windows only): minimize to the system tray instead of closing. Turned on – the × button
