@@ -2,6 +2,24 @@
 
 Newest version first. Download: [Releases](https://github.com/boreckye/eqfm-lite/releases).
 
+## 1.29.0 – 2026-12-27
+
+- New colour themes (Settings → Appearance): Blue (light with a blue bar), Graphite (neutral dark), Warm (cream light) and
+  High contrast.
+- The height of the rows in the panels can be chosen: compact (as before), medium or airy (Settings → Appearance).
+- Each panel has its own summary at the bottom: the number of items, the marked ones and, new, the free space on the drive.
+- The active panel is easier to spot: a coloured line above it, and the list of the other panel slightly dimmed. The keys
+  F2–F8 at the bottom look like key caps, and Delete turns red under the mouse.
+- Calmer panels: marked items have a green background and a stripe on the left (the whole row used to be red), only the
+  icon of a folder is yellow, the attributes column shows only the attributes that are set, and the title bar and the menu
+  form one band.
+- A unified look of the main window: the drive buttons, the address and the search box are equally high, everything has the
+  same rounding, and the icons between the panels are divided into groups by lines. In a low window all of these icons fit,
+  and in a narrow window the search box gets shorter (its icon used to cover the Commands menu).
+- Renaming in a panel (F2) no longer shifts the rows below the renamed item.
+- The hint of "Minimize to the tray" (Settings → Appearance) also names the second way to quit the program:
+  "Quit" after a right-click on the icon.
+
 ## 1.28.1 – 2026-12-27
 
 - Fixed: a drive disconnected while the program runs (an image file, a USB drive) disappears from the drive bar, and a
