@@ -29,8 +29,8 @@ Requirements: Windows 10 (version 1607 or later) or Windows 11, 64-bit, and grap
 
 ## LITE and PRO
 
-This is **EQ File Manager LITE**, free for personal, non-commercial use. **EQ File Manager PRO** is the same
-program for business and commercial use, with any number of plugins on (LITE: at most 3), plugins only for PRO,
+This is **EQ File Manager LITE**, free for personal and business use. **EQ File Manager PRO** is the same
+program with a paid license and more features: any number of plugins on (LITE: at most 3), plugins only for PRO,
 plugins to download right in the program, automatic updates and a splash screen that can be turned off – see
 [EQ File Manager PRO](docs/manual.md#eq-file-manager-pro) in the manual.
 
@@ -41,7 +41,6 @@ publicly – see [SECURITY.md](SECURITY.md).
 
 ## License
 
-The program is free of charge for private, non-commercial use. **Companies and other commercial use need the
-author's permission** – ask in [Issues](https://github.com/boreckye/eqfm-lite/issues). The source code is not
-public. Terms of use: [LICENSE](LICENSE). Third-party libraries and their licenses are listed in the `licenses`
+The program is free of charge for **personal and business use**, on any number of computers – companies,
+organizations and self-employed persons need no permission. The source code is not public. Terms of use: [LICENSE](LICENSE). Third-party libraries and their licenses are listed in the `licenses`
 folder of the release package.

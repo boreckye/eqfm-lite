@@ -383,11 +383,11 @@ a informace o systému – **Zkopírovat informace** je dá do schránky pro hl�
 
 ## EQ File Manager PRO
 
-EQ File Manager PRO je stejný program bez omezení LITE, pro firemní i komerční použití:
+EQ File Manager PRO je stejný program bez omezení LITE:
 
 | | LITE | PRO |
 |---|---|---|
-| Použití | zdarma pro osobní, nekomerční použití | plná verze pro firemní i komerční použití |
+| Cena | zdarma pro osobní i firemní použití | placená licence |
 | Zapnutých pluginů současně | nejvýš 3 | libovolně |
 | Pluginy jen pro PRO | ne | ano |
 | Pluginy ke stažení | ručně z vydání *plugins* | přímo v programu (Nastavení → Pluginy), kontrolované podpisem |
@@ -397,7 +397,7 @@ EQ File Manager PRO je stejný program bez omezení LITE, pro firemní i komerč
 
 Všechno ostatní – panely, kopírování, prohlížeč, archivy, porovnání, hledání, hromadné přejmenování, nastavení – je
 v obou edicích stejné. PRO potřebuje licenci pro jednu hlavní verzi (např. 1.x); bez ní běží s omezeními LITE.
-O PRO, nebo o povolení používat LITE ve firmě, napište autorovi přes
+O PRO napište autorovi přes
 [Issues](https://github.com/boreckye/eqfm-lite/issues).
 
 ## Problémy a hlášení chyb

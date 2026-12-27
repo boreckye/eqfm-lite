@@ -397,11 +397,11 @@ used, and information about the system – **Copy information** puts it on the c
 
 ## EQ File Manager PRO
 
-EQ File Manager PRO is the same program without the limits of LITE, for business and commercial use:
+EQ File Manager PRO is the same program without the limits of LITE:
 
 | | LITE | PRO |
 |---|---|---|
-| Use | free for personal, non-commercial use | full version for business and commercial use |
+| Price | free for personal and business use | paid license |
 | Plugins on at once | at most 3 | any number |
 | Plugins only for PRO | no | yes |
 | Plugins to download | by hand from the release *plugins* | right in the program (Settings → Plugins), checked by signature |
@@ -411,7 +411,7 @@ EQ File Manager PRO is the same program without the limits of LITE, for business
 
 Everything else – the panels, copying, viewer, archives, comparison, search, multi-rename, settings – is the
 same in both editions. PRO needs a license for one major version (e.g. 1.x); without it, it runs with the limits
-of LITE. For PRO, or for permission to use LITE in a company, contact the author through
+of LITE. For PRO, contact the author through
 [Issues](https://github.com/boreckye/eqfm-lite/issues).
 
 ## Problems and bug reports
