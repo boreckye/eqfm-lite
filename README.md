@@ -46,7 +46,7 @@ and **EQ USB Repair**, which repairs USB drives that don't work.
 
 ## Bugs and ideas
 
-Report bugs and ideas in [Issues](https://github.com/boreckye/eqfm-lite/issues), and ask there for a PRO license too. Security
+Report bugs and ideas in [Issues](https://github.com/boreckye/eqfm-pro-updates/issues), and ask there for a PRO license too. Security
 issues **not** publicly – see [SECURITY.md](SECURITY.md).
 
 ## License
