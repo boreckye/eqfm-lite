@@ -2,6 +2,13 @@
 
 Newest version first. Up to 1.29.0 it is the history of the LITE edition. Download: [Releases](https://github.com/boreckye/eqfm-lite/releases).
 
+## 1.30.1 – 2026-12-29
+
+- PRO, Linux: F4 without an editor set opens the system's default text editor (it ended with an error before).
+- PRO, Linux: the help, menus and settings no longer talk about Windows and Explorer; commands that Linux doesn't have are not
+  shown.
+- The list of licenses of the libraries used (About → Licenses) is complete; some were missing before.
+
 ## 1.30.0 – 2026-12-29
 
 - LITE and PRO are now one program. For the first 30 days everybody has everything from PRO (some plugins only with a license),
