@@ -2,6 +2,13 @@
 
 Newest version first. Up to 1.29.0 it is the history of the LITE edition. Download: [Releases](https://github.com/boreckye/eqfm-lite/releases).
 
+## 1.31.0 – 2026-12-29
+
+- Minimizing to the tray (the × button, Alt+F4, minimizing) is now only in PRO, in the trial too. In LITE the window closes and
+  minimizes as usual; the saved setting stays and comes back with a license.
+- Mermaid diagrams in the Markdown preview (F3) are drawn only in PRO, in the trial too. LITE shows the text of the diagram
+  instead.
+
 ## 1.30.1 – 2026-12-29
 
 - PRO, Linux: F4 without an editor set opens the system's default text editor (it ended with an error before).

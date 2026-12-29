@@ -14,7 +14,7 @@ everything in PRO.
 - each panel as a list or as thumbnails of pictures, videos and documents
 - copying and moving in the background; asks on conflicts, never overwrites or deletes without confirmation
 - drag and drop between the panels and from Explorer; cloud file status (OneDrive) like in Explorer
-- ZIP and 7z archives with AES-256 encryption, viewer for files of any size, Markdown preview with Mermaid diagrams,
+- ZIP and 7z archives with AES-256 encryption, viewer for files of any size, Markdown preview (Mermaid diagrams in PRO),
   Word document (.docx) preview
 - file comparison, folder synchronization, search in names and contents, multi-rename with a preview
 - plugins downloaded right in the program; each runs in a separate process
@@ -38,8 +38,8 @@ There is one program. For the first **30 days** it has everything from **PRO**; 
 and business use without a time limit. Nothing is deleted: what only PRO has is switched off and comes back with a license.
 
 With PRO any number of plugins can be on (with LITE at most 3), and it adds the plugins EQ Markdown Editor and EQ PDF, your own
-favourite places, your own keyboard shortcuts, the preview in the other panel and a splash screen that can be turned off. The
-whole comparison is in the [manual](docs/manual.md#trial-lite-and-pro).
+favourite places, your own keyboard shortcuts, the preview in the other panel, Mermaid diagrams, minimizing to the tray and a
+splash screen that can be turned off. The whole comparison is in the [manual](docs/manual.md#trial-lite-and-pro).
 
 With a PRO license (not in the trial) there are also **EQ WBoot USB**, which makes bootable USB drives from Windows disk images,
 and **EQ USB Repair**, which repairs USB drives that don't work.

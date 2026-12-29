@@ -91,6 +91,8 @@ a bez časového omezení. **Nic se nesmaže:** co má jen PRO, se vypne a s lic
 | Vlastní oblíbená místa (Ctrl+H) | ne, jen složky Windows | ano, jedna složka i oba panely |
 | Vlastní klávesové zkratky | ne | ano |
 | Náhled v druhém panelu (Ctrl+Q) | ne | ano |
+| Diagramy Mermaid v náhledu Markdownu | ne, jen jejich text | ano |
+| Schování do ikony u hodin (Windows) | ne | ano |
 | Úvodní obrazovka | při každém spuštění | jde vypnout |
 | Nové verze a pluginy ke stažení v programu | ano | ano |
 
@@ -228,8 +230,8 @@ Lišta přepíná **Text** / **Hex**, **Zalamovat** a kódování (výchozí Aut
 
 S pluginy **EQ Markdown** a **EQ Docx** (oba jsou součástí programu) ukáže F3 dokumenty naformátované.
 
-**Markdown** (`.md`): nadpisy, seznamy, tabulky, odkazy, kód a **diagramy Mermaid** (vývojový diagram, sekvenční,
-tříd, stavový, koláčový, Ganttův…), nakreslené bez webového prohlížeče. Odkaz na jiný soubor `.md` se otevře ve
+**Markdown** (`.md`): nadpisy, seznamy, tabulky, odkazy, kód a v PRO **diagramy Mermaid** (vývojový diagram, sekvenční,
+tříd, stavový, koláčový, Ganttův…), nakreslené bez webového prohlížeče; v LITE je místo diagramu jeho text. Odkaz na jiný soubor `.md` se otevře ve
 stejném okně (Backspace = zpět).
 
 ![Náhled README.md s diagramem Mermaid a tabulkou](screenshots/cs/markdown.png)
@@ -376,7 +378,7 @@ tažením za pravý dolní roh.
 - **Zobrazení panelů**: pamatovat si složky panelů, zobrazit skryté a systémové soubory, přípona ve vlastním
   sloupci, sloupec s atributy.
 - **Vzhled**: barevný motiv, výška řádků; barva a písmo archivů v panelech (normální, tučné, kurzíva),
-  nebo zvýraznění archivů vypnout. **Schovat do ikony u hodin** (viz níže).
+  nebo zvýraznění archivů vypnout. **Schovat do ikony u hodin** (jen PRO, viz níže).
 - **Operace na pozadí**: kolik jich běží současně, ponechat dokončené v seznamu.
 - **Jazyk**: čeština, angličtina, slovenština, němčina – nebo vlastní překlad (soubor ve složce Languages).
 - **Klávesy**: vlastní klávesové zkratky (jen PRO, viz níže).
@@ -388,7 +390,7 @@ tažením za pravý dolní roh.
 
 ![Nastavení → Vzhled: úvodní obrazovka, schování do ikony u hodin a barevné motivy](screenshots/cs/settings-look.png)
 
-**Schovat do ikony u hodin** (jen Windows, na začátku vypnuté): křížek, Alt+F4 i minimalizace okno jen schovají a
+**Schovat do ikony u hodin** (jen PRO ve Windows, na začátku vypnuté): křížek, Alt+F4 i minimalizace okno jen schovají a
 program zůstane jako ikona vedle hodin. Kopírování a další operace běží dál. Okno vrátí klik na ikonu, nebo
 posloupnost kláves (na začátku Ctrl, Ctrl, E, Q), která funguje i z jiných programů; jde ji tu změnit. Program
 doopravdy ukončí Soubory → Ukončit, nebo „Ukončit“ po kliknutí na ikonu pravým tlačítkem.
@@ -427,7 +429,7 @@ Součástí programu jsou tři pluginy:
 | Plugin | Co dělá |
 |--------|---------|
 | **EQ Archiv** | ZIP a 7z: otevřít, rozbalit, zabalit (volby komprese, šifrování AES-256), přidat, smazat, otestovat. |
-| **EQ Markdown** | Náhled souborů `.md` včetně diagramů Mermaid. |
+| **EQ Markdown** | Náhled souborů `.md`, v PRO i s diagramy Mermaid. |
 | **EQ Docx** | Náhled dokumentů Word (`.docx`) bez Microsoft Office. |
 
 Další pluginy se stahují zvlášť:

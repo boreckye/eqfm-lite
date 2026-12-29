@@ -93,6 +93,8 @@ license.
 | Your own favourite places (Ctrl+H) | no, only Windows' folders | yes, one folder or both panels |
 | Your own keyboard shortcuts | no | yes |
 | Preview in the other panel (Ctrl+Q) | no | yes |
+| Mermaid diagrams in the Markdown preview | no, only their text | yes |
+| Minimizing to the tray (Windows) | no | yes |
 | Splash screen | at every start | can be turned off |
 | New versions and plugins downloaded in the program | yes | yes |
 
@@ -233,8 +235,8 @@ and size.
 
 With the plugins **EQ Markdown** and **EQ Docx** (both come with the program) F3 shows documents formatted.
 
-**Markdown** (`.md`): headings, lists, tables, links, code and **Mermaid diagrams** (flowchart, sequence, class,
-state, pie, gantt…), drawn without a web browser. A link to another `.md` file opens in the same window
+**Markdown** (`.md`): headings, lists, tables, links, code and, in PRO, **Mermaid diagrams** (flowchart, sequence, class,
+state, pie, gantt…), drawn without a web browser; LITE shows the text of the diagram instead. A link to another `.md` file opens in the same window
 (Backspace = back).
 
 ![Markdown preview of README.md with a Mermaid diagram and a table](screenshots/en/markdown.png)
@@ -387,7 +389,7 @@ gets bigger or smaller by dragging its bottom right corner.
 - **Panel display**: remember the panels' folders, show hidden and system files, the extension in its own
   column, the attribute column.
 - **Appearance**: the colour theme, the row height; the colour and the font of archives in the panels (normal, bold,
-  italic), or no highlighting of archives. **Minimize to the tray** (see below).
+  italic), or no highlighting of archives. **Minimize to the tray** (PRO only, see below).
 - **Background operations**: how many run at once, keep finished ones in the list.
 - **Language**: English, Czech, Slovak, German – or your own translation (a file in the Languages folder).
 - **Keys**: your own keyboard shortcuts (PRO only, see below).
@@ -399,7 +401,7 @@ gets bigger or smaller by dragging its bottom right corner.
 
 ![Settings → Appearance: the start-up screen, minimizing to the tray and colour themes](screenshots/en/settings-look.png)
 
-**Minimize to the tray** (Windows only, off at first): the × button, Alt+F4 and minimizing only hide the window, and
+**Minimize to the tray** (PRO on Windows only, off at first): the × button, Alt+F4 and minimizing only hide the window, and
 the program stays as an icon next to the clock. Copying and other operations go on. The window comes back with a
 click on the icon or with a key sequence (Ctrl, Ctrl, E, Q at first) that works from other programs too; you can
 change it here. Files → Quit really closes the program, and so does "Quit" after a right click on the icon.
@@ -440,7 +442,7 @@ The program comes with three plugins:
 | Plugin | What it does |
 |--------|--------------|
 | **EQ Archive** | ZIP and 7z: open, extract, pack (compression options, AES-256 encryption), add, delete, test. |
-| **EQ Markdown** | Preview of `.md` files including Mermaid diagrams. |
+| **EQ Markdown** | Preview of `.md` files, in PRO with Mermaid diagrams. |
 | **EQ Docx** | Preview of Word documents (`.docx`) without Microsoft Office. |
 
 More plugins are downloaded separately:
