@@ -16,6 +16,7 @@ Newest version first. Up to 1.29.0 it is the history of the LITE edition. Downlo
   were not visible.
 - Fixed: a click on a web or e-mail link in the Markdown window (F3) opens it in the browser or the mail program (nothing
   happened before).
+- PRO: now for Linux too (x86_64), with the same license as for Windows.
 
 ## 1.29.0 – 2026-12-27
 
