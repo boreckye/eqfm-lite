@@ -2,6 +2,13 @@
 
 Newest version first. Up to 1.29.0 it is the history of the LITE edition. Download: [https://eqfm.flyasp.net](https://eqfm.flyasp.net/en/download).
 
+## 1.32.0 – 2026-12-29
+
+- F3 shows pictures too, in a window of their own: zoom with the wheel, drag to move, the arrow keys show the next picture in the
+  folder. They used to open as hex; that is now under the Hex button of the picture window, or the key 3.
+- PRO: Settings → File types – choose by extension what F3 views and F4 edits a file with: the built-in viewer, a plugin, the default
+  program of the system or a program of your own.
+
 ## 1.31.1 – 2026-12-29
 
 - German: the keys have German names everywhere (Strg, Umschalt, Entf…) and the panel has a single name.

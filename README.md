@@ -38,7 +38,7 @@ There is one program. For the first **30 days** it has everything from **PRO**; 
 and business use without a time limit. Nothing is deleted: what only PRO has is switched off and comes back with a license.
 
 With PRO any number of plugins can be on (with LITE at most 3), and it adds the plugins EQ Markdown Editor and EQ PDF, your own
-favourite places, your own keyboard shortcuts, the preview in the other panel, Mermaid diagrams, minimizing to the tray and a
+favourite places, your own keyboard shortcuts, the preview in the other panel, your own programs for file types, Mermaid diagrams, minimizing to the tray and a
 splash screen that can be turned off. The whole comparison is in the [manual](docs/manual.md#trial-lite-and-pro).
 
 With a PRO license (not in the trial) there are also **EQ WBoot USB**, which makes bootable USB drives from Windows disk images,

@@ -93,6 +93,7 @@ license.
 | Your own favourite places (Ctrl+H) | no, only Windows' folders | yes, one folder or both panels |
 | Your own keyboard shortcuts | no | yes |
 | Preview in the other panel (Ctrl+Q) | no | yes |
+| Your own programs for file types (F3 and F4) | no | yes |
 | Mermaid diagrams in the Markdown preview | no, only their text | yes |
 | Minimizing to the tray (Windows) | no | yes |
 | Splash screen | at every start | can be turned off |
@@ -230,6 +231,13 @@ even files of several GB open at once.
 The toolbar switches **Text** / **Hex**, **Wrap** and the encoding (Automatic by default). Keys: **1** text, **3** hex, **W** wrap lines, **Ctrl+F** / **F3** search, **Ctrl+C** copy
 the selected text, **F5** reload, **Esc** close. The status bar shows the encoding, line endings, number of lines
 and size.
+
+**Pictures** (JPG, PNG, GIF, BMP, WebP, ICO; on Windows also HEIC, AVIF and TIFF when the system can read them) open in a picture
+window, fitted to its size. The wheel or **+** and **-** zooms, dragging moves the picture, **F** or a double click switches between
+fitting and 100 %. **←** and **→** show the previous and the next picture in the folder, **3** the content of the file as hex. Of an
+animation only the first frame is shown.
+
+In PRO you can change what opens each type of file in [Settings → File types](#file-types).
 
 ## Markdown and Word documents
 
@@ -397,6 +405,7 @@ gets bigger or smaller by dragging its bottom right corner.
 - **Updates**: see [Updates](#updates).
 - **Comparison**: the built-in comparison or an external program.
 - **Editor**: the program for F4.
+- **File types**: what F3 and F4 open by extension (PRO only, see below).
 - **Settings file**: where the settings are kept.
 
 ![Settings → Appearance: the start-up screen, minimizing to the tray and colour themes](screenshots/en/settings-look.png)
@@ -420,6 +429,19 @@ shortcut, the program says so. The keys for moving and marking in the panel can'
 default shortcuts.
 
 ![Settings → Keys: the commands and their shortcuts](screenshots/en/settings-keys.png)
+
+### File types
+
+**Settings → File types** decides what opens a file by its extension with F3 (view) and F4 (edit). **Add a file type** adds a rule;
+write the extensions in it (for example `jpg, png`) and choose for each key:
+
+- **Automatic**: the plugin for that extension, otherwise the built-in viewer or the editor from Settings → Editor.
+- **Built-in viewer** (F3) or **Program from Settings → Editor** (F4): plugins are skipped.
+- One of the installed **plugins**.
+- **Default program of the system**: the same one as with Enter.
+- **Another program**: the path of the program and, if needed, its arguments; `{1}` is the file.
+
+When an extension is in more rules, the first one is used. Only in PRO; in LITE saved rules stay but are not used.
 
 ## Plugins
 

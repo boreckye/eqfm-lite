@@ -91,6 +91,7 @@ a bez časového omezení. **Nic se nesmaže:** co má jen PRO, se vypne a s lic
 | Vlastní oblíbená místa (Ctrl+H) | ne, jen složky Windows | ano, jedna složka i oba panely |
 | Vlastní klávesové zkratky | ne | ano |
 | Náhled v druhém panelu (Ctrl+Q) | ne | ano |
+| Vlastní programy pro typy souborů (F3 a F4) | ne | ano |
 | Diagramy Mermaid v náhledu Markdownu | ne, jen jejich text | ano |
 | Schování do ikony u hodin (Windows) | ne | ano |
 | Úvodní obrazovka | při každém spuštění | jde vypnout |
@@ -225,6 +226,13 @@ otevřou i soubory o velikosti několika GB.
 Lišta přepíná **Text** / **Hex**, **Zalamovat** a kódování (výchozí Automaticky). Klávesy: **1** text, **3** hex,
 **W** zalamovat řádky, **Ctrl+F** / **F3** hledat, **Ctrl+C** kopírovat vybraný text, **F5** znovu načíst,
 **Esc** zavřít. Stavový řádek ukazuje kódování, konce řádků, počet řádků a velikost.
+
+**Obrázky** (JPG, PNG, GIF, BMP, WebP, ICO; ve Windows i HEIC, AVIF a TIFF, pokud je systém umí) se otevřou v okně obrázku,
+přizpůsobené jeho velikosti. Kolečko nebo **+** a **-** zvětšuje a zmenšuje, tažením se obrázek posouvá, **F** nebo dvojklik přepíná
+mezi přizpůsobením a 100 %. **←** a **→** ukáže předchozí a další obrázek ve složce, **3** obsah souboru jako hex. U animace je
+vidět jen první snímek.
+
+Čím se který typ souboru otevře, jde v PRO změnit v [Nastavení → Typy souborů](#typy-souborů).
 
 ## Markdown a dokumenty Word
 
@@ -386,6 +394,7 @@ tažením za pravý dolní roh.
 - **Aktualizace**: viz [Aktualizace](#aktualizace).
 - **Porovnání**: vestavěné porovnání nebo externí program.
 - **Editor**: program pro F4.
+- **Typy souborů**: čím se podle přípony otevře F3 a F4 (jen PRO, viz níže).
 - **Soubor nastavení**: kde se nastavení ukládá.
 
 ![Nastavení → Vzhled: úvodní obrazovka, schování do ikony u hodin a barevné motivy](screenshots/cs/settings-look.png)
@@ -408,6 +417,19 @@ kliknutí na zkratku ji odebere a **↺** vrátí výchozí. Když zkratku už m
 a označování v panelu změnit nejdou. Jen v PRO; v LITE platí výchozí zkratky.
 
 ![Nastavení → Klávesy: příkazy a jejich zkratky](screenshots/cs/settings-keys.png)
+
+### Typy souborů
+
+**Nastavení → Typy souborů** určuje, čím se podle přípony otevře soubor při F3 (zobrazit) a F4 (upravit). **Přidat typ souborů**
+přidá pravidlo; do něj napište přípony (například `jpg, png`) a pro každou klávesu vyberte:
+
+- **Automaticky**: plugin pro tu příponu, jinak vestavěný prohlížeč nebo editor z Nastavení → Editor.
+- **Vestavěný prohlížeč** (F3) nebo **Program z Nastavení → Editor** (F4): plugin se vynechá.
+- Některý z nainstalovaných **pluginů**.
+- **Výchozí program systému**: stejný jako po stisku Enter.
+- **Vlastní program**: cesta k programu a případně argumenty, `{1}` je soubor.
+
+Je-li přípona ve více pravidlech, platí první. Jen v PRO; v LITE uložená pravidla zůstanou, ale nepoužijí se.
 
 ## Pluginy
 
