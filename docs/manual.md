@@ -1,14 +1,16 @@
-# EQ File Manager LITE – Manual
+# EQ File Manager – Manual
 
 [Čeština](manual.cs.md)
 
 EQ File Manager is a two-panel file manager for Windows: two folders side by side, everything at hand from the
 keyboard, copying in the background, archives, file viewer, comparison, search and multi-rename.
 
-This manual is for **EQ File Manager LITE**, the free edition. What the PRO edition adds is in
-[EQ File Manager PRO](#eq-file-manager-pro) at the end.
+There is one program and it is free. For the first 30 days it has everything from **PRO**, then it stays as **LITE** – for
+business too, on any number of computers. [Trial, LITE and PRO](#trial-lite-and-pro) shows the difference; what only PRO has is
+marked in this manual.
 
 - [Installation and the first start](#installation-and-the-first-start)
+- [Trial, LITE and PRO](#trial-lite-and-pro)
 - [The window and the panels](#the-window-and-the-panels)
 - [Copying, moving and deleting](#copying-moving-and-deleting)
 - [Viewer (F3)](#viewer-f3)
@@ -21,8 +23,9 @@ This manual is for **EQ File Manager LITE**, the free edition. What the PRO edit
 - [More commands](#more-commands)
 - [Settings](#settings)
 - [Plugins](#plugins)
+- [License](#license)
+- [Updates](#updates)
 - [Help and About](#help-and-about)
-- [EQ File Manager PRO](#eq-file-manager-pro)
 - [Problems and bug reports](#problems-and-bug-reports)
 
 ---
@@ -39,23 +42,47 @@ The program is not digitally signed yet, so Windows may show "Windows protected 
 with `Get-FileHash .\EQFileManager-<version>.zip -Algorithm SHA256` in PowerShell.
 
 Requirements: Windows 10 (version 1607 or later) or Windows 11, 64-bit (on Windows 11 on ARM it runs through the x64
-emulation; Windows 7 and 8.1 are not supported) and graphics with OpenGL 2.0 (common graphics drivers have it; it may be
-missing over Remote Desktop or in a virtual machine).
+emulation; Windows 7 and 8.1 are not supported) and graphics with OpenGL 2.0 (common graphics drivers have it).
+Where it is missing, for example over Remote Desktop or in a virtual machine, the program starts with software rendering by itself.
 
-At start the program shows its splash screen with the edition and the version. **Enter** or **OK** goes on.
+At start the program shows its splash screen with the edition, the version and the days left of the trial, and with a license whom it is licensed to.
+**Enter** or **OK** goes on.
 
-![The splash screen of EQ File Manager LITE](screenshots/en/splash.png)
+![The splash screen at the first start: PRO trial and how many days are left](screenshots/en/splash.png)
 
-In LITE the splash screen comes at every start.
+Later versions come by themselves – see [Updates](#updates). If you have an older EQ File Manager LITE, extract the new version
+over it; your settings stay.
+
+## Trial, LITE and PRO
+
+The trial starts by itself with the first start and lasts **30 days**; there is nothing to register or pay. The window title,
+the splash screen and About show how many days are left, and five days before the end the program reminds you once. Then it goes on
+as **LITE**, free and without a time limit. **Nothing is deleted:** what only PRO has is switched off and comes back with a
+license.
+
+| | LITE (free) | PRO (trial, license) |
+|---|---|---|
+| Use | personal and business, any number of computers | by the license |
+| Plugins on at once | at most 3 | any number |
+| Plugins only for PRO | no | yes (some only with a license, not in the trial) |
+| Your own favourite places (Ctrl+H) | no, only Windows' folders | yes, one folder or both panels |
+| Your own keyboard shortcuts | no | yes |
+| Preview in the other panel (Ctrl+Q) | no | yes |
+| Splash screen | at every start | can be turned off |
+| New versions and plugins downloaded in the program | yes | yes |
+
+Everything else – the panels, copying, viewer, archives, comparison, synchronization, search, multi-rename, colour themes – is
+the same. Enter a PRO license in About (see [License](#license)); for a license, contact the author through
+[Issues](https://github.com/boreckye/eqfm-lite/issues).
 
 ## The window and the panels
 
 ![EQ File Manager – the website project on the left with two marked files, documents on the right](screenshots/en/main.png)
 
-The window has two panels with a toolbar between them. The **active panel** has a highlighted address bar
-(the left one in the picture); **Tab** switches to the other one. The highlighted row is the **cursor**. Items
-in red are **marked** (here `index.html` and `README.md`) – the status bar at the bottom counts them and their
-size. Most commands work on the marked items, or on the item under the cursor when nothing is marked.
+The window has two panels with a toolbar between them. The **active panel** has a coloured line above it and a
+highlighted address bar (the left one in the picture), and the list of the other one is slightly dimmed; **Tab** switches between them. The
+highlighted row is the **cursor**. **Marked** items (here `index.html` and `README.md`) have a green background and a stripe on
+the left. Below each panel are the number of items, the number and size of the marked ones and the free space on the drive. Most commands work on the marked items, or on the item under the cursor when nothing is marked.
 
 | Key | Action |
 |-----|--------|
@@ -80,6 +107,9 @@ size. Most commands work on the marked items, or on the item under the cursor wh
 | Ctrl+F3 / F4 / F5 / F6 | sort by name / extension / date / size (again = reverse) |
 | Ctrl+R | refresh the panels |
 | Ctrl+F2 / Ctrl+Shift+F1 | show the panel as a list / thumbnails |
+| Ctrl+Q | preview in the other panel (PRO only) |
+| Shift+F2 | compare folders: marks what the other panel lacks or has older |
+| Ctrl+Shift+F2 | synchronize folders |
 | Ctrl+, | settings |
 | F1 | help and About |
 
@@ -89,17 +119,16 @@ size. Most commands work on the marked items, or on the item under the cursor wh
 - **Drive buttons** above the address switch the panel to another drive.
 - **Favourite places** (the button ★ before the left panel's drives, or **Ctrl+H**): Documents, Downloads,
   Pictures, Music and Videos open the folder in the active panel; the **Recycle Bin** opens in Explorer (restore
-  or empty it there). **Add your own…** adds a place: **One folder** (opens in the active panel) or **Both
+  or empty it there). **Add your own…** (PRO only) adds a place: **One folder** (opens in the active panel) or **Both
   panels** (a name and the folders of the left and the right panel; choosing it switches both). The folders are
-  filled in with the open ones and can be changed. Saved places can be removed again (Remove ▸).
+  filled in with the open ones and can be changed. Saved places can be removed again (Remove ▸). In LITE they stay in the menu, greyed out.
 
-  ![Favourite places: Windows' folders and the Recycle Bin](screenshots/en/places.png)
+  ![Favourite places: Windows' folders, the Recycle Bin and an own place for both panels](screenshots/en/places.png)
 
   ![Add your own…: one folder, or both panels](screenshots/en/place-add.png)
 - **Columns**: click a column header to sort, drag its edge to change the width.
 - **The bar between the panels**: drag it to change the widths of the panels (double-click = half and half).
-  Its icons from the top: invert the selection in the active panel (marked items are unmarked, the others
-  marked), the other panel to the same folder, compare files, copy (F5), move (F6), pack (Alt+F5),
+  Its icons from the top: the other panel to the same folder, copy (F5), move (F6), pack (Alt+F5),
   new folder (F7), delete (F8).
 - **Right mouse button** opens the Windows context menu (Open with, Send to, Properties, commands of other
   programs) with EQ File Manager's own commands at the top. Shift + right button shows the extended Windows
@@ -125,12 +154,24 @@ Each panel can show its contents in its own way and remembers it for the next st
   work as in the list.
 
   ![The right panel with the Photos folder in the Thumbnails view](screenshots/en/thumbs.png)
-- **Preview in the other panel** (Ctrl+Q) – the contents of the file under the cursor right in the other panel – is
-  only in the PRO edition.
+- **Preview in the other panel** (Ctrl+Q) – instead of a folder the other panel shows the item under the cursor of
+  the active panel and follows the cursor: a picture, text or hex as in the viewer (F3), a Markdown or Word document
+  drawn by its plugin, the number of items of a folder. When another program saves the file, the preview refreshes
+  itself. When the file has an editing plugin (e.g. EQ Markdown Editor), a button **Edit in …  F4** is at the top.
+  Esc or Ctrl+Q again closes the preview. Only in PRO.
 
-The program can also look light: Settings → Appearance → Light (or Like Windows).
+  ![Preview in the other panel: README.md with its diagram drawn on the right](screenshots/en/quickview.png)
 
-![The same window in the light colour mode](screenshots/en/main-light.png)
+### Colours and row height
+
+**Settings → Appearance** has the themes Dark, Light, Like Windows, **Blue** (light with a blue bar), **Graphite** (neutral dark),
+**Warm** (cream light) and **High contrast**. The **row height in the panels** can be compact, medium or airy.
+
+![Settings → Appearance: colour themes and row height](screenshots/en/settings-themes.png)
+
+![The same window in the light theme](screenshots/en/main-light.png)
+
+![The same window in the blue theme with airy rows](screenshots/en/main-blue.png)
 
 ## Copying, moving and deleting
 
@@ -185,8 +226,8 @@ Keys: **F5** reload, **Esc** close.
 
 ## Comparing files
 
-Put the cursor on a file in each panel (or mark two files in one panel) and click the **scales** icon in the bar
-between the panels (or Commands → Compare files). The files are shown side by side: changed lines are
+Put the cursor on a file in each panel (or mark two files in one panel) and choose
+**Select → Compare files**. The files are shown side by side: changed lines are
 highlighted, and so are the changed characters inside them.
 
 ![Comparison of site.json with its older copy: two changes, the changed characters highlighted](screenshots/en/compare.png)
@@ -307,7 +348,7 @@ reverts the last batch.
   of the marked items, optionally including the content of folders.
 - **Commands → Command prompt / Windows Terminal**: a console in the active panel's folder, also as
   administrator.
-- **Commands** also holds search, compare files, pack, new folder, refresh panels, settings – and the commands of
+- **Commands** also holds search, pack and extract, new folder, refresh panels, settings – and the commands of
   plugins.
 - **Same folder in the other panel**: the icon with two folders at the top of the bar between the panels.
 - **F4** opens the file in an editor – Notepad, or your own program set in Settings → Editor.
@@ -320,32 +361,45 @@ gets bigger or smaller by dragging its bottom right corner.
 
 - **Panel display**: remember the panels' folders, show hidden and system files, the extension in its own
   column, the attribute column.
-- **Appearance**: dark, light, or like Windows; the colour and the font of archives in the panels (normal, bold,
+- **Appearance**: the colour theme, the row height; the colour and the font of archives in the panels (normal, bold,
   italic), or no highlighting of archives. **Minimize to the tray** (see below).
 - **Background operations**: how many run at once, keep finished ones in the list.
 - **Language**: English, Czech, Slovak, German – or your own translation (a file in the Languages folder).
+- **Keys**: your own keyboard shortcuts (PRO only, see below).
 - **Plugins**: see [Plugins](#plugins).
+- **Updates**: see [Updates](#updates).
 - **Comparison**: the built-in comparison or an external program.
 - **Editor**: the program for F4.
 - **Settings file**: where the settings are kept.
 
-![Settings → Appearance: minimizing to the tray, the dark colour mode](screenshots/en/settings-look.png)
+![Settings → Appearance: the start-up screen, minimizing to the tray and colour themes](screenshots/en/settings-look.png)
 
 **Minimize to the tray** (Windows only, off at first): the × button, Alt+F4 and minimizing only hide the window, and
 the program stays as an icon next to the clock. Copying and other operations go on. The window comes back with a
 click on the icon or with a key sequence (Ctrl, Ctrl, E, Q at first) that works from other programs too; you can
 change it here. Files → Quit really closes the program, and so does "Quit" after a right click on the icon.
 
+The **start-up screen** can be turned off only in PRO: the program then opens straight away.
+
 The settings are saved in `eqfm.ini` next to `EQFileManager.exe`, so the program is portable (e.g. on a USB
 drive). If that folder is not writable (for example in Program Files), they go to `%AppData%\EQFileManager`.
 Settings → Settings file moves them to your AppData or to a folder of your choice.
+
+### Your own keyboard shortcuts
+
+**Settings → Keys** lists the shortcuts of all commands of the program and of the plugins. **+** adds another shortcut to a command
+(then press it), a click on a shortcut removes it, and **↺** restores the default. When another command already has the
+shortcut, the program says so. The keys for moving and marking in the panel can't be changed. Only in PRO; LITE has the
+default shortcuts.
+
+![Settings → Keys: the commands and their shortcuts](screenshots/en/settings-keys.png)
 
 ## Plugins
 
 Plugins add features: opening archives, showing documents, extra commands. Every plugin runs in a process of its
 own, so an error in a plugin does not bring the file manager down.
 
-![Settings → Plugins in LITE: at most 3 plugins can be on; EQ Archive and EQ Docx with their version](screenshots/en/settings-plugins.png)
+![Settings → Plugins: the plugins that come with the program, with what they do and their version](screenshots/en/settings-plugins.png)
 
 **Settings → Plugins** lists every plugin with what it does, its version and its file. A plugin can be switched
 **off** (it stays installed but is not used – takes effect with OK or Apply) or **uninstalled** (its files go to
@@ -368,21 +422,98 @@ More plugins are downloaded separately:
 
 | Plugin | What it does |
 |--------|--------------|
-| **File attributes** | Changes the attributes of the marked files and folders in a window of its own. |
-| **Scan to folder** | Scans a document with a scanner connected to Windows and saves it as a PDF into the panel's folder (the scanner button at the right end of the bar above each panel). |
+| **EQ QuickScan** | Scans a document with a scanner connected to Windows and saves it as a PDF into the panel's folder (the scanner button at the right end of the bar above each panel). |
 | **EQ 1Cloud** | Cloud folders that Windows synchronises (OneDrive, Dropbox, iCloud…): keep on this device, free up space, download – for the marked files and folders. |
-| **Rescue drive** | Creates a rescue USB drive of this computer with the Windows Recovery Environment – Startup Repair, System Restore or the command prompt start from it even when Windows won't. |
+| **EQ Rescue Disk** | Creates a rescue USB drive of this computer with the Windows Recovery Environment – Startup Repair, System Restore or the command prompt start from it even when Windows won't. |
+| **EQ Markdown Editor** | Writes Markdown with a live preview; F3 on a `.md` file shows the preview with Edit, F4 edits it at once. PRO only, in the trial too. |
+| **EQ PDF** | PDF viewer (F3 on a `.pdf` file): thumbnails, bookmarks, search, copying text, printing. PRO only, in the trial too. |
+| **EQ WBoot USB** | Makes a bootable USB drive from a Windows disk image (ISO). Windows only, only with a PRO license, not in the trial. |
+| **EQ USB Repair** | Repairs USB drives that don't work (Commands → Repair USB drive…). Windows only, only with a PRO license, not in the trial – see below. |
 
-Download them from the release [**plugins**](https://github.com/boreckye/eqfm-lite/releases/tag/plugins) and
-install the zip with **Install plugin…**. A newer version of a plugin installs the same way and replaces the old
-one.
+These plugins are downloaded right in the program: **Settings → Plugins → Plugins to download**, **Load the plugin list**.
 
-**The LITE edition** has at most **3 plugins on** at once (the line above the list says how many are on). To
-switch another one on, switch one off first. Plugins made only for the PRO edition are listed, but LITE neither
-loads nor installs them.
+![Plugins to download: each with its version, what is new in it and the button Download and install](screenshots/en/catalog.png)
+
+- **Download and install** installs a plugin; **Update to X** updates an installed one; "installed, the newest"
+  needs nothing.
+- Every plugin is checked before it is installed: the list is signed by the author and each downloaded plugin
+  must match it exactly.
+- The check for updates (see [Updates](#updates)) finds newer versions of the installed plugins too and offers
+  them: **Update plugins**.
+- Under a plugin to install or to update, the list says what is new in its version (in English).
+- A plugin that doesn't run without a license says so in place of the button.
+
+The free plugins can also be downloaded by hand as a zip from the release
+[**plugins**](https://github.com/boreckye/eqfm-lite/releases/tag/plugins).
+
+**LITE** has at most **3 plugins on** at once (the line above the list says how many are on). To switch another one on, switch
+one off first. PRO and the trial have no limit.
 
 Every plugin says for which version of the program it is made: a plugin for 1.x runs in EQ File Manager 1.x and
 newer; a plugin for a newer major version (e.g. 2.x) is neither loaded nor installed by an older program.
+
+### EQ USB Repair
+
+For a flash drive or USB disk that "doesn't work": Windows doesn't see it, it has no drive letter, shows RAW or
+write protection, shows only a small part of its size (after a Linux or Android image was written to it), or it is
+a fake with a false capacity. Start it from **Commands → Repair USB drive…** (it runs as administrator); it offers
+removable USB drives, and USB hard disks only after you tick **Show USB hard disks too** – never the system disk or an internal disk.
+
+- **Diagnosis** writes nothing: it says in one sentence what is wrong with the drive (offline, read-only, no drive
+  letter, broken partition table, RAW, unreadable, write-protected) and shows the drive's USB ID (VID:PID), by which
+  its controller chip and the maker's tools can be looked up.
+- **Repairs that keep the data**: bring the drive online, clear its read-only attribute and the USB write block of
+  Windows, give it a drive letter, restart the device.
+- **Clean and format** (FAT32 also above 32 GB, exFAT, NTFS) – gives the drive its whole size back; the **thorough
+  format** first overwrites the whole drive with zeros and counts the places that refuse writing. Every step that
+  deletes data is confirmed on its own.
+- **Tests**: a quick check whether the drive is genuine (a fake that says it is bigger), a full write-and-verify test
+  with speeds, a read test that changes nothing. A fake drive can be formatted to its real size.
+- **Rescue**: saves the whole drive into an image (`.vhd` or `.img`, unreadable places skipped). **Open an image…**
+  attaches it read-only so you copy its files in the panel; **Rescue files from an image…** finds photos, documents,
+  archives and videos even in an image without a file system. **Write an image onto a drive…** writes it back onto
+  the same or another drive through EQ WBoot USB.
+
+## License
+
+A PRO license is a signed file (`.eqlic`). Enter it in **F1 → About →
+Enter license…**: paste its whole text (from "EQ File Manager PRO license" to "signature: …") or **Load from
+file…**. It takes effect at once and is kept as `eqfm.lic` next to `eqfm.ini` (and moves with the settings).
+The license is checked on your computer and is not sent anywhere.
+
+![About with a PRO license: whom it is licensed to, the number of computers and the versions](screenshots/en/about.png)
+
+- About shows whom the program is licensed to, for how many computers and for which versions; the window title
+  shows whom it is licensed to as well.
+- A license is for one **major version**: "versions 1.x" covers every 1.x.x version. A new major version (2.0)
+  needs a new license. The same license is for the Linux version too.
+- Without a valid license the trial runs, or LITE when it has ended.
+- A license that was shared or published can be blocked by the author; the program then runs with the limits of
+  LITE and says why.
+
+## Updates
+
+The program looks for a new version at every start and offers it with what is new (when there is none, nothing comes
+up) – with a license, in the trial and in LITE. It is turned off in **Settings → Updates** ("Look for a new version at every
+start"). By hand: **F1 → About → Check for updates**.
+
+![Settings → Updates: the check at every start and the backup of the current version before an update](screenshots/en/settings-updates.png)
+
+![The offer of a new version: which one is available, which one is installed, what is new and where the backup goes](screenshots/en/update.png)
+
+- **Update and restart** downloads the new version, checks it and installs it; the program then starts again.
+  **Later** leaves it for the next time.
+- Every update is checked before it is installed: its announcement is signed by the author and the downloaded
+  package must match it exactly. The settings, the license and your plugins stay; if anything fails, the
+  previous version is put back.
+- While operations (copy, move, delete) run, the update waits.
+- Updates stay within the major version: a program 1.x gets every 1.x version, a new major version is only announced (it is
+  installed when your license covers it).
+- A program folder without write access (e.g. Program Files) gets a message instead: run the program as
+  administrator, or download the new version by hand.
+- **Backup**: before an update, the whole program folder (with the settings and plugins) is packed into a ZIP
+  in the `Backup` folder next to the program; the last 5 backups are kept. It is turned off in Settings →
+  Updates.
 
 ## Help and About
 
@@ -390,35 +521,18 @@ newer; a plugin for a newer major version (e.g. 2.x) is neither loaded nor insta
 
 ![F1: the keyboard shortcuts](screenshots/en/help.png)
 
-The **About** page shows the version, **What's new** (the version history), the **Licenses** of the libraries
+The **About** page shows the version, the trial or the license, **What's new** (the version history), the **Licenses** of the libraries
 used, and information about the system – **Copy information** puts it on the clipboard for a bug report.
 
-![About: the version, what's new, licenses and information about the system](screenshots/en/about.png)
-
-## EQ File Manager PRO
-
-EQ File Manager PRO is the same program without the limits of LITE:
-
-| | LITE | PRO |
-|---|---|---|
-| Price | free for personal and business use | paid license |
-| Plugins on at once | at most 3 | any number |
-| Plugins only for PRO | no | yes |
-| Plugins to download | by hand from the release *plugins* | right in the program (Settings → Plugins), checked by signature |
-| New versions | download by hand | automatic updates, checked by signature |
-| Splash screen | at every start | can be turned off |
-| Preview in the other panel (Ctrl+Q) | no | yes |
-
-Everything else – the panels, copying, viewer, archives, comparison, search, multi-rename, settings – is the
-same in both editions. PRO needs a license for one major version (e.g. 1.x); without it, it runs with the limits
-of LITE. For PRO, contact the author through
-[Issues](https://github.com/boreckye/eqfm-lite/issues).
+![About in the trial: how many days are left, the version and information about the system](screenshots/en/about-trial.png)
 
 ## Problems and bug reports
 
 Report bugs and ideas in [Issues](https://github.com/boreckye/eqfm-lite/issues); security issues **not**
 publicly – see [SECURITY.md](../SECURITY.md).
 
-When the program runs into an error, it saves a crash record in `%LocalAppData%\EQFileManager\crashes`. Nothing
-is sent anywhere.
-The LITE edition does not connect to the network at all.
+Please add the information from **About → Copy information**. When the program runs into an error, it saves a crash record in
+`%LocalAppData%\EQFileManager\crashes`; it stays only with you.
+
+The program connects only to GitHub: it looks for updates, downloads them and plugins, and with a license it downloads the
+list of blocked licenses. The check at start can be turned off in Settings → Updates. It sends nothing about you or your files.

@@ -1,33 +1,41 @@
-EQ File Manager – Freeware License
+EQ File Manager – License
 Copyright (c) 2026 boreckye. All rights reserved.
 
-1. Free use. You may download, install and use EQ File Manager LITE ("the Software") free of charge, for
-   personal, business and any other purposes, on any number of computers. Companies, organizations, public
-   institutions and self-employed persons need no permission.
+1. Free use. You may download, install and use EQ File Manager ("the Software") free of charge, for personal,
+   business and any other purposes, on any number of computers. Companies, organizations, public institutions
+   and self-employed persons need no permission. On Windows, the Software without a license offers the PRO
+   features for a trial of 30 days on each computer and then stays free of charge with the features of LITE.
 
-2. Earlier versions. Section 1 also applies to version 1.29.0 and all older versions of EQ File Manager LITE,
-   whatever the terms that came with them or their splash screen say.
+2. PRO license. The PRO features after the trial, the plugins marked as needing a license, and the Software for
+   Linux with the PRO features need a PRO license. A license is issued to the person or organization named in it,
+   is valid for the major version it states (for example 1.x) without a time limit unless it states an end date,
+   and applies to the Software for both Windows and Linux. The license must not be published or passed on to
+   others; a license that was may be blocked. You may not circumvent the license check or the end of the trial.
 
-3. Distribution. You may pass on the Software only as the unmodified release package downloaded from
-   https://github.com/boreckye/eqfm-lite/releases or https://github.com/boreckye/eqfm-linux/releases, free of
-   charge. Inside your organization you may install it on the computers in any way. Selling the Software or
-   bundling it with other products requires prior written permission.
+3. Earlier versions. Version 1.29.0 and all older versions of EQ File Manager LITE, for Windows and for Linux, are
+   free of charge for the purposes in section 1, whatever the terms that came with them or their splash screen
+   say.
 
-4. Restrictions. You may not modify, decompile, disassemble or reverse engineer the Software, except where
+4. Distribution. You may pass on the Software only as the unmodified release package downloaded from
+   https://github.com/boreckye/eqfm-lite/releases, free of charge. Inside your organization you may install it
+   on the computers in any way. Selling the Software or bundling it with other products requires prior written
+   permission.
+
+5. Restrictions. You may not modify, decompile, disassemble or reverse engineer the Software, except where
    the applicable law expressly allows it despite this restriction.
 
-5. Third-party components. The Software contains open-source libraries under their own licenses (MIT,
+6. Third-party components. The Software contains open-source libraries under their own licenses (MIT,
    Apache-2.0, Zlib, BSD and others). Their licenses are in the "licenses" folder and in the
    "Plugins\<name>\LICENSES.txt" files of the release package; they apply to those components and are not
    limited by this license. Plugins of other authors that you add are governed by their own licenses.
 
-6. No warranty. THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED,
+7. No warranty. THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED,
    INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND
    NON-INFRINGEMENT. The Software works with your files; keep backups of important data.
 
-7. Limitation of liability. TO THE EXTENT PERMITTED BY LAW, IN NO EVENT SHALL THE AUTHOR BE LIABLE FOR ANY
+8. Limitation of liability. TO THE EXTENT PERMITTED BY LAW, IN NO EVENT SHALL THE AUTHOR BE LIABLE FOR ANY
    CLAIM, DAMAGES (INCLUDING LOSS OF DATA) OR OTHER LIABILITY ARISING FROM THE USE OF OR INABILITY TO USE
    THE SOFTWARE.
 
-8. The author may change these terms for future versions; a version you have already downloaded stays
+9. The author may change these terms for future versions; a version you have already downloaded stays
    under the terms it came with.

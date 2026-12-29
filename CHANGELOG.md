@@ -1,6 +1,21 @@
-# Version history – EQ File Manager LITE
+# Version history – EQ File Manager
 
-Newest version first. Download: [Releases](https://github.com/boreckye/eqfm-lite/releases).
+Newest version first. Up to 1.29.0 it is the history of the LITE edition. Download: [Releases](https://github.com/boreckye/eqfm-lite/releases).
+
+## 1.30.0 – 2026-12-29
+
+- LITE and PRO are now one program. For the first 30 days everybody has everything from PRO (some plugins only with a license),
+  then the program stays free as LITE. Nothing is deleted: what only PRO has is switched off and comes back with a license.
+  The settings of both LITE and PRO stay.
+- The program offers and installs new versions of itself and of its plugins without a license too (can be turned off in
+  Settings → Updates).
+- LITE is now free for business use too, without permission and on any number of computers.
+- Your own favourite places (the ★ button, Ctrl+H) are now only in PRO, in the trial too. LITE keeps Windows' folders in the
+  menu; places you have saved are not deleted, only greyed out. A path can still be typed or pasted into the address bar.
+- Fixed: the options of a plugin (Settings → Plugins → Options…) could not be scrolled in a smaller window, so the lower ones
+  were not visible.
+- Fixed: a click on a web or e-mail link in the Markdown window (F3) opens it in the browser or the mail program (nothing
+  happened before).
 
 ## 1.29.0 – 2026-12-27
 

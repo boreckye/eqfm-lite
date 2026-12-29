@@ -1,14 +1,15 @@
-# EQ File Manager LITE – návod
+# EQ File Manager – návod
 
 [English](manual.md)
 
 EQ File Manager je dvoupanelový správce souborů pro Windows: dvě složky vedle sebe, všechno po ruce
 z klávesnice, kopírování na pozadí, archivy, prohlížeč souborů, porovnání, hledání a hromadné přejmenování.
 
-Tento návod je pro **EQ File Manager LITE**, bezplatnou edici. Co přidává edice PRO, je na konci
-v části [EQ File Manager PRO](#eq-file-manager-pro).
+Program je jen jeden a je zdarma. Prvních 30 dní nabízí všechno z **PRO**, potom zůstane jako **LITE** – i pro firmy a na
+libovolném počtu počítačů. Rozdíl popisuje část [Zkouška, LITE a PRO](#zkouška-lite-a-pro); co je jen v PRO, je v návodu označené.
 
 - [Instalace a první spuštění](#instalace-a-první-spuštění)
+- [Zkouška, LITE a PRO](#zkouška-lite-a-pro)
 - [Okno a panely](#okno-a-panely)
 - [Kopírování, přesun a mazání](#kopírování-přesun-a-mazání)
 - [Prohlížeč (F3)](#prohlížeč-f3)
@@ -21,8 +22,9 @@ v části [EQ File Manager PRO](#eq-file-manager-pro).
 - [Další příkazy](#další-příkazy)
 - [Nastavení](#nastavení)
 - [Pluginy](#pluginy)
+- [Licence](#licence)
+- [Aktualizace](#aktualizace)
 - [Nápověda a O programu](#nápověda-a-o-programu)
-- [EQ File Manager PRO](#eq-file-manager-pro)
 - [Problémy a hlášení chyb](#problémy-a-hlášení-chyb)
 
 ---
@@ -39,22 +41,46 @@ rozbalením otevřete **Vlastnosti** staženého zipu a zaškrtněte **Odblokova
 soubor ověříte v PowerShellu příkazem `Get-FileHash .\EQFileManager-<verze>.zip -Algorithm SHA256`.
 
 Požadavky: Windows 10 (verze 1607 a novější) nebo Windows 11, 64bitové (na Windows 11 pro ARM běží přes emulaci x64;
-Windows 7 a 8.1 nejsou podporované) a grafika s OpenGL 2.0 (běžné ovladače grafiky ho mají; může chybět
-přes Vzdálenou plochu nebo ve virtuálním počítači).
+Windows 7 a 8.1 nejsou podporované) a grafika s OpenGL 2.0 (běžné ovladače ho mají). Kde
+chybí, třeba přes Vzdálenou plochu nebo ve virtuálním počítači, program se sám spustí v softwarovém vykreslování.
 
-Při spuštění program ukáže úvodní obrazovku s edicí a verzí. **Enter** nebo **OK** pokračuje.
+Při spuštění program ukáže úvodní obrazovku s edicí, verzí a zbývajícími dny zkoušky, s licencí i pro koho je licencovaný. **Enter** nebo **OK**
+pokračuje.
 
-![Úvodní obrazovka EQ File Manager LITE](screenshots/cs/splash.png)
+![Úvodní obrazovka při prvním spuštění: PRO na zkoušku a kolik dní zbývá](screenshots/cs/splash.png)
 
-V LITE se úvodní obrazovka ukáže při každém spuštění.
+Další verze už přijdou samy – viz [Aktualizace](#aktualizace). Kdo má starší EQ File Manager LITE, rozbalí novou verzi přes tu
+starou; nastavení zůstane.
+
+## Zkouška, LITE a PRO
+
+Zkouška začne sama prvním spuštěním a trvá **30 dní**; nic se neregistruje ani neplatí. Kolik dní zbývá, ukazuje název okna,
+úvodní obrazovka a O programu, a pět dní před koncem na to program jednou upozorní. Potom pokračuje jako **LITE**, zdarma
+a bez časového omezení. **Nic se nesmaže:** co má jen PRO, se vypne a s licencí se vrátí.
+
+| | LITE (zdarma) | PRO (zkouška, licence) |
+|---|---|---|
+| Použití | osobní i firemní, libovolný počet počítačů | podle licence |
+| Zapnutých pluginů současně | nejvýš 3 | libovolně |
+| Pluginy jen pro PRO | ne | ano (některé jen s licencí, ne ve zkoušce) |
+| Vlastní oblíbená místa (Ctrl+H) | ne, jen složky Windows | ano, jedna složka i oba panely |
+| Vlastní klávesové zkratky | ne | ano |
+| Náhled v druhém panelu (Ctrl+Q) | ne | ano |
+| Úvodní obrazovka | při každém spuštění | jde vypnout |
+| Nové verze a pluginy ke stažení v programu | ano | ano |
+
+Všechno ostatní – panely, kopírování, prohlížeč, archivy, porovnání, synchronizace, hledání, hromadné přejmenování, motivy – je
+stejné. Licenci PRO zadáte v O programu (viz [Licence](#licence)); o licenci napište autorovi přes
+[Issues](https://github.com/boreckye/eqfm-lite/issues).
 
 ## Okno a panely
 
 ![EQ File Manager – vlevo projekt webu se dvěma označenými soubory, vpravo dokumenty](screenshots/cs/main.png)
 
-Okno má dva panely a mezi nimi lištu s ikonami. **Aktivní panel** má zvýrazněný adresní řádek (na obrázku levý);
-**Tab** přepne na druhý. Zvýrazněný řádek je **kurzor**. Červeně jsou **označené** položky (tady `index.html`
-a `README.md`) – stavový řádek dole ukazuje jejich počet a velikost. Většina příkazů pracuje s označenými
+Okno má dva panely a mezi nimi lištu s ikonami. **Aktivní panel** má nahoře barevnou linku a zvýrazněný adresní
+řádek (na obrázku levý), seznam druhého je mírně ztlumený; **Tab** mezi nimi přepne. Zvýrazněný řádek je **kurzor**. **Označené** položky
+(tady `index.html` a `README.md`) mají zelené podbarvení a proužek vlevo. Pod každým panelem je počet položek, počet
+a velikost označených a volné místo na disku. Většina příkazů pracuje s označenými
 položkami, a když není nic označené, s položkou pod kurzorem.
 
 | Klávesa | Akce |
@@ -80,6 +106,9 @@ položkami, a když není nic označené, s položkou pod kurzorem.
 | Ctrl+F3 / F4 / F5 / F6 | řadit podle názvu / přípony / data / velikosti (znovu = obráceně) |
 | Ctrl+R | obnovit panely |
 | Ctrl+F2 / Ctrl+Shift+F1 | zobrazit panel jako seznam / miniatury |
+| Ctrl+Q | náhled v druhém panelu (jen PRO) |
+| Shift+F2 | porovnat složky: označí, co ve druhém panelu chybí nebo je starší |
+| Ctrl+Shift+F2 | synchronizovat složky |
 | Ctrl+, | nastavení |
 | F1 | nápověda a O programu |
 
@@ -89,16 +118,16 @@ položkami, a když není nic označené, s položkou pod kurzorem.
 - **Tlačítka disků** nad adresou přepnou panel na jiný disk.
 - **Oblíbená místa** (tlačítko ★ před disky levého panelu, nebo **Ctrl+H**): Dokumenty, Stažené soubory, Obrázky,
   Hudba a Videa otevřou složku v aktivním panelu; **Koš** se otevře v Průzkumníku (tam jde obnovit nebo vysypat).
-  **Vložit vlastní…** přidá místo: **Jedna složka** (otevře se v aktivním panelu) nebo **Oba panely** (název
+  **Vložit vlastní…** (jen v PRO) přidá místo: **Jedna složka** (otevře se v aktivním panelu) nebo **Oba panely** (název
   a složky levého a pravého panelu; jeho výběrem se přepnou oba). Složky jsou předvyplněné těmi, které jsou
-  otevřené, a jde je přepsat. Uložená místa jde zase odebrat (Odebrat ▸).
+  otevřené, a jde je přepsat. Uložená místa jde zase odebrat (Odebrat ▸). V LITE zůstanou v nabídce šedě.
 
-  ![Oblíbená místa: složky Windows a Koš](screenshots/cs/places.png)
+  ![Oblíbená místa: složky Windows, Koš a vlastní místo pro oba panely](screenshots/cs/places.png)
 
   ![Vložit vlastní…: jedna složka, nebo oba panely](screenshots/cs/place-add.png)
 - **Sloupce**: klik na záhlaví sloupce řadí, tažením okraje se mění šířka.
-- **Lišta mezi panely**: tažením se mění šířka panelů (dvojklik = půl na půl). Její ikony shora: obrátit výběr
-  v aktivním panelu (označené se odznačí, ostatní označí), druhý panel do stejné složky, porovnat soubory, kopírovat (F5), přesunout (F6), zabalit (Alt+F5), nová složka (F7),
+- **Lišta mezi panely**: tažením se mění šířka panelů (dvojklik = půl na půl). Její ikony shora:
+  druhý panel do stejné složky, kopírovat (F5), přesunout (F6), zabalit (Alt+F5), nová složka (F7),
   smazat (F8).
 - **Pravé tlačítko myši** otevře kontextové menu Windows (Otevřít v programu, Odeslat, Vlastnosti, příkazy jiných
   programů) a nahoře vlastní příkazy EQ File Manageru. Shift + pravé tlačítko ukáže rozšířené příkazy Windows.
@@ -122,11 +151,24 @@ Každý panel může ukazovat obsah jinak a pamatuje si to i po dalším spušt�
   fungují jako v seznamu.
 
   ![Pravý panel se složkou Fotky v zobrazení Miniatury](screenshots/cs/thumbs.png)
-- **Náhled v druhém panelu** (Ctrl+Q) – obsah souboru pod kurzorem přímo v druhém panelu – je jen v edici PRO.
+- **Náhled v druhém panelu** (Ctrl+Q) – druhý panel místo složky ukazuje položku pod kurzorem aktivního panelu
+  a při pohybu kurzoru se mění: obrázek, text nebo hex jako v prohlížeči (F3), dokument Markdown nebo Word
+  vykreslený pluginem, u složky počet položek. Po uložení souboru jiným programem se náhled sám obnoví. Když má
+  soubor plugin pro úpravy (např. EQ Markdown Editor), je nahoře tlačítko **Upravit v …  F4**. Esc nebo znovu
+  Ctrl+Q náhled zavře. Jen v PRO.
 
-Program může být i světlý: Nastavení → Vzhled → Světlý (nebo Podle Windows).
+  ![Náhled v druhém panelu: README.md s diagramem vykreslený vpravo](screenshots/cs/quickview.png)
 
-![Stejné okno ve světlém barevném režimu](screenshots/cs/main-light.png)
+### Barvy a výška řádků
+
+**Nastavení → Vzhled** nabízí motivy Tmavý, Světlý, Podle Windows, **Modrý** (světlý s modrou lištou), **Grafit** (neutrální tmavý),
+**Teplý** (krémový světlý) a **Vysoký kontrast**. **Výška řádků v panelech** může být kompaktní, střední nebo vzdušná.
+
+![Nastavení → Vzhled: barevné motivy a výška řádků](screenshots/cs/settings-themes.png)
+
+![Stejné okno ve světlém motivu](screenshots/cs/main-light.png)
+
+![Stejné okno v modrém motivu se vzdušnými řádky](screenshots/cs/main-blue.png)
 
 ## Kopírování, přesun a mazání
 
@@ -179,8 +221,8 @@ Klávesy: **F5** znovu načíst, **Esc** zavřít.
 
 ## Porovnání souborů
 
-Dejte kurzor na soubor v každém panelu (nebo označte dva soubory v jednom panelu) a klikněte na ikonu **vah**
-v liště mezi panely (nebo Příkazy → Porovnat soubory). Soubory se ukážou vedle sebe: změněné řádky jsou
+Dejte kurzor na soubor v každém panelu (nebo označte dva soubory v jednom panelu) a zvolte
+**Vybrat → Porovnat soubory**. Soubory se ukážou vedle sebe: změněné řádky jsou
 zvýrazněné, a v nich i změněné znaky.
 
 ![Porovnání site.json se starší kopií: dvě změny, zvýrazněné změněné znaky](screenshots/cs/compare.png)
@@ -295,7 +337,7 @@ poslední dávku.
 - **Soubory → Změnit atributy…**: Jen pro čtení, Skrytý, Systémový, Připraven k archivaci a datum a čas změny
   označených položek, volitelně i s obsahem složek.
 - **Příkazy → Příkazový řádek / Terminál Windows**: konzole ve složce aktivního panelu, i jako správce.
-- V nabídce **Příkazy** je dále hledání, porovnání souborů, zabalení, nová složka, obnovení panelů, nastavení –
+- V nabídce **Příkazy** je dále hledání, zabalení a rozbalení, nová složka, obnovení panelů, nastavení –
   a příkazy pluginů.
 - **Stejná složka ve druhém panelu**: ikona se dvěma složkami nahoře na liště mezi panely.
 - **F4** otevře soubor v editoru – v Poznámkovém bloku, nebo ve vlastním programu z Nastavení → Editor.
@@ -308,32 +350,44 @@ tažením za pravý dolní roh.
 
 - **Zobrazení panelů**: pamatovat si složky panelů, zobrazit skryté a systémové soubory, přípona ve vlastním
   sloupci, sloupec s atributy.
-- **Vzhled**: tmavý, světlý, nebo podle Windows; barva a písmo archivů v panelech (normální, tučné, kurzíva),
+- **Vzhled**: barevný motiv, výška řádků; barva a písmo archivů v panelech (normální, tučné, kurzíva),
   nebo zvýraznění archivů vypnout. **Schovat do ikony u hodin** (viz níže).
 - **Operace na pozadí**: kolik jich běží současně, ponechat dokončené v seznamu.
 - **Jazyk**: čeština, angličtina, slovenština, němčina – nebo vlastní překlad (soubor ve složce Languages).
+- **Klávesy**: vlastní klávesové zkratky (jen PRO, viz níže).
 - **Pluginy**: viz [Pluginy](#pluginy).
+- **Aktualizace**: viz [Aktualizace](#aktualizace).
 - **Porovnání**: vestavěné porovnání nebo externí program.
 - **Editor**: program pro F4.
 - **Soubor nastavení**: kde se nastavení ukládá.
 
-![Nastavení → Vzhled: schování do ikony u hodin, tmavý režim](screenshots/cs/settings-look.png)
+![Nastavení → Vzhled: úvodní obrazovka, schování do ikony u hodin a barevné motivy](screenshots/cs/settings-look.png)
 
 **Schovat do ikony u hodin** (jen Windows, na začátku vypnuté): křížek, Alt+F4 i minimalizace okno jen schovají a
 program zůstane jako ikona vedle hodin. Kopírování a další operace běží dál. Okno vrátí klik na ikonu, nebo
 posloupnost kláves (na začátku Ctrl, Ctrl, E, Q), která funguje i z jiných programů; jde ji tu změnit. Program
 doopravdy ukončí Soubory → Ukončit, nebo „Ukončit“ po kliknutí na ikonu pravým tlačítkem.
 
+**Úvodní obrazovka při spuštění** jde vypnout jen v PRO: program se pak otevře rovnou.
+
 Nastavení se ukládá do `eqfm.ini` vedle `EQFileManager.exe`, takže program je přenosný (třeba na USB disku).
 Když do té složky nejde zapisovat (například v Program Files), uloží se do `%AppData%\EQFileManager`.
 Nastavení → Soubor nastavení ho přesune do vašeho AppData nebo do složky podle vás.
+
+### Vlastní klávesové zkratky
+
+**Nastavení → Klávesy** ukazuje zkratky všech příkazů programu i pluginů. **+** přidá příkazu další zkratku (pak ji stiskněte),
+kliknutí na zkratku ji odebere a **↺** vrátí výchozí. Když zkratku už má jiný příkaz, program to řekne. Klávesy pro pohyb
+a označování v panelu změnit nejdou. Jen v PRO; v LITE platí výchozí zkratky.
+
+![Nastavení → Klávesy: příkazy a jejich zkratky](screenshots/cs/settings-keys.png)
 
 ## Pluginy
 
 Pluginy přidávají programu schopnosti: otevírání archivů, zobrazení dokumentů, další příkazy. Každý plugin běží ve
 vlastním procesu, takže chyba v pluginu správce souborů neshodí.
 
-![Nastavení → Pluginy v LITE: zapnuté mohou být nejvýš 3 pluginy; EQ Archiv a EQ Docx s verzí](screenshots/cs/settings-plugins.png)
+![Nastavení → Pluginy: přibalené pluginy s popisem a verzí](screenshots/cs/settings-plugins.png)
 
 **Nastavení → Pluginy** ukazuje každý plugin s popisem, verzí a souborem. Plugin jde **vypnout** (zůstane
 nainstalovaný, ale nepoužívá se – platí po OK nebo Použít) nebo **odinstalovat** (jeho soubory jdou do koše).
@@ -355,20 +409,97 @@ Další pluginy se stahují zvlášť:
 
 | Plugin | Co dělá |
 |--------|---------|
-| **Atributy souborů** | Mění atributy označených souborů a složek ve vlastním okně. |
-| **Skenování do složky** | Naskenuje dokument skenerem připojeným k Windows a uloží ho jako PDF do složky panelu (tlačítko skeneru na pravém konci lišty nad každým panelem). |
+| **EQ QuickScan** | Naskenuje dokument skenerem připojeným k Windows a uloží ho jako PDF do složky panelu (tlačítko skeneru na pravém konci lišty nad každým panelem). |
 | **EQ 1Cloud** | Cloudové složky, které Windows synchronizují (OneDrive, Dropbox, iCloud…): vždy ponechat v zařízení, uvolnit místo, stáhnout – pro označené soubory a složky. |
-| **Záchranný disk** | Vytvoří záchranný USB disk tohoto počítače s prostředím pro obnovení Windows – spustí se z něj Oprava při spuštění, Obnovení systému nebo příkazový řádek, i když Windows nenastartují. |
+| **EQ Rescue Disk** | Vytvoří záchranný USB disk tohoto počítače s prostředím pro obnovení Windows – spustí se z něj Oprava při spuštění, Obnovení systému nebo příkazový řádek, i když Windows nenastartují. |
+| **EQ Markdown Editor** | Psaní Markdownu s živým náhledem; F3 na souboru `.md` ukáže náhled s Úpravami, F4 rovnou úpravy. Jen v PRO, i ve zkoušce. |
+| **EQ PDF** | Prohlížeč PDF (F3 na souboru `.pdf`): miniatury, záložky, hledání, kopírování textu, tisk. Jen v PRO, i ve zkoušce. |
+| **EQ WBoot USB** | Vytvoří bootovací USB disk z obrazu disku Windows (ISO). Jen Windows, jen s licencí PRO, ne ve zkoušce. |
+| **EQ USB Repair** | Oprava nefunkčních USB disků (Příkazy → Opravit USB disk…). Jen Windows, jen s licencí PRO, ne ve zkoušce – viz níže. |
 
-Stáhnete je z vydání [**plugins**](https://github.com/boreckye/eqfm-lite/releases/tag/plugins) a zip nainstalujete
-tlačítkem **Instalovat plugin…**. Novější verze pluginu se instaluje stejně a nahradí tu starou.
+Tyto pluginy se stahují přímo v programu: **Nastavení → Pluginy → Pluginy ke stažení**, **Načíst seznam pluginů**.
 
-**Edice LITE** dovolí nejvýš **3 zapnuté pluginy** současně (řádek nad seznamem ukazuje, kolik jich je zapnutých).
-Když chcete zapnout další, nejdřív některý vypněte. Pluginy jen pro edici PRO se v seznamu ukážou, ale LITE je
-nenačte ani nenainstaluje.
+![Pluginy ke stažení: u každého verze, co je v ní nového, a tlačítko Stáhnout a nainstalovat](screenshots/cs/catalog.png)
+
+- **Stáhnout a nainstalovat** plugin nainstaluje; **Aktualizovat na X** aktualizuje nainstalovaný;
+  „nainstalováno, nejnovější“ nic nepotřebuje.
+- Každý plugin se před instalací zkontroluje: seznam je podepsaný autorem a každý stažený plugin mu musí přesně
+  odpovídat.
+- Kontrola aktualizací (viz [Aktualizace](#aktualizace)) najde i novější verze nainstalovaných pluginů a nabídne
+  je: **Aktualizovat pluginy**.
+- Pod pluginem k instalaci nebo aktualizaci seznam ukáže, co je v jeho verzi nového (anglicky).
+- U pluginu, který bez licence neběží, je místo tlačítka napsáno proč.
+
+Volně dostupné pluginy jsou ke stažení i ručně jako zip ve vydání
+[**plugins**](https://github.com/boreckye/eqfm-lite/releases/tag/plugins).
+
+**V LITE** mohou být zapnuté nejvýš **3 pluginy** současně (řádek nad seznamem ukazuje, kolik jich je). Když chcete zapnout
+další, nejdřív některý vypněte. V PRO a ve zkoušce omezení není.
 
 Každý plugin říká, pro jakou verzi programu je: plugin pro 1.x běží v EQ File Manageru 1.x a novějším; plugin pro
 novější hlavní verzi (např. 2.x) starší program nenačte ani nenainstaluje.
+
+### EQ USB Repair
+
+Pro flashku nebo USB disk, který „nejde“: Windows ho nevidí, nemá písmeno, hlásí RAW nebo ochranu proti zápisu,
+ukazuje jen malý kus své velikosti (po zapsaném obrazu Linuxu či Androidu), nebo jde o padělek s falešnou
+kapacitou. Spustí se z **Příkazy → Opravit USB disk…** (běží jako správce) a nabízí vyměnitelné USB disky,
+USB pevné disky jen po zaškrtnutí **Ukázat i USB pevné disky** – nikdy systémový ani vnitřní disk.
+
+- **Diagnostika** nic nezapisuje: jednou větou řekne, co s diskem je (offline, jen pro čtení, bez písmena, poškozená
+  tabulka oddílů, RAW, nečitelný, chráněný proti zápisu), a ukáže USB ID disku (VID:PID), podle kterého jde dohledat
+  řadič a nástroje výrobce.
+- **Opravy bez ztráty dat**: připojit disk, zrušit „jen pro čtení“ i blokování zápisu na USB ve Windows, přidělit
+  písmeno, restartovat zařízení.
+- **Vyčistit a naformátovat** (FAT32 i nad 32 GB, exFAT, NTFS) – vrátí disku celou velikost; **důkladný formát**
+  nejdřív celý disk přepíše nulami a spočítá vadná místa. Každá operace, která maže data, se potvrzuje zvlášť.
+- **Testy**: rychlá kontrola pravosti (padělek, který tvrdí, že je větší), úplný test zápisu a čtení s rychlostmi,
+  test čtení, který nic nemění. Padělek jde naformátovat na jeho skutečnou velikost.
+- **Záchrana**: celý disk uloží do obrazu (`.vhd` nebo `.img`, nečitelná místa přeskočí). **Otevřít obraz…** ho
+  připojí jen pro čtení, takže soubory zkopírujete v panelu; **Zachránit soubory z obrazu…** najde fotky,
+  dokumenty, archivy a videa i v obrazu bez souborového systému. **Zapsat obraz na disk…** ho přes EQ WBoot USB
+  zapíše zpět na stejný nebo jiný disk.
+
+## Licence
+
+Licence PRO je podepsaný soubor (`.eqlic`). Zadáte ji v **F1 → O programu →
+Zadat licenci…**: vložte celý její text (od „EQ File Manager PRO license“ po „signature: …“) nebo **Načíst ze
+souboru…**. Platí hned a uloží se jako `eqfm.lic` vedle `eqfm.ini` (a stěhuje se spolu s nastavením).
+Licence se kontroluje ve vašem počítači, nikam se neposílá.
+
+![O programu s licencí PRO: pro koho je licence, počet počítačů a verze](screenshots/cs/about.png)
+
+- O programu ukazuje, pro koho je program licencovaný, pro kolik počítačů a pro které verze; pro koho je
+  licencovaný, ukazuje i název okna.
+- Licence platí pro jednu **hlavní verzi**: „verze 1.x“ pokrývá všechny verze 1.x.x. Nová hlavní verze (2.0)
+  potřebuje novou licenci. Stejná licence platí i pro verzi pro Linux.
+- Bez platné licence běží zkouška, a když skončila, LITE.
+- Licenci, která byla sdílena nebo zveřejněna, může autor zablokovat; program pak běží s omezeními LITE a řekne
+  proč.
+
+## Aktualizace
+
+Program při každém spuštění hledá novou verzi a nabídne ji i s tím, co je nového (když žádná není, nic neukáže) –
+s licencí, ve zkoušce i v LITE. Vypíná se v **Nastavení → Aktualizace** („Při každém spuštění hledat novou verzi“).
+Ručně: **F1 → O programu → Zkontrolovat aktualizace**.
+
+![Nastavení → Aktualizace: hledání při každém spuštění a záloha současné verze před aktualizací](screenshots/cs/settings-updates.png)
+
+![Nabídka nové verze: která je k dispozici, která je nainstalovaná, co je nového a kam jde záloha](screenshots/cs/update.png)
+
+- **Aktualizovat a restartovat** novou verzi stáhne, zkontroluje a nainstaluje; program se pak spustí znovu.
+  **Později** ji nechá na příště.
+- Každá aktualizace se před instalací zkontroluje: její oznámení je podepsané autorem a stažený balíček mu musí
+  přesně odpovídat. Nastavení, licence i vaše pluginy zůstanou; když se cokoli nepovede, vrátí se předchozí
+  verze.
+- Poznámky „Co je nového“ jsou v angličtině.
+- Během operací (kopírování, přesun, mazání) aktualizace počká.
+- Aktualizace zůstávají v rámci hlavní verze: program 1.x dostane všechny verze 1.x, novou hlavní verzi jen oznámí
+  (nainstaluje ji, když na ni platí licence).
+- Když do složky programu nejde zapisovat (např. Program Files), přijde místo aktualizace hláška: spusťte program
+  jako správce, nebo novou verzi stáhněte ručně.
+- **Záloha**: před aktualizací se celá složka programu (s nastavením a pluginy) zabalí do ZIPu ve složce `Backup`
+  vedle programu; posledních 5 záloh zůstává. Vypíná se v Nastavení → Aktualizace.
 
 ## Nápověda a O programu
 
@@ -376,35 +507,18 @@ novější hlavní verzi (např. 2.x) starší program nenačte ani nenainstaluj
 
 ![F1: klávesové zkratky](screenshots/cs/help.png)
 
-Stránka **O programu** ukazuje verzi, **Co je nového** (historii verzí), **Licence** použitých knihoven
+Stránka **O programu** ukazuje verzi, stav zkoušky nebo licenci, **Co je nového** (historii verzí), **Licence** použitých knihoven
 a informace o systému – **Zkopírovat informace** je dá do schránky pro hlášení chyby.
 
-![O programu: verze, co je nového, licence a informace o systému](screenshots/cs/about.png)
-
-## EQ File Manager PRO
-
-EQ File Manager PRO je stejný program bez omezení LITE:
-
-| | LITE | PRO |
-|---|---|---|
-| Cena | zdarma pro osobní i firemní použití | placená licence |
-| Zapnutých pluginů současně | nejvýš 3 | libovolně |
-| Pluginy jen pro PRO | ne | ano |
-| Pluginy ke stažení | ručně z vydání *plugins* | přímo v programu (Nastavení → Pluginy), kontrolované podpisem |
-| Nové verze | stáhnout ručně | automatické aktualizace, kontrolované podpisem |
-| Úvodní obrazovka | při každém spuštění | jde vypnout |
-| Náhled v druhém panelu (Ctrl+Q) | ne | ano |
-
-Všechno ostatní – panely, kopírování, prohlížeč, archivy, porovnání, hledání, hromadné přejmenování, nastavení – je
-v obou edicích stejné. PRO potřebuje licenci pro jednu hlavní verzi (např. 1.x); bez ní běží s omezeními LITE.
-O PRO napište autorovi přes
-[Issues](https://github.com/boreckye/eqfm-lite/issues).
+![O programu ve zkoušce: kolik dní zbývá, verze a informace o systému](screenshots/cs/about-trial.png)
 
 ## Problémy a hlášení chyb
 
 Chyby a nápady hlaste v [Issues](https://github.com/boreckye/eqfm-lite/issues); bezpečnostní problémy **ne**
 veřejně – viz [SECURITY.md](../SECURITY.md).
 
-Když program narazí na chybu, uloží záznam o pádu do `%LocalAppData%\EQFileManager\crashes`. Nic se nikam
-neodesílá.
-Edice LITE se k síti vůbec nepřipojuje.
+Přidejte prosím informace z **O programu → Zkopírovat informace**. Když program narazí na chybu, uloží záznam o pádu do
+`%LocalAppData%\EQFileManager\crashes`; ten zůstane jen u vás.
+
+Program se k internetu připojuje jen ke GitHubu: hledá aktualizace, stahuje je a pluginy, a s licencí stáhne seznam
+zablokovaných licencí. Hledání při spuštění jde vypnout v Nastavení → Aktualizace. O vás ani vašich souborech nic neodesílá.

@@ -4,7 +4,7 @@ EQ File Manager is a file manager: it copies, moves and deletes files, extracts 
 
 ## Supported versions
 
-Only the **latest released version** gets fixes (see [CHANGELOG.md](CHANGELOG.md)). The project is in early development (0.0.x); a fix comes out as a new version, older versions are not patched.
+Only the **latest released version** gets fixes (see [CHANGELOG.md](CHANGELOG.md)). A fix comes out as a new version, older versions are not patched.
 
 ## Reporting a vulnerability
 
@@ -37,8 +37,16 @@ In scope, for example:
 
 Out of scope:
 
-- third-party plugins (Total Commander WCX plugins and others): report those to their authors – EQ File Manager runs them in a separate process, but whatever a plugin does inside it is the plugin's code
+- third-party plugins (`.wcx64` archive plugins and others): report those to their authors – EQ File Manager runs them in a separate process, but whatever a plugin does inside it is the plugin's code
 - an attacker who can already write to the program's folder, its `Plugins` folder or the user's profile – such a person can run code anyway
 - the program running as administrator because the user started it that way
 
-The program does not connect to the network: it sends no data and checks for no updates.
+## Network
+
+The program connects only to GitHub (`github.com/boreckye/eqfm-pro-updates` and the servers GitHub downloads from):
+
+- at the start it looks for a new version of the program and of the installed plugins (can be switched off in Settings → Updates)
+- with a PRO license it also downloads the list of blocked licenses at the start; the license itself is checked on the computer and is not sent anywhere
+- it downloads a new version, the list of plugins or a plugin when you ask for it
+
+The announcement of a version and the plugin list are signed, and each downloaded package is checked against them before it is installed. The program sends no data about you, your files or your use of it. Plugins may connect to other services as part of what they do.

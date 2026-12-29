@@ -1,23 +1,25 @@
-# EQ File Manager LITE
+# EQ File Manager
 
-A two-panel file manager for Windows – fast, portable, no installation.
+A two-panel file manager for Windows – fast, portable, no installation. Free, for business too, with a 30-day trial of
+everything in PRO.
 
 **[Download the latest version](https://github.com/boreckye/eqfm-lite/releases/latest)** ·
-[Manual](docs/manual.md) · [Návod česky](docs/manual.cs.md) · [Version history](CHANGELOG.md) ·
-[Plugins](https://github.com/boreckye/eqfm-lite/releases/tag/plugins)
+[Manual](docs/manual.md) · [Návod česky](docs/manual.cs.md) · [Version history](CHANGELOG.md)
 
 ![EQ File Manager – two panels](docs/screenshots/en/main.png)
 
 ## Features
 
 - two panels, keyboard driven: F3 view, F4 edit, F5 copy, F6 move, F7 new folder, F8 delete
-- each panel as a list or as thumbnails of pictures, videos and documents (menu View)
+- each panel as a list or as thumbnails of pictures, videos and documents
 - copying and moving in the background; asks on conflicts, never overwrites or deletes without confirmation
 - drag and drop between the panels and from Explorer; cloud file status (OneDrive) like in Explorer
-- ZIP and 7z archives, file viewer, Markdown preview with Mermaid diagrams, Word document (.docx) preview, file
-  comparison, folder synchronization, search with a search definition, multi-rename with a preview
-- plugins with a plugin manager: install, update, uninstall, switch on and off; each runs in a separate process
-- dark and light theme; English, Czech, Slovak and German
+- ZIP and 7z archives with AES-256 encryption, viewer for files of any size, Markdown preview with Mermaid diagrams,
+  Word document (.docx) preview
+- file comparison, folder synchronization, search in names and contents, multi-rename with a preview
+- plugins downloaded right in the program; each runs in a separate process
+- automatic updates checked by signature, for everybody
+- six colour themes, three row heights; English, Czech, Slovak and German
 
 ## Installation
 
@@ -25,22 +27,28 @@ A two-panel file manager for Windows – fast, portable, no installation.
 2. Extract the **whole folder** and run `EQFileManager.exe`. No installation and no administrator rights are
    needed.
 
-Requirements: Windows 10 (version 1607 or later) or Windows 11, 64-bit, and graphics with OpenGL 2.0. More in the [manual](docs/manual.md).
+Requirements: Windows 10 (version 1607 or later) or Windows 11, 64-bit. More in the [manual](docs/manual.md).
 
-## LITE and PRO
+## Trial, LITE and PRO
 
-This is **EQ File Manager LITE**, free for personal and business use. **EQ File Manager PRO** is the same
-program with a paid license and more features: any number of plugins on (LITE: at most 3), plugins only for PRO,
-plugins to download right in the program, automatic updates and a splash screen that can be turned off – see
-[EQ File Manager PRO](docs/manual.md#eq-file-manager-pro) in the manual.
+There is one program. For the first **30 days** it has everything from **PRO**; then it stays as **LITE**, free for personal
+and business use without a time limit. Nothing is deleted: what only PRO has is switched off and comes back with a license.
+
+With PRO any number of plugins can be on (with LITE at most 3), and it adds the plugins EQ Markdown Editor and EQ PDF, your own
+favourite places, your own keyboard shortcuts, the preview in the other panel and a splash screen that can be turned off. The
+whole comparison is in the [manual](docs/manual.md#trial-lite-and-pro).
+
+With a PRO license (not in the trial) there are also **EQ WBoot USB**, which makes bootable USB drives from Windows disk images,
+and **EQ USB Repair**, which repairs USB drives that don't work.
 
 ## Bugs and ideas
 
-Report bugs and ideas in [Issues](https://github.com/boreckye/eqfm-lite/issues). Security issues **not**
-publicly – see [SECURITY.md](SECURITY.md).
+Report bugs and ideas in [Issues](https://github.com/boreckye/eqfm-lite/issues), and ask there for a PRO license too. Security
+issues **not** publicly – see [SECURITY.md](SECURITY.md).
 
 ## License
 
-The program is free of charge for **personal and business use**, on any number of computers – companies,
-organizations and self-employed persons need no permission. The source code is not public. Terms of use: [LICENSE](LICENSE). Third-party libraries and their licenses are listed in the `licenses`
-folder of the release package.
+LITE is free of charge for **personal and business use**, on any number of computers – companies, organizations and
+self-employed persons need no permission. A PRO license is for one major version (e.g. 1.x). The source code is not public.
+Terms of use: [LICENSE](LICENSE). Third-party libraries and their licenses are listed in the `licenses` folder of the release
+package.
