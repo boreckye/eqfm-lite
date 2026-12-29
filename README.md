@@ -29,6 +29,9 @@ everything in PRO.
 
 Requirements: Windows 10 (version 1607 or later) or Windows 11, 64-bit. More in the [manual](docs/manual.md).
 
+With a PRO license there is also a version for **Linux** (x86_64): `eqfm-pro-<version>-linux-x86_64.tar.gz`, see the
+[manual](docs/manual.md#linux). It has no trial and no LITE.
+
 ## Trial, LITE and PRO
 
 There is one program. For the first **30 days** it has everything from **PRO**; then it stays as **LITE**, free for personal

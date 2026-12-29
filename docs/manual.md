@@ -53,6 +53,31 @@ At start the program shows its splash screen with the edition, the version and t
 Later versions come by themselves – see [Updates](#updates). If you have an older EQ File Manager LITE, extract the new version
 over it; your settings stay.
 
+### Linux
+
+The Linux version is only PRO: it needs a **PRO license** and does not open without one (there is no trial and no LITE).
+The license is the same as for Windows.
+
+```
+tar xzf eqfm-pro-<version>-linux-x86_64.tar.gz
+cd eqfm-pro-<version>-linux-x86_64
+./install.sh
+```
+
+1. Download `eqfm-pro-<version>-linux-x86_64.tar.gz` from [Releases](https://github.com/boreckye/eqfm-lite/releases) and
+   run the commands above. No administrator rights are needed: the program goes into `~/.local/share/eqfm`, with a link in
+   `~/.local/bin` and an entry in the applications menu.
+2. Start **EQ File Manager** from the applications menu, or run `EQFileManager` in a terminal, and enter the license. The
+   settings and the license are kept in the program's folder.
+
+Requirements: Linux x86_64 with glibc 2.28 or newer (`ldd --version` shows yours; e.g. Ubuntu 20.04, Debian 10, Fedora 29,
+RHEL 8 and newer), a graphical session and OpenGL 2.0. Useful helpers: `xclip` or `wl-clipboard` for the clipboard, `zenity` or
+`kdialog` for file dialogs, `curl` or `wget` for updates. On Fedora: `sudo dnf install xclip wl-clipboard zenity`.
+
+What needs Windows is not there: minimizing to the tray, cloud file status, EQ PDF, EQ QuickScan, EQ 1Cloud, EQ Rescue Disk
+and the plugins for USB drives. EQ Markdown Editor is there. To remove the program, delete `~/.local/share/eqfm` (your settings
+and license are in it), `~/.local/bin/EQFileManager` and `~/.local/share/applications/eqfm.desktop`.
+
 ## Trial, LITE and PRO
 
 The trial starts by itself with the first start and lasts **30 days**; there is nothing to register or pay. The window title,
@@ -487,7 +512,7 @@ The license is checked on your computer and is not sent anywhere.
   shows whom it is licensed to as well.
 - A license is for one **major version**: "versions 1.x" covers every 1.x.x version. A new major version (2.0)
   needs a new license. The same license is for the Linux version too.
-- Without a valid license the trial runs, or LITE when it has ended.
+- Without a valid license the trial runs, or LITE when it has ended. On Linux the program does not open without a license.
 - A license that was shared or published can be blocked by the author; the program then runs with the limits of
   LITE and says why.
 

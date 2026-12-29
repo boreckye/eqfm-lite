@@ -52,6 +52,31 @@ pokračuje.
 Další verze už přijdou samy – viz [Aktualizace](#aktualizace). Kdo má starší EQ File Manager LITE, rozbalí novou verzi přes tu
 starou; nastavení zůstane.
 
+### Linux
+
+Verze pro Linux je jen PRO: potřebuje **licenci PRO** a bez ní se neotevře (nemá zkoušku ani LITE). Licence je stejná jako pro
+Windows.
+
+```
+tar xzf eqfm-pro-<verze>-linux-x86_64.tar.gz
+cd eqfm-pro-<verze>-linux-x86_64
+./install.sh
+```
+
+1. Stáhněte `eqfm-pro-<verze>-linux-x86_64.tar.gz` z [Releases](https://github.com/boreckye/eqfm-lite/releases) a spusťte
+   příkazy výše. Práva správce nejsou potřeba: program se nainstaluje do `~/.local/share/eqfm`, s odkazem v `~/.local/bin`
+   a položkou v nabídce aplikací.
+2. Spusťte **EQ File Manager** z nabídky aplikací, nebo příkazem `EQFileManager` v terminálu, a zadejte licenci. Nastavení
+   i licence se ukládají do složky programu.
+
+Požadavky: Linux x86_64 s glibc 2.28 nebo novější (vaši ukáže `ldd --version`; např. Ubuntu 20.04, Debian 10, Fedora 29,
+RHEL 8 a novější), grafické prostředí a OpenGL 2.0. Hodí se `xclip` nebo `wl-clipboard` pro schránku, `zenity` nebo `kdialog`
+pro výběr souborů a `curl` nebo `wget` pro aktualizace. Ve Fedoře: `sudo dnf install xclip wl-clipboard zenity`.
+
+Chybí to, co stojí na Windows: schování do ikony u hodin, stav souborů v cloudu, EQ PDF, EQ QuickScan, EQ 1Cloud, EQ Záchranný
+disk a pluginy pro USB disky. EQ Markdown Editor k dispozici je. Program odeberete smazáním `~/.local/share/eqfm` (je v ní
+i nastavení a licence), `~/.local/bin/EQFileManager` a `~/.local/share/applications/eqfm.desktop`.
+
 ## Zkouška, LITE a PRO
 
 Zkouška začne sama prvním spuštěním a trvá **30 dní**; nic se neregistruje ani neplatí. Kolik dní zbývá, ukazuje název okna,
@@ -473,7 +498,7 @@ Licence se kontroluje ve vašem počítači, nikam se neposílá.
   licencovaný, ukazuje i název okna.
 - Licence platí pro jednu **hlavní verzi**: „verze 1.x“ pokrývá všechny verze 1.x.x. Nová hlavní verze (2.0)
   potřebuje novou licenci. Stejná licence platí i pro verzi pro Linux.
-- Bez platné licence běží zkouška, a když skončila, LITE.
+- Bez platné licence běží zkouška, a když skončila, LITE. Na Linuxu se program bez licence neotevře.
 - Licenci, která byla sdílena nebo zveřejněna, může autor zablokovat; program pak běží s omezeními LITE a řekne
   proč.
 
