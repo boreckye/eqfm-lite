@@ -3,7 +3,7 @@
 A two-panel file manager for Windows – fast, portable, no installation. Free, for business too, with a 30-day trial of
 everything in PRO.
 
-**[Download the latest version](https://github.com/boreckye/eqfm-lite/releases/latest)** ·
+**[Download the latest version](https://eqfm.flyasp.net/en/download)** · [Website](https://eqfm.flyasp.net/en) ·
 [Manual](docs/manual.md) · [Návod česky](docs/manual.cs.md) · [Version history](CHANGELOG.md)
 
 ![EQ File Manager – two panels](docs/screenshots/en/main.png)
@@ -23,7 +23,7 @@ everything in PRO.
 
 ## Installation
 
-1. Download `EQFileManager-<version>.zip` from [Releases](https://github.com/boreckye/eqfm-lite/releases/latest).
+1. Download `EQFileManager-<version>.zip` from the [download page](https://eqfm.flyasp.net/en/download).
 2. Extract the **whole folder** and run `EQFileManager.exe`. No installation and no administrator rights are
    needed.
 

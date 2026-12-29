@@ -31,7 +31,7 @@ libovolném počtu počítačů. Rozdíl popisuje část [Zkouška, LITE a PRO](
 
 ## Instalace a první spuštění
 
-1. Stáhněte `EQFileManager-<verze>.zip` z [Releases](https://github.com/boreckye/eqfm-lite/releases/latest).
+1. Stáhněte `EQFileManager-<verze>.zip` ze [stránky Stáhnout](https://eqfm.flyasp.net/cs/download).
 2. Rozbalte **celou složku** kamkoli (např. do `C:\Tools`) a spusťte `EQFileManager.exe`. Instalace ani práva
    správce nejsou potřeba.
 
@@ -63,7 +63,7 @@ cd eqfm-pro-<verze>-linux-x86_64
 ./install.sh
 ```
 
-1. Stáhněte `eqfm-pro-<verze>-linux-x86_64.tar.gz` z [Releases](https://github.com/boreckye/eqfm-lite/releases) a spusťte
+1. Stáhněte `eqfm-pro-<verze>-linux-x86_64.tar.gz` ze [stránky Stáhnout](https://eqfm.flyasp.net/cs/download#linux) a spusťte
    příkazy výše. Práva správce nejsou potřeba: program se nainstaluje do `~/.local/share/eqfm`, s odkazem v `~/.local/bin`
    a položkou v nabídce aplikací.
 2. Spusťte **EQ File Manager** z nabídky aplikací, nebo příkazem `EQFileManager` v terminálu, a zadejte licenci. Nastavení
@@ -458,7 +458,7 @@ Tyto pluginy se stahují přímo v programu: **Nastavení → Pluginy → Plugin
 - U pluginu, který bez licence neběží, je místo tlačítka napsáno proč.
 
 Volně dostupné pluginy jsou ke stažení i ručně jako zip ve vydání
-[**plugins**](https://github.com/boreckye/eqfm-lite/releases/tag/plugins).
+[**plugins**](https://github.com/boreckye/eqfm-pro-updates/releases/tag/plugins).
 
 **V LITE** mohou být zapnuté nejvýš **3 pluginy** současně (řádek nad seznamem ukazuje, kolik jich je). Když chcete zapnout
 další, nejdřív některý vypněte. V PRO a ve zkoušce omezení není.

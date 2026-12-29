@@ -32,7 +32,7 @@ marked in this manual.
 
 ## Installation and the first start
 
-1. Download `EQFileManager-<version>.zip` from [Releases](https://github.com/boreckye/eqfm-lite/releases/latest).
+1. Download `EQFileManager-<version>.zip` from the [download page](https://eqfm.flyasp.net/en/download).
 2. Extract the **whole folder** anywhere (e.g. to `C:\Tools`) and run `EQFileManager.exe`. No installation and no
    administrator rights are needed.
 
@@ -64,7 +64,7 @@ cd eqfm-pro-<version>-linux-x86_64
 ./install.sh
 ```
 
-1. Download `eqfm-pro-<version>-linux-x86_64.tar.gz` from [Releases](https://github.com/boreckye/eqfm-lite/releases) and
+1. Download `eqfm-pro-<version>-linux-x86_64.tar.gz` from the [download page](https://eqfm.flyasp.net/en/download#linux) and
    run the commands above. No administrator rights are needed: the program goes into `~/.local/share/eqfm`, with a link in
    `~/.local/bin` and an entry in the applications menu.
 2. Start **EQ File Manager** from the applications menu, or run `EQFileManager` in a terminal, and enter the license. The
@@ -471,7 +471,7 @@ These plugins are downloaded right in the program: **Settings → Plugins → Pl
 - A plugin that doesn't run without a license says so in place of the button.
 
 The free plugins can also be downloaded by hand as a zip from the release
-[**plugins**](https://github.com/boreckye/eqfm-lite/releases/tag/plugins).
+[**plugins**](https://github.com/boreckye/eqfm-pro-updates/releases/tag/plugins).
 
 **LITE** has at most **3 plugins on** at once (the line above the list says how many are on). To switch another one on, switch
 one off first. PRO and the trial have no limit.
