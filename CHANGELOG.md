@@ -2,6 +2,12 @@
 
 Newest version first. Up to 1.29.0 it is the history of the LITE edition. Download: [https://eqfm.flyasp.net](https://eqfm.flyasp.net/en/download).
 
+## 1.31.1 – 2026-12-29
+
+- German: the keys have German names everywhere (Strg, Umschalt, Entf…) and the panel has a single name.
+- Fixed: in Settings → Plugins → Plugins to download, the install button next to a long plugin name was cut off.
+- The program has its own website: https://eqfm.flyasp.net (download, manual, version history, terms).
+
 ## 1.31.0 – 2026-12-29
 
 - Minimizing to the tray (the × button, Alt+F4, minimizing) is now only in PRO, in the trial too. In LITE the window closes and
