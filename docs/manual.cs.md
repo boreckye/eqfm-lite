@@ -98,7 +98,7 @@ a bez časového omezení. **Nic se nesmaže:** co má jen PRO, se vypne a s lic
 
 Všechno ostatní – panely, kopírování, prohlížeč, archivy, porovnání, synchronizace, hledání, hromadné přejmenování, motivy – je
 stejné. Licenci PRO zadáte v O programu (viz [Licence](#licence)); o licenci napište autorovi přes
-[Issues](https://github.com/boreckye/eqfm-lite/issues).
+[Issues](https://github.com/boreckye/eqfm-pro-updates/issues).
 
 ## Okno a panely
 
@@ -541,7 +541,7 @@ a informace o systému – **Zkopírovat informace** je dá do schránky pro hl�
 
 ## Problémy a hlášení chyb
 
-Chyby a nápady hlaste v [Issues](https://github.com/boreckye/eqfm-lite/issues); bezpečnostní problémy **ne**
+Chyby a nápady hlaste v [Issues](https://github.com/boreckye/eqfm-pro-updates/issues); bezpečnostní problémy **ne**
 veřejně – viz [SECURITY.md](../SECURITY.md).
 
 Přidejte prosím informace z **O programu → Zkopírovat informace**. Když program narazí na chybu, uloží záznam o pádu do

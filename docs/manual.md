@@ -100,7 +100,7 @@ license.
 
 Everything else – the panels, copying, viewer, archives, comparison, synchronization, search, multi-rename, colour themes – is
 the same. Enter a PRO license in About (see [License](#license)); for a license, contact the author through
-[Issues](https://github.com/boreckye/eqfm-lite/issues).
+[Issues](https://github.com/boreckye/eqfm-pro-updates/issues).
 
 ## The window and the panels
 
@@ -555,7 +555,7 @@ used, and information about the system – **Copy information** puts it on the c
 
 ## Problems and bug reports
 
-Report bugs and ideas in [Issues](https://github.com/boreckye/eqfm-lite/issues); security issues **not**
+Report bugs and ideas in [Issues](https://github.com/boreckye/eqfm-pro-updates/issues); security issues **not**
 publicly – see [SECURITY.md](../SECURITY.md).
 
 Please add the information from **About → Copy information**. When the program runs into an error, it saves a crash record in
