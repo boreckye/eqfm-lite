@@ -401,8 +401,14 @@ tažením za pravý dolní roh.
 
 **Schovat do ikony u hodin** (jen PRO ve Windows, na začátku vypnuté): křížek, Alt+F4 i minimalizace okno jen schovají a
 program zůstane jako ikona vedle hodin. Kopírování a další operace běží dál. Okno vrátí klik na ikonu, nebo
-posloupnost kláves (na začátku Ctrl, Ctrl, E, Q), která funguje i z jiných programů; jde ji tu změnit. Program
+kombinace kláves držených najednou (na začátku **Ctrl+Alt+Q**), která funguje i z jiných programů. Změníte ji tlačítkem
+**Změnit…**: stiskněte všechny klávesy najednou a pusťte je. Potřebuje 3 až 5 kláves a mezi nimi Ctrl nebo Alt. Pravý Alt
+(AltGr) spolu s Ctrl se nepočítá, píšou se jím znaky. Když je
+v popředí program spuštěný jako správce, kombinace nefunguje a okno vrátí jen klik na ikonu. Program
 doopravdy ukončí Soubory → Ukončit, nebo „Ukončit“ po kliknutí na ikonu pravým tlačítkem.
+
+**Jen jedna instance programu** (Windows, na začátku vypnuté): když už program běží, další spuštění jen ukáže jeho okno, i když
+je schované u hodin. Složky zadané při spuštění (`EQFileManager.exe A B`) se otevřou v něm. Spuštění jako správce se počítá zvlášť.
 
 **Úvodní obrazovka při spuštění** jde vypnout jen v PRO: program se pak otevře rovnou.
 

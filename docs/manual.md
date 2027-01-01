@@ -412,8 +412,14 @@ gets bigger or smaller by dragging its bottom right corner.
 
 **Minimize to the tray** (PRO on Windows only, off at first): the × button, Alt+F4 and minimizing only hide the window, and
 the program stays as an icon next to the clock. Copying and other operations go on. The window comes back with a
-click on the icon or with a key sequence (Ctrl, Ctrl, E, Q at first) that works from other programs too; you can
-change it here. Files → Quit really closes the program, and so does "Quit" after a right click on the icon.
+click on the icon or with a combination of keys held at once (**Ctrl+Alt+Q** at first) that works from other programs too.
+To change it, click **Change…**, press all the keys at once and release them. It needs 3 to 5 keys, Ctrl or Alt among them;
+the right Alt doesn't count on keyboards where it types characters (AltGr).
+While a program running as administrator is in front, the combination doesn't work; click the icon then. Files → Quit really closes the program, and so does "Quit" after a right click on the icon.
+
+**Only one instance of the program** (Windows, off at first): when the program is already running, starting it again only shows
+its window, even when it is hidden next to the clock. Folders given at the start (`EQFileManager.exe A B`) open in it. Running as
+administrator counts separately.
 
 The **start-up screen** can be turned off only in PRO: the program then opens straight away.
 

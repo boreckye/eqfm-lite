@@ -2,6 +2,15 @@
 
 Newest version first. Up to 1.29.0 it is the history of the LITE edition. Download: [https://eqfm.flyasp.net](https://eqfm.flyasp.net/en/download).
 
+## 1.33.0 – 2027-01-01
+
+- PRO: the window hidden next to the clock comes back with a combination of keys held at once (Ctrl+Alt+Q at first) instead of a
+  sequence. Change it in Settings → Appearance with Change… and by pressing the keys; it works at once. The former default sequence
+  Ctrl, Ctrl, E, Q is replaced by Ctrl+Alt+Q, your own one becomes a combination of the same keys.
+- Fixed: a change of these keys took effect only after the program was started again.
+- Settings → Appearance → Only one instance of the program (Windows): when the program is already running, starting it again only
+  shows its window, even when it is hidden next to the clock. Off at first.
+
 ## 1.32.0 – 2026-12-29
 
 - F3 shows pictures too, in a window of their own: zoom with the wheel, drag to move, the arrow keys show the next picture in the
