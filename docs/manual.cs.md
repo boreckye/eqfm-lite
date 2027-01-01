@@ -232,6 +232,8 @@ přizpůsobené jeho velikosti. Kolečko nebo **+** a **-** zvětšuje a zmenšu
 mezi přizpůsobením a 100 %. **←** a **→** ukáže předchozí a další obrázek ve složce, **3** obsah souboru jako hex. U animace je
 vidět jen první snímek.
 
+![Okno obrázku: fotka přizpůsobená oknu, dole rozměry, zvětšení a pořadí ve složce](screenshots/cs/picture.png)
+
 Čím se který typ souboru otevře, jde v PRO změnit v [Nastavení → Typy souborů](#typy-souborů).
 
 ## Markdown a dokumenty Word
@@ -397,7 +399,7 @@ tažením za pravý dolní roh.
 - **Typy souborů**: čím se podle přípony otevře F3 a F4 (jen PRO, viz níže).
 - **Soubor nastavení**: kde se nastavení ukládá.
 
-![Nastavení → Vzhled: úvodní obrazovka, schování do ikony u hodin a barevné motivy](screenshots/cs/settings-look.png)
+![Nastavení → Vzhled: úvodní obrazovka, schování do ikony u hodin, klávesy pro otevření a jen jedna instance](screenshots/cs/settings-look.png)
 
 **Schovat do ikony u hodin** (jen PRO ve Windows, na začátku vypnuté): křížek, Alt+F4 i minimalizace okno jen schovají a
 program zůstane jako ikona vedle hodin. Kopírování a další operace běží dál. Okno vrátí klik na ikonu, nebo
@@ -436,6 +438,8 @@ přidá pravidlo; do něj napište přípony (například `jpg, png`) a pro kaž
 - **Vlastní program**: cesta k programu a případně argumenty, `{1}` je soubor.
 
 Je-li přípona ve více pravidlech, platí první. Jen v PRO; v LITE uložená pravidla zůstanou, ale nepoužijí se.
+
+![Nastavení → Typy souborů: pravidla pro obrázky a pro textové soubory](screenshots/cs/settings-types.png)
 
 ## Pluginy
 

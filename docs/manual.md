@@ -237,6 +237,8 @@ window, fitted to its size. The wheel or **+** and **-** zooms, dragging moves t
 fitting and 100 %. **←** and **→** show the previous and the next picture in the folder, **3** the content of the file as hex. Of an
 animation only the first frame is shown.
 
+![The picture window: a photo fitted to the window, its size, zoom and place in the folder at the bottom](screenshots/en/picture.png)
+
 In PRO you can change what opens each type of file in [Settings → File types](#file-types).
 
 ## Markdown and Word documents
@@ -408,7 +410,7 @@ gets bigger or smaller by dragging its bottom right corner.
 - **File types**: what F3 and F4 open by extension (PRO only, see below).
 - **Settings file**: where the settings are kept.
 
-![Settings → Appearance: the start-up screen, minimizing to the tray and colour themes](screenshots/en/settings-look.png)
+![Settings → Appearance: the start-up screen, minimizing to the tray, the keys to bring it back and only one instance](screenshots/en/settings-look.png)
 
 **Minimize to the tray** (PRO on Windows only, off at first): the × button, Alt+F4 and minimizing only hide the window, and
 the program stays as an icon next to the clock. Copying and other operations go on. The window comes back with a
@@ -448,6 +450,8 @@ write the extensions in it (for example `jpg, png`) and choose for each key:
 - **Another program**: the path of the program and, if needed, its arguments; `{1}` is the file.
 
 When an extension is in more rules, the first one is used. Only in PRO; in LITE saved rules stay but are not used.
+
+![Settings → File types: rules for pictures and for text files](screenshots/en/settings-types.png)
 
 ## Plugins
 
