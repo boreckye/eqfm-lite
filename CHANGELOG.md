@@ -2,6 +2,13 @@
 
 Newest version first. Up to 1.29.0 it is the history of the LITE edition. Download: [https://eqfm.flyasp.net](https://eqfm.flyasp.net/en/download).
 
+## 1.33.1 – 2027-01-02
+
+- Fixed: after the computer was restarted, the program forgot the panels' folders when it had only been hidden next to the clock.
+  The folders, the sort order and the window's place are now saved as you work, not only when the program is closed.
+- Fixed: PRO, Settings → File types: the fields for your own program and its arguments were so narrow that the path could not be seen.
+- Fixed: after the picture window (F3) was resized, the old zoom stayed at its bottom for a while.
+
 ## 1.33.0 – 2027-01-01
 
 - PRO: the window hidden next to the clock comes back with a combination of keys held at once (Ctrl+Alt+Q at first) instead of a
